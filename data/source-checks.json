@@ -2,90 +2,152 @@
   {
     "state": "AK",
     "sourceUrl": "https://labor.alaska.gov/estax/2026-experience-rates.html",
-    "checkedAt": 1793542193310,
-    "textHash": "459b29fdda95f2720ca9582bdc72f9fb9b26487a62d22f5a08e3014b0aea6a26"
+    "checkedAt": 1796164436665,
+    "textHash": "c272e767efb0a818be9c2ec9a187d0309d7e3cb6ec43e8f05214837ba981a4a8"
   },
   {
     "state": "AK",
     "sourceUrl": "https://labor.alaska.gov/estax/documents/taxbook.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "f44f88364c13efcb3f18a1a2f35e1f8ff4df218a7d5fd02c8708a4d118944482"
   },
   {
     "state": "AK",
+    "sourceUrl": "https://labor.alaska.gov/lss/forms/pam100.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "6e78db4e1fe001088ad5c9b74181ae770574d0a718b3a4bd1e41e7646baa271d"
+  },
+  {
+    "state": "AK",
+    "sourceUrl": "https://labor.alaska.gov/lss/forms/Summary_of_Alaska_Wage_and_Hour_Act-01-2025.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "41d8a34cd9b6af13ac953c89e0d448b3b2f796f9f73c864b6287d0637a9c1f33"
+  },
+  {
+    "state": "AK",
     "sourceUrl": "https://tax.alaska.gov/programs/programs/index.aspx?10001",
-    "checkedAt": 1793542193310,
-    "textHash": "dd6810024ae8d80875ba2d81344d2743087ec731ddb9e8cbda3743d7c6893342",
+    "checkedAt": 1796164436665,
+    "textHash": "04cda339ad4ef281384cc8df5e15a1b94f10373b3f7cf66b7cf51e2fd5b28bfa",
     "volatile": true
   },
   {
     "state": "AL",
     "sourceUrl": "https://www.auburnal.gov/revenue/faqs/",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "3d8aa74f097cd1a4150ab3905c3215813ed64a9c22a062347c9d54246107210d"
   },
   {
     "state": "AL",
     "sourceUrl": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/whbooklet_0126.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "9e3db81f98c6b79a63106e58afd1479a1a4e8e01dc6a00e12b6dc1e5950c4f76",
     "revision": "Rev. January 2026"
   },
   {
     "state": "AR",
+    "sourceUrl": "https://www.dfa.arkansas.gov/wp-content/uploads/AR4EC2026.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "5845814312447f4afa8ad5e476e4dd570314deec420d274097cf79908b95e666"
+  },
+  {
+    "state": "AR",
     "sourceUrl": "https://www.dfa.arkansas.gov/wp-content/uploads/Withholding-Tax-Formula.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "c95b1a1b604f846132596bb1e95af98c56aa2ddc1e6825971a7f3aa7c7a08108"
   },
   {
     "state": "AR",
     "sourceUrl": "https://www.dfa.arkansas.gov/wp-content/uploads/Withholding-Tax-Instructions-for-Employers.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "47368272880527d48652d8f83c147cef8f91f4aababe0e0aa9c806e5133d2baa"
+  },
+  {
+    "state": "AR",
+    "sourceUrl": "https://www.dfa.arkansas.gov/wp-content/uploads/Withholding-Tax-Tables-for-Low-Income.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "14857de852a5f9105102eb072506af8700a51b7eda77ac8f6fb13416dfcf20f1"
   },
   {
     "state": "AZ",
     "sourceUrl": "https://azdor.gov/sites/default/files/document/FORMS_WITHHOLDING_2026_A-4_f.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "6aa1b5b0ee684979c46cef74b37d686c74af65f296d9fea0cdb525e98936c30d"
   },
   {
     "state": "CA",
     "sourceUrl": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/26methb.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "f59464cde8bd4a84c55dcb2b69885322b4055232b5065191b8507b65989ce3c5"
   },
   {
     "state": "CA",
     "sourceUrl": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231eb.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "809fb2ba177075a225582154aa957a48df730a29b2bbea989a4ed217aa202435"
   },
   {
     "state": "CA",
     "sourceUrl": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231tp.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "9843128b9b0246b43db26ea2572ce0268d62e2ae7f8145817b6ac1adf622c76d",
     "revision": "Rev. 1 (6-16)"
   },
   {
     "state": "CA",
     "sourceUrl": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de44.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "fe719069655f0d4e4dee9af2bef9a05c5ab57b2c4c51cf71bd5f13538b10766b",
     "revision": "Rev. 52 (4-26)"
   },
   {
+    "state": "CA",
+    "sourceUrl": "https://www.dir.ca.gov/dlse/DLSEManual/dlse_enfcmanual.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "b34cbaa13f5ea58cc2499d7aefc1f5f5befaee26ed06a527f58a0dbf75ff117b"
+  },
+  {
+    "state": "CA",
+    "sourceUrl": "https://www.dir.ca.gov/dlse/faq_overtime.htm",
+    "checkedAt": 1796164436665,
+    "textHash": "51bc64717484d25645192abbbc2235f30d1889f62ead8c87a317c9659013a129"
+  },
+  {
+    "state": "CA",
+    "sourceUrl": "https://www.dir.ca.gov/dlse/opinions/1993-12-09.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "b347c2062423d353bf31df474b0e44308c77a353534301bbf04d30b58625a71f"
+  },
+  {
+    "state": "CA",
+    "sourceUrl": "https://www.dir.ca.gov/dlse/opinions/2000-01-19.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "04a4fedfa271468bb617b7b8040a06594b7339f609a5472483432b93ef1ac4e3"
+  },
+  {
+    "state": "CO",
+    "sourceUrl": "https://cdle.colorado.gov/sites/cdle/files/adopted_2026_comps_order_%2340_7_ccr_1103-1_12.8.25.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "c71ea349f15ae9b7141ffe47b3137299162d8bfa983a5f71389182f78e47aa0f",
+    "finalUrl": "https://cdle.colorado.gov/sites/g/files/lrnvjt4661/files/adopted_2026_comps_order_%2340_7_ccr_1103-1_12.8.25.pdf"
+  },
+  {
+    "state": "CO",
+    "sourceUrl": "https://cdle.colorado.gov/sites/cdle/files/info_%231_2026_comps_%26_paycalc_orders_12.18.25.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "d0e4ba085d9314ea64edddfaa1ea7fcf1720bdb8b0f9276e71cd23f1fd3a5947",
+    "finalUrl": "https://cdle.colorado.gov/sites/g/files/lrnvjt4661/files/info_%231_2026_comps_%26_paycalc_orders_12.18.25.pdf"
+  },
+  {
     "state": "CO",
     "sourceUrl": "https://famli.colorado.gov/employers",
-    "checkedAt": 1793542193310,
-    "textHash": "5ac0360acde0df32010defbcea55cf7c193fb0feb869598b0e56500c6cd3c679"
+    "checkedAt": 1796164436665,
+    "textHash": "a4b57b1b874e4e1072cbe9ca37d71596db4e0cdf14cfc399befc6ca933bb7877"
   },
   {
     "state": "CO",
     "sourceUrl": "https://famli.colorado.gov/individuals-and-families/how-famli-works/premium-and-benefits-calculator",
-    "checkedAt": 1793542193310,
-    "textHash": "c8f3dbf3b50f17dbfaf85d153291bac7d0468244733a2727aefddcf6ac8f22e2"
+    "checkedAt": 1796164436665,
+    "textHash": "2eedab02bcdc01d815e194c3116ee12f31f75809c8366444aaacce6736d7917d"
   },
   {
     "state": "CO",
@@ -113,51 +175,51 @@
   {
     "state": "CO",
     "sourceUrl": "https://www.denvergov.org/files/assets/public/v/2/finance/documents/treasury/tax-guides/taxguidetopic61_occupationalprivilegetaxes.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "635d70d84bcbd8d30aa70f237225028e533fed5795a74c2c03d4f69f949e432a"
   },
   {
     "state": "CT",
     "sourceUrl": "https://portal.ct.gov/-/media/drs/publications/pubsip/2026/ip-2026-1.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "969635f2d6b459e45f86f9174f8861ff8bb4d27dfdf47a17060bb5206f734ad8"
   },
   {
     "state": "CT",
     "sourceUrl": "https://www.ctpaidleave.org/how-ct-paid-leave-works/contributions",
-    "checkedAt": 1793542193310,
-    "textHash": "4ebc01a98644484473ae1b04b9bcb8e4e54d1d0e63154e0e4580c1fb8aaeff0a"
+    "checkedAt": 1796164436665,
+    "textHash": "0358726aa3e79a09c40f1570df21be2c7a96a8e00452bc3331330ac78a0acb3e"
   },
   {
     "state": "CT",
     "sourceUrl": "https://www.ctpaidleave.org/resources-and-guides/frequently-asked-questions/glossary-of-terms",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "714247491c16309f010e5f5c3d7d171188f49c6b91c61a73694c520c6fd467f6"
   },
   {
     "state": "DC",
     "sourceUrl": "https://code.dccouncil.gov/us/dc/council/code/sections/47-1801.04",
-    "checkedAt": 1793542193310,
-    "textHash": "66f6e1fb2bd4a76523029767f44ac5b47d2572d716060d35bc13aa7a02873805"
+    "checkedAt": 1796164436665,
+    "textHash": "14322902843c61256ce270911847e01c6a88f775709fccf2ded89254b533cd4e"
   },
   {
     "state": "DC",
     "sourceUrl": "https://otr.cfo.dc.gov/sites/default/files/dc/sites/otr/publication/attachments/2026_D40ES_Book_wLinks04012026.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "02e7bb6867ef1498de00a2c911b617c95c931a47b77b2f72f8fd3adaa9420e79",
     "revision": "Rev. 03/2026"
   },
   {
     "state": "DE",
     "sourceUrl": "https://delcode.delaware.gov/title19/c037/index.html",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "f0233bf4cddf10f7ce70d63861251ff94dbb1e254c4212a9267c6c0a796a1a06"
   },
   {
     "state": "DE",
     "sourceUrl": "https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/",
-    "checkedAt": 1793542193310,
-    "textHash": "7147600759212ed5c3fbe84f257e2fff7fe882352906829b70a36af453eb78ff"
+    "checkedAt": 1796164436665,
+    "textHash": "1699b98ccccc7c15a66d01c9e86df881c5ba8f346cfa524bee48b796859a258f"
   },
   {
     "state": "DE",
@@ -172,33 +234,33 @@
   {
     "state": "FL",
     "sourceUrl": "https://www.flsenate.gov/Laws/Constitution#A7S05",
-    "checkedAt": 1793542193310,
-    "textHash": "16e2067044bd8678b3598c3a79ae7aa7411b7564b3e5d4b116f42de953289741"
+    "checkedAt": 1796164436665,
+    "textHash": "5334b22a5512ffe21d42838250b8cdd53dd0ccecc1c37f0430c5a023785ad606"
   },
   {
     "state": "GA",
     "sourceUrl": "https://dor.georgia.gov/document/document/2026-employers-tax-guide-updated-june-2026/download",
-    "checkedAt": 1793542193310,
-    "textHash": "a74e70f9541830fe2c1c6b551e16950d41ba061f1b3beb72bfcb4c8243b306ce",
+    "checkedAt": 1796164436665,
+    "textHash": "78463b54e274abb5419859751336b61fb560a7f3b5d0ddcbba2734d7eed91fce",
     "finalUrl": "https://dor.georgia.gov/document/document/2026-employers-tax-guide-updated-september-2026/download"
   },
   {
     "state": "GA",
     "sourceUrl": "https://web.archive.org/web/20260116155245/https://dor.georgia.gov/document/document/2026-employers-tax-guide/download",
-    "checkedAt": 1793542193310,
-    "textHash": "76421045edb137d0e4ecf89eb4df8bd6cb58933e2834167e827a822180948549"
+    "checkedAt": 1796164436665,
+    "pinned": true
   },
   {
     "state": "HI",
     "sourceUrl": "https://files.hawaii.gov/tax/news/pubs/25BkltA.pdf",
-    "checkedAt": 1793542193310,
-    "textHash": "d423f226fb8d8ee1a2fe2d49a295376f31bf93f9ade5ce1c6a77a8a5e32b6def",
+    "checkedAt": 1796164436665,
+    "textHash": "ec89e86a557050baf09f4d4eef98f1877dc3c08922bf9b11a3397b4c0866f63c",
     "revision": "Rev. 2025"
   },
   {
     "state": "HI",
     "sourceUrl": "https://labor.hawaii.gov/dcd/frequently-asked-questions/tdi/",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "fd1e35b157f0b2f26b0393e9e3517588378129e98c263081ba01ae7a8372c632"
   },
   {
@@ -214,39 +276,39 @@
   {
     "state": "IA",
     "sourceUrl": "https://revenue.iowa.gov/media/53/download?inline=",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "d4829c75e49f8e74c9a77b375cb1a3f9b59fd71cb585defc8a7f3d36feccf4db"
   },
   {
     "state": "IA",
     "sourceUrl": "https://www.legis.iowa.gov/docs/iac/chapter/701.307.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "f785932c9e99f7af5b7641dccfbf498c9270eeae8e3c26d4a7875237dc7a6063"
   },
   {
     "state": "ID",
     "sourceUrl": "https://adminrules.idaho.gov/rules/current/35/350101.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "39101fa5869374c14752e17a9ca50eaa72bc5c235639abfb92bf8133c6bf1885",
     "finalUrl": "https://files.dfm.idaho.gov/dfm-admin-website/rules/current/35/350101.pdf"
   },
   {
     "state": "ID",
     "sourceUrl": "https://tax.idaho.gov/document-mngr/pubs_epb00744/",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "4daed353e6cfc4572432d0d9c8bad72a626e555bf9d3881fb76efbd846eca02b",
     "finalUrl": "https://tax.idaho.gov/wp-content/uploads/pubs/EPB00744/EPB00744_07-23-2026.pdf"
   },
   {
     "state": "ID",
     "sourceUrl": "https://tax.idaho.gov/wp-content/uploads/forms/EFO00307/EFO00307_04-28-2025.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "a42ff87fad8ae514d80eca2e0d1cf636cce7cba96f4c096d0cb9a1c5e18ac446"
   },
   {
     "state": "IL",
     "sourceUrl": "https://tax.illinois.gov/content/dam/soi/en/web/tax/forms/withholding/documents/currentyear/il-700-t.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "45c434e6dd9848c6ff870bacffe54c0a03f4363618afa632a511f8911fc14fa9"
   },
   {
@@ -262,79 +324,82 @@
   {
     "state": "IN",
     "sourceUrl": "https://iga.in.gov/laws/current/ic/titles/6#6-3-4-8",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "64e57691964d6ad4f33fb970c9fe4792211e1d3c7afaf0b1ea1416c8db6979c0"
   },
   {
     "state": "IN",
+    "sourceUrl": "https://web.archive.org/web/20261001200534/https://www.in.gov/dor/files/dn01.pdf",
+    "checkedAt": 1796164436665,
+    "pinned": true
+  },
+  {
+    "state": "IN",
     "sourceUrl": "https://www.in.gov/dor/files/dn01.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "85f04ee0dfb79b3466c747dcff73c9d6edb5532a0086e54458992f0f8a3bd0fe"
   },
   {
     "state": "KS",
     "sourceUrl": "https://www.ksrevenue.gov/pdf/kw100.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "a54b67abc6fc4bc62a0b8089fcf9c707966926ef94825f9855dae556dded0f02",
     "revision": "Rev. 10-24"
   },
   {
     "state": "KY",
     "sourceUrl": "https://louisvilleky.gov/sites/default/files/2024-12/w-1_instructions_2025.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "cabb76ba64697db807857d03cb4b9cfb4e82f70cfa29e7c91c905be158499d32"
   },
   {
     "state": "KY",
     "sourceUrl": "https://revenue.ky.gov/Forms/2026%20Withholding%20Formula.pdf",
-    "checkedAt": 1793542193310,
-    "textHash": "4722ef021169ab15aecd63d107806038dda65c5296d8fc21535f26e618a315b6"
+    "checkedAt": 1796164436665,
+    "textHash": "a9d1b1a222614e9c40f4454476d13c9ce740b6ee844b4bc36ecd153b12b48d4f"
   },
   {
     "state": "KY",
-    "sourceUrl": "https://revenue.ky.gov/Forms/42A003(3-25)%20(2025)-%20Final.pdf",
-    "checkedAt": 1790852156420,
-    "unreadable": {
-      "code": "http-404",
-      "reason": "answered 404",
-      "since": 1790852156420
-    }
+    "sourceUrl": "https://revenue.ky.gov/Forms/42A003-March%202026.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "ceb5bbc1e9b7a5afb2ca7fa4ab554acf5c87a6e1acf8f6269f68a89f289fb1cd",
+    "revision": "Rev. March 2026"
   },
   {
     "state": "LA",
     "sourceUrl": "https://dam.ldr.la.gov/taxforms/1300-1-26-F.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "acfbdefd82a371e22231a88a04696711713efcc2df17f3d55bf060ae6c412cf4"
   },
   {
     "state": "LA",
     "sourceUrl": "https://dam.ldr.la.gov/taxforms/1306-1-26.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "1654ae2d01ddc115c917ce69bea929f2eb9777bf77496f7a2c95061ae73ef466"
   },
   {
     "state": "LA",
     "sourceUrl": "https://legis.la.gov/Legis/Law.aspx?d=101090",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "75418dc3419a874ca58b560e414bfecf598ebc7535ea117e1a5af629f685c8a8"
   },
   {
     "state": "LA",
     "sourceUrl": "https://revenue.louisiana.gov/tax-education-and-faqs/faqs/income-tax-reform/why-do-the-withholding-tables-use-3-09/",
-    "checkedAt": 1793542193310,
-    "textHash": "63c9878ecb0b4e8b1f6c8aac495252aac6e0b9d46993af059518655ba5cdd779"
+    "checkedAt": 1796164436665,
+    "textHash": "05c789289bba97a13c6ca01f2f169d70dcb728781c5d029742ace59f029bdd29"
   },
   {
     "state": "MA",
     "sourceUrl": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleIX/Chapter62B/Section1",
-    "checkedAt": 1793542193310,
-    "textHash": "0bfd8ddc639f576148120e3849bc541f218112a0a9b660ad1f38d0ceb8ea302c"
+    "checkedAt": 1796164436665,
+    "textHash": "e08c3da01c21c358266f40ef00451ea3200b2ef7259086cf17c67e540c9b024f"
   },
   {
     "state": "MA",
     "sourceUrl": "https://web.archive.org/web/20260312193631/https://www.mass.gov/doc/massachusetts-circular-m-income-tax-withholding-tables-at-50-effective-january-1-2026/download",
-    "checkedAt": 1793542193310,
-    "textHash": "fbd05388002b504e12d52512e1bf327136e7c40db3101b4d3606719bc21c1982"
+    "checkedAt": 1796164436665,
+    "pinned": true
   },
   {
     "state": "MA",
@@ -359,65 +424,77 @@
   {
     "state": "MD",
     "sourceUrl": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gtg&section=10-905",
-    "checkedAt": 1793542193310,
-    "textHash": "6d946c1c2c6f781ddc8efb474142862de228eb85c3d6137cf27d23589f9988cd"
+    "checkedAt": 1796164436665,
+    "textHash": "123534142285844e466a146f0a09d7b6396bcd7f2947f288b8b9f900459696c6"
   },
   {
     "state": "MD",
     "sourceUrl": "https://www.marylandcomptroller.gov/content/dam/mdcomp/md/state-payroll/memos/2026/2026-maryland-state-and-local-withholding-information.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "18ac05a9967ce7107ad815fd6f72847af5774d4244476996592d138bf8c55549"
   },
   {
     "state": "MD",
     "sourceUrl": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/forms/2026/mw507.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "fb50fa469ddd53646d23db058f7de49a37df7bf3f507ee0e53b0793dc4c7a5b0"
   },
   {
     "state": "MD",
     "sourceUrl": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/instructions/withholding/2026/withholding-guide.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "94a162fd510400a16be429f7f7aabd17dc932ba630dfd1717a67fbf29aa518af",
     "revision": "Rev. December 2025"
   },
   {
     "state": "MD",
     "sourceUrl": "https://www.marylandcomptroller.gov/content/dam/mdcomp/tax/legal-publications/facts/withholding-tax-facts-2026.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "865f105c48252898b0ef1f8edee3362dfd0f9c50cd87336435c547c7b7a11223"
   },
   {
     "state": "ME",
     "sourceUrl": "https://legislature.maine.gov/statutes/36/title36sec5250.html",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "cfb4f4db27d2037216720f49c9762b4c4a54e6b145aeb8c922defe83ab878213",
     "volatile": true
   },
   {
     "state": "ME",
+    "sourceUrl": "https://www.ca1.uscourts.gov/sites/ca1/files/oce/W4_ME_2026.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "74c74a6788e99482c01a1656f8e14b3dc58bf3979c89aa27f2ba2c920bed91fc"
+  },
+  {
+    "state": "ME",
     "sourceUrl": "https://www.maine.gov/paidleave/docs/2024/EmployersGuidetoMainePFMLContributions.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "60932bb8f8df5250a531479fae70dfb34d6f8f26353980e5ced60527efebacd0"
   },
   {
     "state": "ME",
+    "sourceUrl": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/26_wh_tab_instr_August2026.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "61f711fd4a2ca5b78746a2d9b4f26351d9a5a76b77f1170571c1e9ec38c6a2ac"
+  },
+  {
+    "state": "ME",
     "sourceUrl": "https://www.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/26_wh_tab_instr.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "9ca79f274cae157dadf72292b4c35020a2cc1bde03c20b9df2843239a6d2a3ed"
   },
   {
     "state": "MI",
     "sourceUrl": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2026/446_Withholding-Guide_2026.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "2c4e61455f13aadc28f6f863458eae353c4bc48519fd427060f224294713e066",
     "revision": "Rev. 02-26"
   },
   {
     "state": "MI",
     "sourceUrl": "https://www.michigan.gov/taxes/questions/iit/accordion/general/what-cities-impose-an-income-tax",
-    "checkedAt": 1793542193310,
-    "textHash": "c34fde1e6dd7ba3f1bb11a3fa1cee5bfeaf79a063133506c49c5aad4b03020a3"
+    "checkedAt": 1796164436665,
+    "textHash": "3e885d1859c5e27a86315f3a08968801934422590ac2ce81cffefa12654bd3ea"
   },
   {
     "state": "MN",
@@ -432,32 +509,32 @@
   {
     "state": "MN",
     "sourceUrl": "https://www.revenue.state.mn.us/sites/default/files/2025-12/wh-inst-26.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "9cbe97c709e08152b4b366c0f93a9e5e41db358194a659be968e5593bafbdcd9"
   },
   {
     "state": "MN",
     "sourceUrl": "https://www.revisor.mn.gov/statutes/cite/268.035",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "a47e93747e679d5bc8df826f536c01ec888e45373f6634b9fb84c2b90b35dd08"
   },
   {
     "state": "MN",
     "sourceUrl": "https://www.revisor.mn.gov/statutes/cite/290.92",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "a705e5553c72ffb9759f61c3524215954e5ddfee5ac31ee642e8efe1b675c6be"
   },
   {
     "state": "MO",
     "sourceUrl": "https://dor.mo.gov/forms/4282_2026.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "4eccaa245e7dc218ac0360f0811f272ac59a7991b953a9079eb7e2f34a971bd4",
     "revision": "Rev. 03-2026"
   },
   {
     "state": "MO",
     "sourceUrl": "https://dor.mo.gov/forms/Withholding%20Formula_2026.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "a6b426c04958d0e89f560395b12b269fb68bf452b22e60a8edb30ab73b59ee5c"
   },
   {
@@ -483,75 +560,82 @@
   {
     "state": "MO",
     "sourceUrl": "https://www.stlouis-mo.gov/government/departments/collector/earnings-tax/",
-    "checkedAt": 1793542193310,
-    "textHash": "39731c7be7faceba50e5bb59c9f0bdc97dd325c08c18c63194fcbd2476f96a4e"
+    "checkedAt": 1796164436665,
+    "textHash": "ac130d41eb6f06cbd8f5fa85b82aa5bb223df4a3bcde93e4eef9e5120e6628d5"
   },
   {
     "state": "MO",
     "sourceUrl": "https://www.stlouis-mo.gov/government/departments/collector/earnings-tax/payroll-tax-info.cfm",
-    "checkedAt": 1793542193310,
-    "textHash": "eafe10f347358bb6104fe85c72fbe4f356174991b0ac78ba4470107a0b7f909a"
+    "checkedAt": 1796164436665,
+    "textHash": "81d262f32ffccdcb02e5443aec817ec6d412a07255e961bc0f02756167cf3042"
+  },
+  {
+    "state": "MS",
+    "sourceUrl": "https://www.dor.ms.gov/sites/default/files/tax-forms/business/89350258.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "e89aafc40d224202b14a2a6ab4418dd823716eb1a6e14e1cae1db0e42afcf278",
+    "revision": "Rev. 10/25"
   },
   {
     "state": "MS",
     "sourceUrl": "https://www.dor.ms.gov/sites/default/files/tax-forms/business/89700251revised1.13.2026.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "2ded7a0bd2ceac5408542aa57d1545549f85898df374510614265eca40623ebb",
     "revision": "Rev. 07/25"
   },
   {
     "state": "MT",
     "sourceUrl": "https://mca.legmt.gov/bills/mca/title_0150/chapter_0300/part_0250/section_0010/0150-0300-0250-0010.html",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "bacd865a7ac681dd1e5b160c3dca5dcc41ace21b455a867926bfb6dddb667972"
   },
   {
     "state": "MT",
     "sourceUrl": "https://revenuefiles.mt.gov/files/Forms/Montana_Employee_Withholding_Allowance_and_Exemption_Certificate_Form_MW-4.pdf",
-    "checkedAt": 1793542193310,
-    "textHash": "c050ef0fc0e05c1fa11b282f189c53132425d4573f472ce68a1edd78190f5813"
+    "checkedAt": 1796164436665,
+    "textHash": "e677b2d80b6ff3a8ecb36ec2414624d70b4c50be20c5afc125c4e47680cab91a"
   },
   {
     "state": "MT",
     "sourceUrl": "https://revenuefiles.mt.gov/files/Forms/Montana_Employer_and_Information_Agent_Guide_with_Tax_Tables.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "114afb93825def7d3f015cfe6db2e60c141e8022d5660c84992d1128e92114c5"
   },
   {
     "state": "NC",
     "sourceUrl": "https://www.ncdor.gov/income-tax-withholding-tables-and-instructions-employers/open",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "2caf978fd836d19f9b84764110fa378cab7410d67f86b968c14a93c2c026cb8c"
   },
   {
     "state": "NC",
     "sourceUrl": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-163.1.html",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "74017b4a4c38b28b1b6f980adb4a459e4d0983cc48a257067eb591d901d94f43"
   },
   {
     "state": "ND",
     "sourceUrl": "https://www.tax.nd.gov/sites/www/files/documents/forms/individual/2026-iit/2026-income-tax-withholding-rates-booklet.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "c5f3280dcff7d0e25af7409ab5d54d1493d5a6c17102f79229d6bc252c83d5ae"
   },
   {
     "state": "ND",
     "sourceUrl": "https://www.tax.nd.gov/sites/www/files/documents/guidelines/business/it-withhold/income-tax-withholding-information-returns-guideline.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "8d4fb3b89b0da6e1a1de42f71aed00ff30b91eefd29af067579336d516fcfca0"
   },
   {
     "state": "NE",
     "sourceUrl": "https://revenue.nebraska.gov/sites/default/files/doc/business/Cir_En_2025/2026cir_en_whole.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "c3cd688d566eca70e24b4cedc3242827143d3fc03ea9dbaf37befeff3a08804a",
     "revision": "Rev. 11-2025"
   },
   {
     "state": "NE",
     "sourceUrl": "https://revenue.nebraska.gov/sites/default/files/doc/legal/regs/withhold.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "067ba6b0574a338c40f5863a9c6f68bc1118ab27c31b97ab67f0ba8e4ee0fbdb",
     "revision": "Rev. 2-2009"
   },
@@ -569,57 +653,76 @@
   {
     "state": "NJ",
     "sourceUrl": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
-    "checkedAt": 1793542193310,
-    "textHash": "dce979f4fd691f817adf96ff3ab8773c63b4c66a36c7362268dc1dad8dcac33f"
+    "checkedAt": 1796164436665,
+    "textHash": "a7bed7d15b87a2bc8bfa23584b9dfa99e3de93cf999d868d9512806ed25111ee"
   },
   {
     "state": "NJ",
     "sourceUrl": "https://www.nj.gov/labor/ea/help/employer_handbook/taxes_wages.shtml",
-    "checkedAt": 1793542193310,
-    "textHash": "3879042a46e48d0bca755bfb840277efe740af46b3df1f9da5eac2d69b20cf5c"
+    "checkedAt": 1796164436665,
+    "textHash": "ed53b63fcabf4306e6ecdeac7444bf5bd35a10dc34e1b5f98dd73c462dab2042"
   },
   {
     "state": "NJ",
     "sourceUrl": "https://www.nj.gov/labor/myleavebenefits/worker/fli/",
-    "checkedAt": 1793542193310,
-    "textHash": "2a91f7b2bf73e29d8d26edbc5f1f4395608fbac9a063f5902fccbde5042d7074"
+    "checkedAt": 1796164436665,
+    "textHash": "2c91ad0eea80cd67b3b2d85987eb90ed390bf2bd6b60a5b58b7e8e93cf78e78b"
   },
   {
     "state": "NJ",
     "sourceUrl": "https://www.nj.gov/labor/myleavebenefits/worker/tdi/",
-    "checkedAt": 1793542193310,
-    "textHash": "64f61a955ad0b3a8fde0d496f9a559efc81aa94bd5004072b66c51164c305589"
+    "checkedAt": 1796164436665,
+    "textHash": "d5a36f788361b9a95d73d941a904249d76aa2bc1d89ba31a4da225ef7120e5da"
   },
   {
     "state": "NJ",
     "sourceUrl": "https://www.nj.gov/treasury/taxation/pdf/current/njwt.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "6a673e73e4baeee14ba7e2df3f38761704e3b1c0217db93be714ebfbbfc5f4fd"
   },
   {
     "state": "NJ",
     "sourceUrl": "https://www.nj.gov/treasury/taxation/pdf/NJWithholdingRateTablesPercentageMethod.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "6cce1a68a35747f799797e1c711905a28c3c802caa7f96e636674b08ad6727e8"
   },
   {
     "state": "NM",
     "sourceUrl": "https://realfile.tax.newmexico.gov/FYI-104.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "8a65dabadb112f09b4bc0cb9efea017c98bbc16600990e6c9d619f0ec6bec2da",
     "revision": "Rev. 11/2025"
   },
   {
     "state": "NM",
     "sourceUrl": "https://www.workerscomp.nm.gov/faqs/",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "16abd9ba9001cf120cf9f26401dfc10680b2f81d57c85434760206239f6effa9"
   },
   {
     "state": "NV",
+    "sourceUrl": "https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/26.06.29%20Annual%20Bulletin%20-%20Daily%20Overtime.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "39b58b56a324d782aa0bcd00c27f17af61aaf0b73226d8d96051a111a34b2c4d"
+  },
+  {
+    "state": "NV",
+    "sourceUrl": "https://labor.nv.gov/uploadedFiles/labornvgov/content/Employer/AO-2025-05%20Daily%20Overtime%20or%20Weekly%20Overtime.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "278c77cefe9d14cb6255232388a3f39561db11cb83b60df1e93c31e27c72aae7"
+  },
+  {
+    "state": "NV",
     "sourceUrl": "https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada/",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "926877f0b38e008ed19105f60f8f8b25d1067efce0c43640dd672e6f34643c86"
+  },
+  {
+    "state": "NV",
+    "sourceUrl": "https://www.leg.state.nv.us/nrs/nrs-608.html",
+    "checkedAt": 1796164436665,
+    "textHash": "ea90dafff2b267f9e789097a7785d94ce80630a225bc3f2836ffd3a3af7ef9eb",
+    "revision": "Rev. 9/9/2026"
   },
   {
     "state": "NY",
@@ -654,135 +757,142 @@
   {
     "state": "NY",
     "sourceUrl": "https://www.tax.ny.gov/bus/wt/income_subject.htm",
-    "checkedAt": 1793542193310,
-    "textHash": "9ec0c8ed6b6ee999e8fb6267ebbc353cf613806efe6023ccb264c696ec917697"
+    "checkedAt": 1796164436665,
+    "textHash": "2b54b533c546e0402044adb8870018827540e3ef835bb07c5510679863339797"
   },
   {
     "state": "NY",
     "sourceUrl": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_nyc.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "63fb1130de0751d1c33ed2557db52b1b117801a573fa508b61967b67bd1ee857"
   },
   {
     "state": "NY",
     "sourceUrl": "https://www.tax.ny.gov/pdf/publications/withholding/nys50_t_nys.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "62d0b6c2af8e508024afb2a94aedb52c2f5104ffdf45e4dbaf100cc18d6eb157"
   },
   {
     "state": "NY",
     "sourceUrl": "https://www.wcb.ny.gov/content/main/DisabilityBenefits/employer-disability-benefits.jsp",
-    "checkedAt": 1793542193310,
-    "textHash": "e68bc1e31a4815daa67eb933ab0522aa18f9727049c3acf4e6c9f73b1bead892"
+    "checkedAt": 1796164436665,
+    "textHash": "846129ace12f120b209bdf9745996a957a90b8f53971504591633ff295ebc2bd"
   },
   {
     "state": "OH",
     "sourceUrl": "https://codes.ohio.gov/ohio-revised-code/section-5747.01",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "c588f7e03d7ecdb6beb9dffe6b986872a8b3b704c7fda6a92b90228a107ffc8f"
   },
   {
     "state": "OH",
     "sourceUrl": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/employer_withholding/2026%20Withholding%20Tables/WHT_PercentageMethod_2026.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "05ffccf244e4096102497454a09ea7f3314a0347b9a516a9167b09cb1ff9ed7a"
   },
   {
     "state": "OH",
     "sourceUrl": "https://tax.ohio.gov/business/employer-withholding",
-    "checkedAt": 1793542193310,
-    "textHash": "aa81d80a23660f9c1f5d711ca4802d2136bfe8e30b69728efb066f6ce9c9185e"
+    "checkedAt": 1796164436665,
+    "textHash": "0859009ed93b640dc90a5324f061930cbc040eb8fcf083a018313ef2f9fb64bd"
   },
   {
     "state": "OH",
     "sourceUrl": "https://web.archive.org/web/20260227131034/https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/employer_withholding/2025%20Withholding%20Tables/WHT_PercentageMethod_2025.pdf",
-    "checkedAt": 1793531680738,
-    "textHash": "5b80532574b4f288ebadb0621001545ad85f29f594f1b32778ac5c492fce4093",
-    "unreadable": {
-      "code": "http-429",
-      "reason": "answered 429",
-      "since": 1793542193310
-    }
+    "checkedAt": 1796164436665,
+    "pinned": true
+  },
+  {
+    "state": "OK",
+    "sourceUrl": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/businesses/general/OK-W-4.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "8a12e28b3a3c8bdc6dc7580b1fe0549511b947b146422f3f81a9f0ce921ab0ea",
+    "revision": "Rev. 3-2021"
   },
   {
     "state": "OK",
     "sourceUrl": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/Chapter90-2023.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "3dce9c93da89d01bd0594508c717d92a1ba6c9fab0b6b060647675aead5e97d9"
   },
   {
     "state": "OK",
     "sourceUrl": "https://www.oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/businesses/withholding-tables/WHTables-2026.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "4467d8c968f76aa7a9ee8f02cb8100860c373816df7cf6d681cc8d6a96a2a706",
     "revision": "Rev. 11-2025"
   },
   {
     "state": "OR",
     "sourceUrl": "https://paidleave.oregon.gov/employers/contributions-calculator.html",
-    "checkedAt": 1793542193310,
-    "textHash": "ceb32517b4b16ccca09e08777c45deae66ce99be5bc70a08656553e36a96430a"
+    "checkedAt": 1796164436665,
+    "textHash": "2491cd61b2573400b9f023d3e80be8bb159d7621e8ed5765e992edf370aed1fd"
   },
   {
     "state": "OR",
     "sourceUrl": "https://paidleave.oregon.gov/resources/common-questions.html",
-    "checkedAt": 1793542193310,
-    "textHash": "eb6a7eae70220f2c7400cf71fdb6f07098c214d3b3e0074be4ef994af4071b7a"
+    "checkedAt": 1796164436665,
+    "textHash": "a8031442add9de7289133f020d891d011d92164b0a2b0072f17b0b0b8079db33"
   },
   {
     "state": "OR",
     "sourceUrl": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2026.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "35de8b028f2f75c3a7259467ce56a385bbe0f83708dcd90caa21c96a18c9aba1",
     "revision": "Rev. 12-31-25"
   },
   {
     "state": "OR",
     "sourceUrl": "https://www.oregon.gov/dor/programs/businesses/pages/statewide-transit-tax.aspx",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "70cf8ed22fcb56975b9b739905fe403605202a79d3f39b0d250459fad249ff50"
   },
   {
     "state": "OR",
     "sourceUrl": "https://www.oregonlegislature.gov/bills_laws/ors/ors316.html",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "4d22778971092108ec21b69aaaf22144f7607e5801a2ac9076b4607c2ac77273"
   },
   {
     "state": "OR",
     "sourceUrl": "https://www.portland.gov/revenue/withholding",
-    "checkedAt": 1793542193310,
-    "textHash": "c964768ba50421033f14b4f9f0ecb92c1af14a000e0bddaef0e25e4da1200a02"
+    "checkedAt": 1796164436665,
+    "textHash": "3c065a322dbc98c97a7ceac0b6445eaf3da51fe44bc6c637f91c4ef8db5fecc9"
   },
   {
     "state": "PA",
     "sourceUrl": "https://dced.pa.gov/local-government/local-income-tax-information/",
-    "checkedAt": 1793542193310,
-    "textHash": "46475f6ec81731dc05a854b07bc566428b3f46e8572466464b60a04d5e69022e"
+    "checkedAt": 1796164436665,
+    "textHash": "c62728bbbc6c6beff4a79babcfd9e8cfc88dfec416849dce406e60408222eea1"
   },
   {
     "state": "PA",
     "sourceUrl": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/calculating-contributions--penalties-and-interest",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "413d7814eb50bed9c78f8b8a068a4ff79a08a15df95d8f806ab3c47f5b245195"
   },
   {
     "state": "PA",
     "sourceUrl": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/employee-withholding",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "da761b115f3296f5dfc6ba23ec0540e2db302632031ba80bdbc78f7034e2d57e"
   },
   {
     "state": "PA",
     "sourceUrl": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding",
-    "checkedAt": 1793542193310,
-    "textHash": "3044261948043fc89e3cd72a56611fce875029a895a485a19ac2225a60be7338"
+    "checkedAt": 1796164436665,
+    "textHash": "337634663e523def37e28eedec0c5cb01cc26968d767f741d7f8f6c8f050c527"
   },
   {
     "state": "PA",
     "sourceUrl": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/061/chapter101/s101.6.html&d=reduce",
     "checkedAt": 1793542193310,
-    "textHash": "780dba5f211b72c33c74cb8c64a1d98cd7dcd81de03bfc8eb3e358ad953ad997"
+    "textHash": "780dba5f211b72c33c74cb8c64a1d98cd7dcd81de03bfc8eb3e358ad953ad997",
+    "unreadable": {
+      "code": "error",
+      "reason": "fetch failed",
+      "since": 1796164436665
+    }
   },
   {
     "state": "RI",
@@ -809,27 +919,27 @@
   {
     "state": "RI",
     "sourceUrl": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2025-12/2026%20Withholding%20Tax%20Booklet.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "bcc603a6fff47e3b55ca4d1fdf31d6d351201681d0029b69fa2da64df8919fc9"
   },
   {
     "state": "SC",
     "sourceUrl": "https://dor.sc.gov/sites/dor/files/forms/WH1603F_2026.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "a83c68491d4c3c888a27af49ba032faa5583b9faa659ddea53fa24d1b82c2662",
     "revision": "Rev. 11/4/25"
   },
   {
     "state": "SC",
-    "sourceUrl": "https://www.scstatehouse.gov/code/t12c008.php",
-    "checkedAt": 1793542193310,
+    "sourceUrl": "https://www.scstatehouse.gov/code/t12c008",
+    "checkedAt": 1796164436665,
     "textHash": "2e8f1e0b1286ae31af8a30bf6da52ee4d4cc80aa76e6eebc9d249975cf32022a"
   },
   {
     "state": "SD",
     "sourceUrl": "https://dor.sd.gov/individuals/taxes/",
-    "checkedAt": 1793542193310,
-    "textHash": "40ec2c9ebfc758c7760c07a8ac303af7d75f4efee60234fcdd04b64c0419c348"
+    "checkedAt": 1796164436665,
+    "textHash": "d2bb2f0ed4914d3e0fdf001d9b904eb88e33f4f856d08191ed52bff7fe29cc72"
   },
   {
     "state": "TN",
@@ -845,138 +955,186 @@
   {
     "state": "TX",
     "sourceUrl": "https://tlc.texas.gov/docs/legref/TxConst.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "804febe40f5f10aed156bf6b6cfb00dc7a313d29b141fe171a0b03e76ee0ff4c"
+  },
+  {
+    "state": "US",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/pdf/PLAW-119publ21.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "12905a39411cf5d5a7a4e17bf332ec33359f0c350a857f149e2a95cb58d29dd8"
+  },
+  {
+    "state": "US",
+    "sourceUrl": "https://www.govinfo.gov/content/pkg/USCODE-2024-title29/pdf/USCODE-2024-title29-chap8-sec207.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "3fdce829500e458f9e18604f6633c8bfe6dce3f6335bc8c96489ffa846fb28d4"
+  },
+  {
+    "state": "US",
+    "sourceUrl": "https://www.irs.gov/pub/irs-dft/f1040s1a--dft.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "0164b5f93fb5c3d1d1c85f21e3fed69f4ac9a31cd8c47b793d5dbfa7bd36e77f"
+  },
+  {
+    "state": "US",
+    "sourceUrl": "https://www.irs.gov/pub/irs-pdf/fw4.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "d92405be10a7d524d3f060131dc1575dbb9a499a342426ad8879701e41c3b179"
+  },
+  {
+    "state": "US",
+    "sourceUrl": "https://www.irs.gov/pub/taxpros/fs-2026-13.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "84f2d99472244a6a1044cf8bf58f8f2b3cb1b1e638acc09ffb9d7ba49037532b"
   },
   {
     "state": "UT",
     "sourceUrl": "https://le.utah.gov/xcode/Title59/Chapter10/C59-10-S401_1800010118000101.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "53823e3e0a48e1d91734e09456a806a41b2995e68268f839c52422b769fc422f"
   },
   {
     "state": "UT",
     "sourceUrl": "https://tax.utah.gov/forms-pubs/pub-14/",
-    "checkedAt": 1793542193310,
-    "textHash": "a2db692c676bae09ce99809487dc44162e654ff2e4f37bfe845ce04294f21698",
+    "checkedAt": 1796164436665,
+    "textHash": "3c368cbf36ec7cb434333dcc56c1f8a1e1a88cebe7d6399b7cd4cf6e564c91a1",
     "revision": "Rev. 04/26"
   },
   {
     "state": "UT",
     "sourceUrl": "https://web.archive.org/web/20260114210054/https://files.tax.utah.gov/tax/forms/pubs/pub-14.pdf",
-    "checkedAt": 1793542193310,
-    "textHash": "678a93d6f0941a61328a068e0d2c3c26c22fb247d8aefef29b9b68d1798be012"
+    "checkedAt": 1796164436665,
+    "pinned": true
   },
   {
     "state": "VA",
     "sourceUrl": "https://law.lis.virginia.gov/vacode/title58.1/chapter3/section58.1-460/",
-    "checkedAt": 1793542193310,
-    "textHash": "25fef37c5555770e6e0dbf30e573b72cfe44b4f3879fa1550600da4fac817eee",
+    "checkedAt": 1796164436665,
+    "textHash": "3dfa16dec3274913b5d2cf71e5a6b190fd064edafcdc2b16e0810e4ce8aabb64",
     "volatile": true
   },
   {
     "state": "VA",
     "sourceUrl": "https://www.tax.virginia.gov/sites/default/files/vatax-pdf/employer-withholding-instructions.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "a657b74216886e48453e6b4cacb756c4293dbebf1d87749f98172003550225a6",
     "revision": "Rev. 10/26"
   },
   {
     "state": "VT",
     "sourceUrl": "https://legislature.vermont.gov/statutes/section/32/151/05841",
-    "checkedAt": 1793542193310,
-    "textHash": "0c8c18dcf11e1521efb9ed13fd92d14ca13f2f53d46263fff13dee65c881c953"
+    "checkedAt": 1796164436665,
+    "textHash": "47170a0db7d0db10684aa1b134dfb025d15ef24045788922330eda38e716d84a"
   },
   {
     "state": "VT",
     "sourceUrl": "https://tax.vermont.gov/business/child-care-contribution",
-    "checkedAt": 1793542193310,
-    "textHash": "95fd4f815d3601419ff55e9c37e994531aca28efd00bbaab51388e68a43d185e"
+    "checkedAt": 1796164436665,
+    "textHash": "1c86b3b63a4feb1fc0b9571c90ef06c070f2496f1b9175a57e284490c6990a9a"
   },
   {
     "state": "VT",
     "sourceUrl": "https://tax.vermont.gov/sites/tax/files/documents/GB-1210-2026.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "3ba27394a81d92ef8ae7d3ef17ff1d3e2335008bc870f139a45f7fc3c75114a4"
   },
   {
     "state": "WA",
     "sourceUrl": "https://dor.wa.gov/income-tax",
-    "checkedAt": 1793542193310,
-    "textHash": "dfbbec57a8e76c45683735cba157308b57d1075727fccf4625683e6bef1c22e1",
+    "checkedAt": 1796164436665,
+    "textHash": "5e1b429aa15dcb8437c27ecc1a9a788bdc3663b4a91b356e6c8320e64c7528c1",
     "finalUrl": "https://dor.wa.gov/taxes-rates/income-tax"
   },
   {
     "state": "WA",
+    "sourceUrl": "https://lni.wa.gov/forms-publications/f101-002-000.pdf",
+    "checkedAt": 1796164436665,
+    "textHash": "b65246e04487b3fddc7a16196b3648d8cd7792cc45c611cc0d5e68edbf9ec67d"
+  },
+  {
+    "state": "WA",
     "sourceUrl": "https://paidleave.wa.gov/app/uploads/2021/12/Employer-Wage-Reporting-and-Premiums-Toolkit-v25.1-2026.06.26.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "715fb0ac40e5d87c58902276948a270132636c28ae5dbe34ff5a556bbbddd25c"
   },
   {
     "state": "WA",
     "sourceUrl": "https://paidleave.wa.gov/updates/",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "a661f7bd54ed0ad0eab177a0a45ecb588b1a4cb55fb5fe8517fe2d7f55a931da"
   },
   {
     "state": "WA",
     "sourceUrl": "https://wacaresfund.wa.gov/employers",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "9460c8e7ad2c7c538c541589d8006e1ccaf4dc225e53a17c1f914303036cbc9c"
   },
   {
     "state": "WI",
     "sourceUrl": "https://docs.legis.wisconsin.gov/statutes/statutes/71/i/01/13",
     "checkedAt": 1793542193310,
-    "textHash": "d9ef288be8ce43182c1ade19496c1aa443fe11ac512c3f5ed81667345f247ebd"
+    "textHash": "d9ef288be8ce43182c1ade19496c1aa443fe11ac512c3f5ed81667345f247ebd",
+    "unreadable": {
+      "code": "error",
+      "reason": "fetch failed",
+      "since": 1796164436665
+    }
   },
   {
     "state": "WI",
     "sourceUrl": "https://www.revenue.wi.gov/DOR%20Publications/pb166.pdf",
     "checkedAt": 1793542193310,
-    "textHash": "cfa2d9a0f2235cd5dcf897b0393cb53e3067f50085ebdbcf2424b7186d5f63d1"
-  },
-  {
-    "state": "WV",
-    "sourceUrl": "https://code.wvlegislature.gov/11-21-12/",
-    "checkedAt": 1793542193310,
-    "textHash": "0b0b7bc8f9696169b8a7f089647d9937bea7df9d1f6c8604a0fa51a131a74ac9",
-    "volatile": true
-  },
-  {
-    "state": "WV",
-    "sourceUrl": "https://tax.wv.gov/Documents/Withholding/it100.1a.pdf",
-    "checkedAt": 1793531680738,
+    "textHash": "cfa2d9a0f2235cd5dcf897b0393cb53e3067f50085ebdbcf2424b7186d5f63d1",
     "unreadable": {
-      "code": "http-404",
-      "reason": "answered 404",
-      "since": 1793531680738
+      "code": "error",
+      "reason": "fetch failed",
+      "since": 1796164436665
     }
   },
   {
     "state": "WV",
+    "sourceUrl": "https://code.wvlegislature.gov/11-21-12/",
+    "checkedAt": 1796164436665,
+    "textHash": "3fe18a64f17d848c606c3206d560e0f262ae418f5f6016036250ce945d73ccbb",
+    "volatile": true
+  },
+  {
+    "state": "WV",
+    "sourceUrl": "https://tax.wv.gov/Business/Withholding/HelpAndGeneralInformation/Pages/WithholdingHelpAndGeneralInformation.aspx",
+    "checkedAt": 1796164436665,
+    "textHash": "5e19cb5d4191c8dc9b60f3a435680f5893a64cdfcb3dc853354b51a0fc7e920d"
+  },
+  {
+    "state": "WV",
     "sourceUrl": "https://tax.wv.gov/Documents/Withholding/it100.2a.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "b5f2c02e327c18fef838e984e5514dac14c7c01483f6536af40dce0fab16b21d"
   },
   {
     "state": "WV",
     "sourceUrl": "https://tax.wv.gov/Documents/Withholding/it104.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "54a0fde2a592e9fba81c39b99a1ffadf432dae99a95086a884e0acc20e57d91c",
     "revision": "Rev. 03/2023"
   },
   {
     "state": "WV",
+    "sourceUrl": "https://web.archive.org/web/20251001233921/https://tax.wv.gov/Documents/Withholding/it100.1a.pdf",
+    "checkedAt": 1796164436665,
+    "pinned": true
+  },
+  {
+    "state": "WV",
     "sourceUrl": "https://www.charlestonwv.gov/sites/default/files/documents/2018-02/CITY%20SERVICE%20FEE%20OVERVIEW%20revised%202-2018.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "2c6ef7f05f66b67fbea915d7840c06109349c390b85802e2106d0818c2c6d48d",
     "revision": "Rev. 2/2018"
   },
   {
     "state": "WY",
     "sourceUrl": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
-    "checkedAt": 1793542193310,
+    "checkedAt": 1796164436665,
     "textHash": "ffa00f0d84d89b9de6a27813b5550c969525466457d2416af023fc717229ff55"
   }
 ]
