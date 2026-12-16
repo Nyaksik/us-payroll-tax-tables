@@ -1,4 +1,4 @@
-# US payroll withholding tables, 2026
+# US payroll withholding tables
 
 Machine-readable federal, FICA and state income tax withholding tables for United States
 payroll, together with the published worked examples each verified state is checked
@@ -7,15 +7,28 @@ against.
 Every figure here was read out of a revenue department document and carries a link to it.
 Nothing was inferred, averaged or copied from another aggregator.
 
-## What is in here
+## Choosing a year
+
+Each directory under `data/tax/` covers one calendar year. Federal tables can be
+available before every state schedule has been added. Check the entry in effect
+on the pay date. A [placeholder](./SCHEMA.md#placeholders) means the year's
+withholding is unavailable for that state. Only `taxType: "none"` indicates a
+state with no wage income tax.
+
+An incomplete year may have no control examples file until its first verified
+graduated schedule arrives. A populated schedule with `verified: false` has a
+source and explains the outstanding check in `sourceNote`.
+
+## Files, using 2026 as an example
 
 | Path                                       | What it holds                                                              |
 | ------------------------------------------ | -------------------------------------------------------------------------- |
 | `data/tax/2026/federal.json`               | IRS Publication 15-T percentage method, standard and Step 2 schedules       |
 | `data/tax/2026/fica.json`                  | Social Security and Medicare rates, wage base and Additional Medicare       |
-| `data/tax/2026/state-income-tax.json`      | 55 state withholding entries across 51 jurisdictions                        |
+| `data/tax/2026/information-returns.json`   | Information return reporting thresholds                                     |
+| `data/tax/2026/state-income-tax.json`      | State withholding entries across 51 jurisdictions                           |
 | `data/tax/2026/state-other-withholding.json` | State disability, family leave and other mandatory employee withholdings  |
-| `data/tax/2026/control-examples.json`      | 140 published calculations the tables are tested against                    |
+| `data/tax/2026/control-examples.json`      | Published calculations the tables are tested against                        |
 | `data/source-checks.json`                  | When each source URL was last fetched, and the hash of the text then        |
 | `data/tax/2026/control-examples.csv`       | The control examples again, as a table                                      |
 | `data/source-checks.csv`                   | The source journal again, as a table                                        |
@@ -26,7 +39,7 @@ The two CSV files are derived from the JSON beside them, written by the mirror o
 run and never by hand, so they cannot drift from it. They exist so that a catalogue can
 show the rows as a table, which it does for CSV and not for JSON. The JSON is the source:
 a column is the union of every key any row carries, and a nested value, such as the
-exemption counts of an Indiana example, sits in its cell as JSON. The other four files
+exemption counts of an Indiana example, sits in its cell as JSON. The other files
 are objects and maps, and a CSV of them would have to invent its columns.
 
 ## How it is verified
@@ -62,29 +75,12 @@ document it came from. A row's `note` says why it is the row it is: which cell o
 table it reads, why the pair either side of a bracket edge is a pair, where its `tolerance`
 comes from.
 
-## The two states that carry no such example
-
-Colorado and the District of Columbia are the entries with `verified: false`. Neither is a
-tail of work left undone. There is nothing of the state's own to close them with:
-
-- **Colorado.** DR 1098 states the four steps of the calculation and prints no worked
-  example. What the department calls an electronic calculator is that same worksheet in a
-  spreadsheet, with the allowance typed in by hand.
-- **District of Columbia.** No withholding booklet has been published since FR-230
-  Rev. 11/17. OTR Tax Notice 2022-08 sends employers to the current rate schedule and to
-  the federal allowance amount instead, which is the $4,300 of IRS Publication 15-T (2026)
-  the entry carries.
-
-Their figures are entered and sourced like every other entry. What is missing is the
-state's own answer to check them against, and the entry says so in `sourceNote`.
-
 ## Where these tables are used
 
 They are the tables behind [PayStub Desk](https://paystubdesk.com), a pay stub generator,
 and its per-state paycheck calculators.
-The same files run in production; this repository mirrors them from the application's
-`main` branch, so what is published here is what is computed with, not a copy kept
-alongside.
+This repository mirrors the application's `main` branch. A new year can appear
+here before the application release that uses it.
 
 ## Licence
 
@@ -108,6 +104,6 @@ them: the structure, the notes and the control examples.
 node validate.mjs
 ```
 
-No dependencies. It checks the shape of every file, that each verified graduated entry has
-at least one control example that selects it, that each control example names a state the
-tables carry, and that each `sourceUrl` appears in the source-check journal.
+No dependencies. The validator reports coverage by year. It requires a control
+example for every verified graduated entry and rejects examples that select a
+placeholder. A source URL missing from the refetch journal produces a warning.

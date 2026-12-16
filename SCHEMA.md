@@ -40,13 +40,30 @@ A state holds a **list** of entries, not one table. Each applies from its own
 `effectiveFrom` is not after that date. Georgia, Indiana, Ohio and Utah carry two entries
 for 2026, because their tables changed mid-year.
 
-### On every entry
+### Placeholders
+
+A partial year can include a state before its schedule is available. The following
+four fields, with exactly these three empty arrays, identify a placeholder.
+
+```json
+{
+  "effectiveFrom": "2027-01-01",
+  "taxType": "graduated",
+  "verified": false,
+  "brackets": { "single": [], "married_jointly": [], "head_of_household": [] }
+}
+```
+
+Treat its withholding as unavailable. It supplies no figure and carries no
+`sourceUrl` or `sourceNote`. A control example must select a populated entry.
+
+### On every populated entry
 
 | Key             | Meaning                                                                                                  |
 | --------------- | -------------------------------------------------------------------------------------------------------- |
 | `effectiveFrom` | ISO date the entry applies from                                                                            |
-| `taxType`       | `graduated` (44), `flat` (1), `elected_rate` (1), or `none` (9) for a state with no wage income tax        |
-| `verified`      | `true` only where a control example reproduces the state's own published answer. False on `CO` and `DC`   |
+| `taxType`       | `graduated`, `flat`, `elected_rate`, or `none` for a state with no wage income tax                             |
+| `verified`      | Whether the entry has passed the checks described in the README. A false value requires a `sourceNote`   |
 | `sourceUrl`     | The document the figures were read out of                                                                  |
 
 ### On some entries, whatever the calculation
@@ -121,6 +138,8 @@ does rather than after the state.
 ## `data/tax/<year>/control-examples.json`
 
 An array. One row is one published calculation the tables are checked against.
+The file may be absent only when the year has placeholders and no verified
+graduated entries. In that case there is no corresponding CSV either.
 
 | Key                        | Meaning                                                                                                       |
 | -------------------------- | --------------------------------------------------------------------------------------------------------------- |
