@@ -18,4 +18,5 @@ jobs:
           node-version: 22
       # No install step: the validator has no dependencies, which is the point
       # of it. Anyone who cloned the data can run the same command.
+      - run: node --test validate.test.mjs
       - run: node validate.mjs

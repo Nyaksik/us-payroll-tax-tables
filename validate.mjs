@@ -35,6 +35,22 @@ function read(path) {
   return JSON.parse(readFileSync(join(root, path), 'utf8'))
 }
 
+// Only this exact record carries no figure. An additional field could hold
+// another schedule or a rate and must go through the ordinary source checks.
+function isPlaceholder(entry) {
+  const { taxType, verified, brackets } = entry
+  const statuses = ['single', 'married_jointly', 'head_of_household']
+  return (
+    taxType === 'graduated' &&
+    verified === false &&
+    Object.hasOwn(entry, 'effectiveFrom') &&
+    Object.keys(entry).length === 4 &&
+    brackets != null &&
+    Object.keys(brackets).length === statuses.length &&
+    statuses.every((key) => Array.isArray(brackets[key]) && brackets[key].length === 0)
+  )
+}
+
 /**
  * Every citation is an https URL, and `noteSourceUrl` alone may be a list of
  * them, which is what SCHEMA.md promises. A consumer collecting the sources reads
@@ -100,13 +116,13 @@ for (const year of years) {
   }
 
   const { states } = read(`${dir}/state-income-tax.json`)
-  const controls = read(`${dir}/control-examples.json`)
 
   if (!states || typeof states !== 'object') {
     problems.push(`${dir}/state-income-tax.json carries no states`)
     continue
   }
 
+  let placeholders = 0
   for (const [code, entries] of Object.entries(states)) {
     if (!Array.isArray(entries) || !entries.length) {
       problems.push(`${code} carries no entries`)
@@ -117,7 +133,7 @@ for (const year of years) {
     for (const entry of entries) {
       const where = `${code} ${entry.effectiveFrom}`
 
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(entry.effectiveFrom ?? ''))
+      if (typeof entry.effectiveFrom !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(entry.effectiveFrom))
         problems.push(`${code} has an entry with no effectiveFrom`)
       else if (entry.effectiveFrom <= previous)
         problems.push(`${where} does not come after ${previous}: entries must be in order`)
@@ -127,6 +143,10 @@ for (const year of years) {
         problems.push(`${where} has taxType ${JSON.stringify(entry.taxType)}`)
 
       if (typeof entry.verified !== 'boolean') problems.push(`${where} does not say verified`)
+      if (isPlaceholder(entry)) {
+        placeholders++
+        continue
+      }
       if (!entry.sourceUrl) problems.push(`${where} names no source`)
       else if (!watched.has(entry.sourceUrl))
         // A warning and not a failure, and the reason changed with the journal.
@@ -145,6 +165,12 @@ for (const year of years) {
     }
   }
 
+  // The first verified graduated entry below requires a matching control
+  // even in a year that still has placeholders.
+  const file = `${dir}/control-examples.json`
+  const hasControls = existsSync(join(root, file))
+  if (!hasControls && !placeholders) problems.push(`${file} is missing`)
+  const controls = hasControls ? read(file) : []
   const codes = new Set(Object.keys(states))
   const selected = new Set()
 
@@ -162,6 +188,7 @@ for (const year of years) {
     // no pay date would ever reach.
     const entry = entryFor(states[control.state], control.payDate ?? `${year}-12-31`)
     if (!entry) problems.push(`${where} selects no entry of ${control.state}`)
+    else if (isPlaceholder(entry)) problems.push(`${where} selects a placeholder`)
     else selected.add(entry)
   }
 
@@ -183,7 +210,9 @@ for (const year of years) {
 
   const verified = Object.values(states).flat().filter((entry) => entry.verified).length
   const total = Object.values(states).flat().length
-  notes.push(`${year}: ${total} entries, ${verified} verified, ${controls.length} control examples`)
+  notes.push(
+    `${year}: ${total} entries, ${placeholders} placeholders, ${verified} verified, ${controls.length} control examples`,
+  )
 }
 
 // Sources the journal holds and could not read. Not a warning: half of these
