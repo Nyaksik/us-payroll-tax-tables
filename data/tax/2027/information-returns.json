@@ -1,0 +1,11 @@
+{
+  "year": 2027,
+  "source": "Rev. Proc. 2026-35, section 3.52 (Payment Reporting Threshold), the inflation adjustments for 2027",
+  "sourceUrl": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+  "verified": true,
+  "verifiedOn": "2026-11-18",
+  "note": "Section 3.52 reads 'For payments made in calendar year 2027, the reporting threshold for payments described in section 6041(a) is $2,100.' Nonemployee compensation in box 1 of Form 1099-NEC is a payment described in section 6041(a), and the $2,000 of 2026 is the base the statute indexes from 2027 onward. Below it the form is not required; it is still made, and says so.",
+  "form1099Nec": {
+    "filingThreshold": 2100
+  }
+}

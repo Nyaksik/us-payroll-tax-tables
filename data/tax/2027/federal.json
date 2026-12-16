@@ -1,0 +1,79 @@
+{
+  "year": 2027,
+  "source": "IRS Publication 15-T (2027), Worksheet 1A (p. 10) and Percentage Method Tables for Automated Payroll Systems (p. 12), Form W-4 from 2020 or later",
+  "sourceUrl": "https://www.irs.gov/pub/irs-pdf/p15t.pdf",
+  "verified": true,
+  "verifiedOn": "2026-12-16",
+  "note": "Each row holds the adjusted annual wage threshold, base amount and rate above the threshold. Use the published Step 2 thresholds and bases directly. Halving the standard schedule would retain fractions that the final publication rounds away. Checked all 48 rows and line 1g against the December 2, 2026 edition. At the wage row midpoints, all 4,242 results for the four supported pay frequencies were within $0.50 of the IRS whole-dollar amounts on pages 14–25.",
+  "standardDeductionAdjustment": {
+    "single": 8600,
+    "married_jointly": 12900,
+    "head_of_household": 8600
+  },
+  "brackets": {
+    "standard": {
+      "single": [
+        [0, 0, 0.0],
+        [8000, 0, 0.1],
+        [20800, 1280.0, 0.12],
+        [60025, 5987.0, 0.22],
+        [117125, 18549.0, 0.24],
+        [216325, 42357.0, 0.32],
+        [272550, 60349.0, 0.35],
+        [669375, 199237.75, 0.37]
+      ],
+      "married_jointly": [
+        [0, 0, 0.0],
+        [20300, 0, 0.1],
+        [45900, 2560.0, 0.12],
+        [124350, 11974.0, 0.22],
+        [238550, 37098.0, 0.24],
+        [436950, 84714.0, 0.32],
+        [549400, 120698.0, 0.35],
+        [813950, 213290.5, 0.37]
+      ],
+      "head_of_household": [
+        [0, 0, 0.0],
+        [16325, 0, 0.1],
+        [34575, 1825.0, 0.12],
+        [85975, 7993.0, 0.22],
+        [125425, 16672.0, 0.24],
+        [224625, 40480.0, 0.32],
+        [280875, 58480.0, 0.35],
+        [677675, 197360.0, 0.37]
+      ]
+    },
+    "higher": {
+      "single": [
+        [0, 0, 0.0],
+        [8300, 0, 0.1],
+        [14700, 640.0, 0.12],
+        [34313, 2993.5, 0.22],
+        [62863, 9274.5, 0.24],
+        [112463, 21178.5, 0.32],
+        [140575, 30174.5, 0.35],
+        [338988, 99618.88, 0.37]
+      ],
+      "married_jointly": [
+        [0, 0, 0.0],
+        [16600, 0, 0.1],
+        [29400, 1280.0, 0.12],
+        [68625, 5987.0, 0.22],
+        [125725, 18549.0, 0.24],
+        [224925, 42357.0, 0.32],
+        [281150, 60349.0, 0.35],
+        [413425, 106645.25, 0.37]
+      ],
+      "head_of_household": [
+        [0, 0, 0.0],
+        [12463, 0, 0.1],
+        [21588, 912.5, 0.12],
+        [47288, 3996.5, 0.22],
+        [67013, 8336.0, 0.24],
+        [116613, 20240.0, 0.32],
+        [144738, 29240.0, 0.35],
+        [343138, 98680.0, 0.37]
+      ]
+    }
+  }
+}

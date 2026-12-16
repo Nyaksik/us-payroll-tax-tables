@@ -1,7 +1,7 @@
 {
   "year": 2026,
   "source": "IRS Publication 15-T (2026), Worksheet 1A — Percentage Method Tables for Automated Payroll Systems, annual payroll period, Form W-4 from 2020 or later",
-  "sourceUrl": "https://www.irs.gov/publications/p15t",
+  "sourceUrl": "https://www.irs.gov/pub/irs-prior/p15t--2026.pdf",
   "verified": true,
   "verifiedOn": "2026-08-20",
   "note": "A row is [adjusted annual wage threshold, base amount, rate above the threshold]. The higher table corresponds to the Step 2 checkbox: it was checked row by row as (standard threshold + deduction) / 2 and (standard base) / 2, and the relation holds on all 24 rows.",

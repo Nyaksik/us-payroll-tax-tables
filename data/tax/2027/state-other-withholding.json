@@ -1,0 +1,122 @@
+{
+  "year": 2027,
+  "states": {
+    "AK": [
+      {
+        "key": "ak_ui",
+        "label": "AK Unemployment Insurance",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.005,
+            "base": "gross_less_pre_tax",
+            "annualWageBase": 56900,
+            "verified": true,
+            "sourceUrl": "https://labor.alaska.gov/estax/2027-experience-rates.html",
+            "baseSourceUrl": "https://labor.alaska.gov/estax/documents/taxbook.pdf",
+            "sourceNote": "Alaska Department of Labor and Workforce Development, 2027 Unemployment Insurance Tax Rates, updated December 15, 2026. The taxable wage base is $56,900 and the employee rate is 0.50% in all 21 rate classes from January 1 through December 31, 2027. The Employment Security Tax Handbook (April 2024), pages 9 and 12-13, caps contributions per employee and includes reported tips in wages. Pages 18-21 exclude deductions for employer-established retirement plans and qualifying Section 125 benefits such as health insurance, disability coverage, FSAs and HSAs. The generator subtracts all pre-tax deductions. This understates wages for cafeteria plan deductions for dependent care, adoption assistance or group legal services. It overstates wages for qualifying Roth deferrals or medical premiums paid through the employer if entered as after-tax deductions. Page 29 exempts employees of reimbursable employers. The generator assumes a contributory employer.",
+            "note": "Alaska workers at contributory employers pay a share of unemployment insurance until their wages reach the annual limit."
+          }
+        ]
+      }
+    ],
+    "NJ": [
+      {
+        "key": "nj_ui_wf_swf",
+        "label": "NJ UI/WF/SWF",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.00425,
+            "base": "gross",
+            "annualWageBase": 46400,
+            "verified": true,
+            "sourceUrl": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
+            "baseSourceUrl": "https://www.nj.gov/labor/ea/help/employer_handbook/taxes_wages.shtml",
+            "sourceNote": "New Jersey Division of Employer Accounts, annual rate table for 2027, row Worker, January 1, 2027 to December 31, 2027: U.I. 0.003825 and W.F./S.W.F. 0.000425, and the same page prints the 2027 Taxable Wage Base (UI and WF/SWF - workers and employers, TDI - employers) of $46,400. The two are one deduction and one figure in box 14 of the W-2, so they are one record here and the rate is their sum, as in 2026. Read on 2026-11-18. The base follows the Employer Handbook, which counts both Section 125 cafeteria plan contributions and employee payments into deferred compensation plans as taxable remuneration, so nothing comes off the pay before this rate is applied. Tips are inside it too: the handbook deems payments made under an agreement allowing service charges in lieu of tips to be remuneration, and counts gratuities received in the course of employment from other than the employer as wages where the employee reports them to the employer in writing. The condition is not modelled: an earnings line marked as tips is charged in full.",
+            "note": "New Jersey's unemployment, workforce development and supplemental workforce funds, which the worker pays into beside the employer and the W-2 reports as one figure."
+          }
+        ]
+      },
+      {
+        "key": "nj_tdi",
+        "label": "NJ Temporary Disability Insurance",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.0024,
+            "base": "gross",
+            "annualWageBase": 177100,
+            "verified": true,
+            "sourceUrl": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
+            "baseSourceUrl": "https://www.nj.gov/labor/ea/help/employer_handbook/taxes_wages.shtml",
+            "sourceNote": "New Jersey Division of Employer Accounts, annual rate table for 2027, row Worker, January 1, 2027 to December 31, 2027: D.I. 0.0024, on the 2027 Taxable Wage Base (TDI, FLI - workers only) of $177,100 the same page prints. That ceiling is the one the state sets for workers, not the $46,400 it sets for employers and for unemployment insurance. The department's own TDI page still describes 2026 on the day it was read, so the rate table is cited. Read on 2026-11-18. The base follows the Employer Handbook, which counts both Section 125 cafeteria plan contributions and employee payments into deferred compensation plans as taxable remuneration. Tips are inside it too: the handbook deems payments made under an agreement allowing service charges in lieu of tips to be remuneration, and counts gratuities received from other than the employer as wages where the employee reports them to the employer in writing. The condition is not modelled: an earnings line marked as tips is charged in full.",
+            "note": "New Jersey's temporary disability insurance, which workers pay for through deductions taken out of their paychecks."
+          }
+        ]
+      },
+      {
+        "key": "nj_fli",
+        "label": "NJ Family Leave Insurance",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.0024,
+            "base": "gross",
+            "annualWageBase": 177100,
+            "verified": true,
+            "sourceUrl": "https://www.nj.gov/labor/ea/employer-services/rate-info/",
+            "baseSourceUrl": "https://www.nj.gov/labor/ea/help/employer_handbook/taxes_wages.shtml",
+            "sourceNote": "New Jersey Division of Employer Accounts, annual rate table for 2027, row Worker, January 1, 2027 to December 31, 2027: F.L.I 0.0024, on the 2027 Taxable Wage Base (TDI, FLI - workers only) of $177,100. Family leave insurance shares the worker ceiling with temporary disability insurance and carries a rate of its own. Read on 2026-11-18. The base follows the Employer Handbook, which counts both Section 125 cafeteria plan contributions and employee payments into deferred compensation plans as taxable remuneration. Tips are inside it too: the handbook deems payments made under an agreement allowing service charges in lieu of tips to be remuneration, and counts gratuities received from other than the employer as wages where the employee reports them to the employer in writing. The condition is not modelled: an earnings line marked as tips is charged in full.",
+            "note": "New Jersey's family leave insurance is financed entirely by worker payroll deductions; employers do not contribute to the programme at all."
+          }
+        ]
+      }
+    ],
+    "WA": [
+      {
+        "key": "wa_pfml",
+        "label": "WA Paid Family and Medical Leave",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.008484,
+            "base": "gross",
+            "excludesTips": true,
+            "annualWageBase": 192300,
+            "verified": true,
+            "sourceUrl": "https://paidleave.wa.gov/updates/",
+            "baseSourceUrl": "https://paidleave.wa.gov/app/uploads/2021/12/Employer-Wage-Reporting-and-Premiums-Toolkit-v25.1-2026.06.26.pdf",
+            "sourceNote": "Paid Leave updates, 2027 Paid Family & Medical Leave Premiums, Starting Jan. 1, 2027: the premium rate will be 1.2 percent, employers will pay 29.3 percent of the total premium and employees will pay 70.7 percent, written out on the same page as Gross wages x .012 = total premium and Total premium x .707 = maximum employee share. The rate stored is the employee's share, 0.012 x 0.707, because the state publishes the two constants and not their product. Premiums stop at the Social Security cap, and for 2027 that is SSA's $192,300; annualWageBase repeats the base in fica.json, and a test holds the two together. Second Substitute House Bill 2345 changes how the premium divides between family and medical leave from 2027 without changing how the total divides between employee and employer, and only the latter is stored here. Read on 2026-11-18. Employer Toolkit v25.1, June 2026, page 16: Paid Leave and WA Cares use the same definition of gross wages, gross wages are the employees' gross wages without tips as defined in RCW 50A.05.010 and WAC 192-510-025, and tips head the list of what wages do not include. Nothing else comes off: the exclusions listed beside tips are payments by the employer, not the employee's own pre-tax deferrals, so the base is gross pay with tips taken out and cafeteria plan and retirement deferrals left in. The two programmes are tied to that one definition by law as well as by the toolkit: RCW 50B.04.010(16) gives WA Cares the meaning of remuneration from RCW 50A.05.010, and RCW 50A.05.010(22)(d)(i) says remuneration does not include the payment of tips. Both read on 2026-09-01.",
+            "note": "Washington's paid family and medical leave premium. The employee pays 70.7 per cent of it, unless the employer has chosen to cover that share as well, and it is not charged on tips."
+          }
+        ]
+      },
+      {
+        "key": "wa_cares",
+        "label": "WA Cares",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.0058,
+            "base": "gross",
+            "excludesTips": true,
+            "verified": true,
+            "sourceUrl": "https://wacaresfund.wa.gov/employers",
+            "baseSourceUrl": "https://paidleave.wa.gov/app/uploads/2021/12/Employer-Wage-Reporting-and-Premiums-Toolkit-v25.1-2026.06.26.pdf",
+            "sourceNote": "WA Cares Fund, employers: the premium is 0.58 percent of an employee's gross wages, Gross wages x .0058 = total premium for employee, and unlike Paid Leave premium contributions are not capped at the taxable maximum for social security, so the entry carries no annualWageBase. The employee pays the whole of it: the same page says an employer pays no share of these contributions and may elect to pay some or all of the employee's share on their behalf, which is a choice about who settles the bill and not about how much the state charges. Employer Toolkit v25.1, June 2026, page 16: Paid Leave and WA Cares use the same definition of gross wages, gross wages are the employees' gross wages without tips as defined in RCW 50A.05.010 and WAC 192-510-025, and tips head the list of what wages do not include. Nothing else comes off: the exclusions listed beside tips are payments by the employer, not the employee's own pre-tax deferrals, so the base is gross pay with tips taken out and cafeteria plan and retirement deferrals left in. The two programmes are tied to that one definition by law as well as by the toolkit: RCW 50B.04.010(16) gives WA Cares the meaning of remuneration from RCW 50A.05.010, and RCW 50A.05.010(22)(d)(i) says remuneration does not include the payment of tips. Both read on 2026-09-01. The rate is set by law rather than by year, and the page states it without one; reopened for 2027 on 2026-11-18 and saying the same.",
+            "note": "A contribution to Washington's long-term care fund, charged at one rate whatever the employee earns and not charged on tips. An employee who qualifies for one may apply to the state for an exemption."
+          }
+        ]
+      },
+      {
+        "key": "wa_lni_workers_comp",
+        "label": "WA L&I Workers' Compensation",
+        "unmodelled": true,
+        "employerElects": true,
+        "note": "Washington's workers' compensation insurance is bought from Labor and Industries, and the employer may collect part of the premium from its workers through payroll deduction: up to half of the medical aid fund rate, the stay at work rate and the supplemental pension fund assessment. Some employers choose not to and pay the whole premium themselves. Where it is taken, the deduction is a rate per hour worked, set for each risk classification and printed on the employer's own rate notice, so the line is named here without an amount: it follows the hours and the employer's classification, not the wages.",
+        "sourceUrl": "https://lni.wa.gov/forms-publications/f101-002-000.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,887 @@
+{
+  "year": 2027,
+  "note": "Each state has a list of entries. Each applies from its effective date until the next entry begins. A graduated entry with empty brackets and no other schedule is a placeholder. It has no figure or source and the engine reports it as unavailable. Other entries link to the state's primary source. A false verified flag on a populated entry means the figure still needs a check for 2027.",
+  "states": {
+    "AL": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "AK": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "none",
+        "verified": true,
+        "note": "No state income tax is withheld from wages in Alaska.",
+        "sourceUrl": "https://tax.alaska.gov/programs/programs/index.aspx?10001",
+        "sourceNote": "The Tax Division keeps a page for the personal income tax in order to say that there is none, and it says it in the form a payroll tool needs rather than the general one: the state does not have an individual income tax, therefore no employee withholding for state income tax is required. Reopened for 2027 on 2026-11-18 through the copy the monthly source check took on 2026-11-10, the host refusing this network, and saying the same."
+      }
+    ],
+    "AZ": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "AR": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "CA": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "CO": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "CT": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "DE": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "DC": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "FL": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "none",
+        "verified": true,
+        "note": "No state income tax is withheld from wages in Florida.",
+        "sourceUrl": "https://www.flsenate.gov/Laws/Constitution#A7S05",
+        "sourceNote": "The prohibition is constitutional here rather than administrative, so there is no department page to cite and no rate a legislature could set on its own. Article VII, section 5(a) bars the state, or anyone under its authority, from levying a tax upon the income of natural persons who are residents or citizens of the state in excess of the aggregate of amounts that may be credited upon or deducted from a similar tax levied by the United States or any state. Florida levies none, so nothing comes out of wages. Reopened for 2027 on 2026-11-18 and saying the same."
+      }
+    ],
+    "GA": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "HI": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "ID": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "IL": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "IN": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "IA": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "KS": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "KY": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "LA": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "ME": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "MD": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "MA": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "MI": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "MN": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "MS": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "MO": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "MT": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "NE": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "NV": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "none",
+        "verified": true,
+        "note": "No state income tax is withheld from wages in Nevada.",
+        "sourceUrl": "https://tax.nv.gov/about-nevada-department-of-taxation/income-tax-in-nevada/",
+        "sourceNote": "The department keeps a page named for the tax it does not levy: Nevada imposes no state income tax on individuals and takes no part in administering the federal one. Reopened for 2027 on 2026-11-18 and saying the same."
+      }
+    ],
+    "NH": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "none",
+        "verified": true,
+        "note": "No state income tax is withheld from wages in New Hampshire.",
+        "sourceUrl": "https://www.revenue.nh.gov/taxes-glance/interest-dividends-tax",
+        "sourceNote": "New Hampshire taxed interest and dividends and never wages, which is why the department states both halves on the one page: the state has no income tax on an individual's reported W-2 wages, and the Interest and Dividends tax is repealed for taxable periods beginning after 31 December 2024. Nothing was ever withheld from wages for that tax, so its repeal changes nothing on a pay stub and the page is cited for the first half. Read on the page itself on 2026-09-01, which also moved the citation to the path the site serves: the one stored before, with the 'and' in it, loads but lands the reader here. Reopened for 2027 on 2026-11-18 through the copy the monthly source check took on 2026-11-08, the host refusing this network, and saying the same."
+      }
+    ],
+    "NJ": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "sourceUrl": "https://www.nj.gov/treasury/taxation/pdf/NJWithholdingRateTablesPercentageMethod.pdf",
+        "taxableWageBase": "gross_less_retirement",
+        "baseSourceUrl": "https://www.nj.gov/treasury/taxation/pdf/current/njwt.pdf",
+        "sourceNote": "Tables for Percentage Method of Withholding, in force for wages paid on and after October 1, 2020 and still the current edition; the allowance values and the rule for choosing a table are from NJ-WT, September 2025. New Jersey withholds inside the pay period rather than the year: one allowance is worth a figure of the period, and every lettered table is printed once per period. The worked examples the state prints were computed against an older edition of these tables and disagree with the printed ones by a cent or two, so only three of them still come out to the cent. The quarterly, semiannual and daily tables are not modelled: the form has no such frequency. What the tables are charged on is NJ-WT's own list, and it splits the two pre-tax deductions the federal formula treats alike: contributions to a 401(k) up to the federal limit are not subject to withholding here, while amounts an employee takes out of a cafeteria plan are, even where the employee elects benefits rather than cash. So a health premium taken before tax federally is still taxable wages in New Jersey. The exception NJ-WT prints beside it is not modelled, because it turns on how a particular plan is written: a cafeteria plan that requires part of the benefit dollars to be spent on a minimum level of cover falls outside the rule, and the form has no way to ask which kind of plan an employer runs. Carried into 2027 unchanged: on 2026-11-18 the tables still read 'Applicable to Wages, Salaries, and Commissions Paid on and after October 1, 2020', the server dates the file 7 January 2022, and the Division of Taxation has published no edition for 2027, so this is the edition in force for wages paid in 2027. The brackets are the 2026 entry's. They stay unverified for 2027 until a worked example of 2027 is checked against them: the examples in the test are run against the 2026 entry, and a table carried over earns verified only when its document and its control example belong to the new year.",
+        "periodAdjustments": {
+          "extra": {
+            "label": "Additional amount deducted from each pay",
+            "hint": "Line 5 of Form NJ-W4, an additional amount you want deducted from each pay.",
+            "sourceUrl": "https://www.nj.gov/treasury/taxation/pdf/current/njwt.pdf"
+          }
+        },
+        "exemptionPerAllowancePerPeriod": {
+          "weekly": 19.2,
+          "biweekly": 38.4,
+          "semimonthly": 41.6,
+          "monthly": 83.3,
+          "annually": 1000
+        },
+        "exemptionCodes": [
+          {
+            "code": "A",
+            "label": "A - single, or married/CU partner separate",
+            "defaultFor": ["single"],
+            "periodBrackets": {
+              "weekly": [
+                [0, 0, 0.015],
+                [385, 5.77, 0.02],
+                [673, 11.54, 0.039],
+                [769, 15.29, 0.061],
+                [1442, 56.35, 0.07],
+                [9615, 628.46, 0.099],
+                [19231, 1580.38, 0.118]
+              ],
+              "biweekly": [
+                [0, 0, 0.015],
+                [769, 12, 0.02],
+                [1346, 23, 0.039],
+                [1538, 31, 0.061],
+                [2885, 113, 0.07],
+                [19231, 1257, 0.099],
+                [38462, 3161, 0.118]
+              ],
+              "semimonthly": [
+                [0, 0, 0.015],
+                [833, 13, 0.02],
+                [1458, 25, 0.039],
+                [1667, 33, 0.061],
+                [3125, 122, 0.07],
+                [20833, 1362, 0.099],
+                [41667, 3424, 0.118]
+              ],
+              "monthly": [
+                [0, 0, 0.015],
+                [1667, 25, 0.02],
+                [2917, 50, 0.039],
+                [3333, 66, 0.061],
+                [6250, 244, 0.07],
+                [41667, 2723, 0.099],
+                [83333, 6848, 0.118]
+              ],
+              "annually": [
+                [0, 0, 0.015],
+                [20000, 300, 0.02],
+                [35000, 600, 0.039],
+                [40000, 795, 0.061],
+                [75000, 2930, 0.07],
+                [500000, 32680, 0.099],
+                [1000000, 82180, 0.118]
+              ]
+            }
+          },
+          {
+            "code": "B",
+            "label": "B - married/CU couple joint, head of household, or qualifying widow(er)",
+            "defaultFor": ["married_jointly", "head_of_household"],
+            "periodBrackets": {
+              "weekly": [
+                [0, 0, 0.015],
+                [385, 5.77, 0.02],
+                [962, 17.31, 0.027],
+                [1346, 27.69, 0.039],
+                [1538, 35.19, 0.061],
+                [2885, 117.31, 0.07],
+                [9615, 588.46, 0.099],
+                [19231, 1540.38, 0.118]
+              ],
+              "biweekly": [
+                [0, 0, 0.015],
+                [769, 12, 0.02],
+                [1923, 35, 0.027],
+                [2692, 55, 0.039],
+                [3077, 70, 0.061],
+                [5769, 235, 0.07],
+                [19231, 1177, 0.099],
+                [38462, 3081, 0.118]
+              ],
+              "semimonthly": [
+                [0, 0, 0.015],
+                [833, 12.5, 0.02],
+                [2083, 37.5, 0.027],
+                [2917, 59.99, 0.039],
+                [3333, 76.25, 0.061],
+                [6250, 254.19, 0.07],
+                [20833, 1275, 0.099],
+                [41667, 3338, 0.118]
+              ],
+              "monthly": [
+                [0, 0, 0.015],
+                [1667, 25, 0.02],
+                [4167, 75, 0.027],
+                [5833, 120, 0.039],
+                [6667, 153, 0.061],
+                [12500, 508, 0.07],
+                [41667, 2550, 0.099],
+                [83333, 6675, 0.118]
+              ],
+              "annually": [
+                [0, 0, 0.015],
+                [20000, 300, 0.02],
+                [50000, 900, 0.027],
+                [70000, 1440, 0.039],
+                [80000, 1830, 0.061],
+                [150000, 6100, 0.07],
+                [500000, 30600, 0.099],
+                [1000000, 80100, 0.118]
+              ]
+            }
+          },
+          {
+            "code": "C",
+            "label": "C - chosen from the NJ-W4 wage chart",
+            "periodBrackets": {
+              "weekly": [
+                [0, 0, 0.015],
+                [385, 5.77, 0.023],
+                [769, 14.62, 0.028],
+                [962, 20, 0.035],
+                [1154, 26.73, 0.056],
+                [2885, 123.65, 0.066],
+                [9615, 567.88, 0.099],
+                [19231, 1519.81, 0.118]
+              ],
+              "biweekly": [
+                [0, 0, 0.015],
+                [769, 11.54, 0.023],
+                [1538, 29.23, 0.028],
+                [1923, 40, 0.035],
+                [2308, 53.46, 0.056],
+                [5769, 247.31, 0.066],
+                [19231, 1135.77, 0.099],
+                [38462, 3039.62, 0.118]
+              ],
+              "semimonthly": [
+                [0, 0, 0.015],
+                [833, 12.5, 0.023],
+                [1667, 31.67, 0.028],
+                [2083, 43.33, 0.035],
+                [2500, 57.92, 0.056],
+                [6250, 267.92, 0.066],
+                [20833, 1230.42, 0.099],
+                [41667, 3292.92, 0.118]
+              ],
+              "monthly": [
+                [0, 0, 0.015],
+                [1667, 25, 0.023],
+                [3333, 63.33, 0.028],
+                [4167, 86.67, 0.035],
+                [5000, 115.83, 0.056],
+                [12500, 535.85, 0.066],
+                [41667, 2460.83, 0.099],
+                [83333, 6585.83, 0.118]
+              ],
+              "annually": [
+                [0, 0, 0.015],
+                [20000, 300, 0.023],
+                [40000, 760, 0.028],
+                [50000, 1040, 0.035],
+                [60000, 1390, 0.056],
+                [150000, 6430, 0.066],
+                [500000, 29530, 0.099],
+                [1000000, 79030, 0.118]
+              ]
+            }
+          },
+          {
+            "code": "D",
+            "label": "D - chosen from the NJ-W4 wage chart",
+            "periodBrackets": {
+              "weekly": [
+                [0, 0, 0.015],
+                [385, 5.77, 0.027],
+                [769, 16.15, 0.034],
+                [962, 22.69, 0.043],
+                [1154, 30.96, 0.056],
+                [2885, 127.88, 0.065],
+                [9615, 565.38, 0.099],
+                [19231, 1517.31, 0.118]
+              ],
+              "biweekly": [
+                [0, 0, 0.015],
+                [769, 11.54, 0.027],
+                [1538, 32.31, 0.034],
+                [1923, 45.38, 0.043],
+                [2308, 61.92, 0.056],
+                [5769, 255.77, 0.065],
+                [19231, 1130.77, 0.099],
+                [38462, 3034.62, 0.118]
+              ],
+              "semimonthly": [
+                [0, 0, 0.015],
+                [833, 12.5, 0.027],
+                [1667, 35, 0.034],
+                [2083, 49.17, 0.043],
+                [2500, 67.08, 0.056],
+                [6250, 277.08, 0.065],
+                [20833, 1225, 0.099],
+                [41667, 3287.5, 0.118]
+              ],
+              "monthly": [
+                [0, 0, 0.015],
+                [1667, 25, 0.027],
+                [3333, 70, 0.034],
+                [4167, 98.33, 0.043],
+                [5000, 134.17, 0.056],
+                [12500, 554.17, 0.065],
+                [41667, 2450, 0.099],
+                [83333, 6575, 0.118]
+              ],
+              "annually": [
+                [0, 0, 0.015],
+                [20000, 300, 0.027],
+                [40000, 840, 0.034],
+                [50000, 1180, 0.043],
+                [60000, 1610, 0.056],
+                [150000, 6650, 0.065],
+                [500000, 29400, 0.099],
+                [1000000, 78900, 0.118]
+              ]
+            }
+          },
+          {
+            "code": "E",
+            "label": "E - chosen from the NJ-W4 wage chart",
+            "periodBrackets": {
+              "weekly": [
+                [0, 0, 0.015],
+                [385, 5.77, 0.02],
+                [673, 11.54, 0.058],
+                [1923, 84.04, 0.065],
+                [9615, 584.04, 0.099],
+                [19231, 1535.96, 0.118]
+              ],
+              "biweekly": [
+                [0, 0, 0.015],
+                [769, 12, 0.02],
+                [1346, 23, 0.058],
+                [3846, 168, 0.065],
+                [19231, 1168, 0.099],
+                [38462, 3072, 0.118]
+              ],
+              "semimonthly": [
+                [0, 0, 0.015],
+                [833, 13, 0.02],
+                [1458, 25, 0.058],
+                [4167, 182, 0.065],
+                [20833, 1265, 0.099],
+                [41667, 3328, 0.118]
+              ],
+              "monthly": [
+                [0, 0, 0.015],
+                [1667, 25, 0.02],
+                [2917, 50, 0.058],
+                [8333, 364, 0.065],
+                [41667, 2531, 0.099],
+                [83333, 6656, 0.118]
+              ],
+              "annually": [
+                [0, 0, 0.015],
+                [20000, 300, 0.02],
+                [35000, 600, 0.058],
+                [100000, 4370, 0.065],
+                [500000, 30370, 0.099],
+                [1000000, 79870, 0.118]
+              ]
+            }
+          }
+        ],
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "NM": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "NY": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "NC": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "ND": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "OH": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "OK": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "OR": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "PA": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "RI": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "SC": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "SD": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "none",
+        "verified": true,
+        "note": "No state income tax is withheld from wages in South Dakota.",
+        "sourceUrl": "https://dor.sd.gov/individuals/taxes/",
+        "sourceNote": "The department says it on the page it gives to individuals, counting itself among the states that impose no state income tax at all. Reopened for 2027 on 2026-11-18 and saying the same."
+      }
+    ],
+    "TN": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "none",
+        "verified": true,
+        "note": "No state income tax is withheld from wages in Tennessee.",
+        "sourceUrl": "https://www.tn.gov/revenue/taxes/hall-income-tax.html",
+        "sourceNote": "Tennessee taxed interest and dividends under the Hall income tax and never wages. The department's page for that tax states that it was repealed for tax periods beginning on 1 January 2021 or later, and asks that no return be filed for them. Wages were outside it while it stood, so nothing here changed when it fell. Reopened for 2027 on 2026-11-18 through the copy the monthly source check took on 2026-11-08, the host refusing this network, and saying the same."
+      }
+    ],
+    "TX": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "none",
+        "verified": true,
+        "note": "No state income tax is withheld from wages in Texas.",
+        "sourceUrl": "https://tlc.texas.gov/docs/legref/TxConst.pdf",
+        "sourceNote": "The prohibition is constitutional here rather than administrative, so there is no department page to cite. Article VIII, Section 24-a forbids the legislature to impose a tax on the net incomes of individuals, including an individual's share of partnership and unincorporated association income; the section was added by the amendment of November 5, 2019. Reopened for 2027 on 2026-11-18 through the copy the monthly source check took on 2026-11-08, the host refusing this network, and saying the same."
+      }
+    ],
+    "UT": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "VT": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "VA": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "WA": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "none",
+        "verified": true,
+        "note": "No state income tax is withheld from wages in Washington.",
+        "sourceUrl": "https://dor.wa.gov/income-tax",
+        "sourceNote": "The department writes that Washington does not currently have an individual income tax, and the qualifier is the state's own: Senate Bill 6346 of the 2026 legislature charges 9.9 per cent on adjusted gross income above one million dollars from 1 January 2028, with the first return due in 2029. Nothing is withheld from wages for it, and nothing at all is withheld in the year these tables cover. Reopened for 2027 on 2026-11-18 and saying the same."
+      }
+    ],
+    "WV": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "WI": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "graduated",
+        "verified": false,
+        "brackets": {
+          "single": [],
+          "married_jointly": [],
+          "head_of_household": []
+        }
+      }
+    ],
+    "WY": [
+      {
+        "effectiveFrom": "2027-01-01",
+        "taxType": "none",
+        "verified": true,
+        "note": "No state income tax is withheld from wages in Wyoming.",
+        "sourceUrl": "https://wyoleg.gov/InterimCommittee/2025/03-202506032-01WyomingtaxstructureratesandcollectionsJune32025.pdf",
+        "sourceNote": "No department administers the tax and no constitutional prohibition exists to cite, so the claim is the legislature's own: the LSO Legal and Budget/Fiscal Divisions' overview of Title 39, Wyoming Statutory Tax Structure of June 3, 2025, whose Tax Rates and Collections table lists the individual income tax at a base rate of 0% with $0 collected in FY24. Reopened for 2027 on 2026-11-18 through the copy the monthly source check took on 2026-11-08, the host refusing this network, and saying the same."
+      }
+    ]
+  }
+}

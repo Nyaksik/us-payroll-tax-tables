@@ -1,0 +1,17 @@
+{
+  "year": 2027,
+  "source": "SSA 2027 contribution and benefit base; IRS Topic 751 (Social Security and Medicare withholding rates)",
+  "sourceUrl": "https://www.ssa.gov/oact/cola/cbb.html",
+  "verified": true,
+  "verifiedOn": "2026-11-18",
+  "note": "The base is SSA's: 'For earnings in 2027, this base is $192,300', and the same page sets the OASDI rate for wages paid in 2027 at 6.2 percent for employees by statute. The Medicare rates and the Additional Medicare threshold are Topic 751's, which states them without a year because the statute does: 1.45 percent for the employee, and 0.9 percent withheld on wages paid in excess of $200,000 in a calendar year, without regard to filing status. additionalThreshold is the point at which the employer withholds additional Medicare. It is a single value and does not depend on filing status; the 250,000 / 125,000 thresholds belong to the final liability on the return, not to withholding. Both pages read on 2026-11-18.",
+  "socialSecurity": {
+    "rate": 0.062,
+    "wageBase": 192300
+  },
+  "medicare": {
+    "rate": 0.0145,
+    "additionalRate": 0.009,
+    "additionalThreshold": 200000
+  }
+}
