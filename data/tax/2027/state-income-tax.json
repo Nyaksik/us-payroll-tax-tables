@@ -766,11 +766,31 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/employer_withholding/2026%20Withholding%20Tables/WHT_OptionalComputerFormula_2026.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://codes.ohio.gov/ohio-revised-code/section-5747.01",
+        "note": "State tax only. Ohio municipalities and school districts charge income taxes of their own, withheld by the employer on top of this.",
+        "noteSourceUrl": "https://tax.ohio.gov/business/employer-withholding",
+        "unmodelledLocalTax": true,
+        "sourceNote": "Ohio's Optional Computer Formula (Rev. 07/26) annualizes wages before applying exemptions and brackets. The department applies these rates to pay periods ending on or after August 1, 2026 (https://content.govdelivery.com/accounts/OHTAX/bulletins/420a1ea). Ohio Administrative Code 5703-7-10(C)(2) allows the department to leave unchanged tables in place without republishing them (https://codes.ohio.gov/ohio-administrative-code/rule-5703-7-10). January 1 starts the data year. The same schedule applies to a December period paid in January. The weekly checks use Table 1 of the Percentage Method (https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/employer_withholding/2026%20Withholding%20Tables/WHT_PercentageMethod_2026.pdf). Its rounded per-period thresholds and base amounts can differ by a cent from the computer formula. Ohio reaches the federal base through two sections of its code. ORC 5747.06(A) makes the employer withhold on \"the amount of such compensation included in the employee's adjusted gross income\", and ORC 5747.01(A) defines that term as \"federal adjusted gross income, as defined and used in the Internal Revenue Code, adjusted as provided in this section\". None of the modifications that section lists names a cafeteria plan, a 401(k) or deferred compensation, so a pre-tax deferral or premium stays out of the Ohio base as it stays out of the federal one.",
+        "exemptionPerAllowance": 650,
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 0, 0.016],
+            [26050, 416.8, 0.0299],
+            [100000, 2627.91, 0.034]
+          ],
+          "married_jointly": [
+            [0, 0, 0.016],
+            [26050, 416.8, 0.0299],
+            [100000, 2627.91, 0.034]
+          ],
+          "head_of_household": [
+            [0, 0, 0.016],
+            [26050, 416.8, 0.0299],
+            [100000, 2627.91, 0.034]
+          ]
         }
       }
     ],
@@ -895,11 +915,37 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://www.tax.virginia.gov/sites/default/files/taxforms/withholding/any/employer-withholding-tables-january-2027-and-later-any.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://law.lis.virginia.gov/vacode/title58.1/chapter3/section58.1-460/",
+        "note": "The age and blindness exemptions on Form VA-4 are not applied here, so an employee claiming them has less Virginia tax withheld than this line shows.",
+        "sourceNote": "Virginia's 2027 withholding formula deducts $9,200 per employee for every filing status, including joint filers. Form VA-4 supplies the number of personal and dependent exemptions ($930 each). The separate $800 exemptions for age and blindness are not modelled.",
+        "annualStandardDeduction": {
+          "single": 9200,
+          "married_jointly": 9200,
+          "head_of_household": 9200
+        },
+        "exemptionPerAllowance": 930,
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 0, 0.02],
+            [3000, 60, 0.03],
+            [5000, 120, 0.05],
+            [17000, 720, 0.0575]
+          ],
+          "married_jointly": [
+            [0, 0, 0.02],
+            [3000, 60, 0.03],
+            [5000, 120, 0.05],
+            [17000, 720, 0.0575]
+          ],
+          "head_of_household": [
+            [0, 0, 0.02],
+            [3000, 60, 0.03],
+            [5000, 120, 0.05],
+            [17000, 720, 0.0575]
+          ]
         }
       }
     ],

@@ -69,5 +69,35 @@
     "tolerance": 0,
     "notFromGuide": true,
     "source": "Michigan Treasury Withholding Tax Calculator, 2027, annual $7100, exemptions: 1"
+  },
+  {
+    "state": "OH",
+    "wages": 500.96,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 0,
+    "expected": 8.02,
+    "tolerance": 0,
+    "source": "Ohio Percentage Method effective August 1, 2026, Table 1 (weekly), base of the second step"
+  },
+  {
+    "state": "OH",
+    "wages": 1923.08,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 0,
+    "expected": 50.54,
+    "tolerance": 0,
+    "source": "Ohio Percentage Method effective August 1, 2026, Table 1 (weekly), base of the third step"
+  },
+  {
+    "state": "VA",
+    "wages": 63576,
+    "status": "single",
+    "allowances": 5,
+    "expected": 2602,
+    "tolerance": 0.5,
+    "source": "Virginia 2027 withholding tables, page 2, semi-monthly example, step 2",
+    "note": "Virginia rounds the annual tax to $2,602 before dividing by 24 for $108.42 per paycheck. Dividing the unrounded $2,601.745 gives $108.41. This check compares the annual amount to the whole dollar printed in step 2."
   }
 ]

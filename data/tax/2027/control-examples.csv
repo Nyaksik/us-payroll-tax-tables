@@ -1,8 +1,11 @@
-state,wages,frequency,status,allowances,expected,tolerance,source,notFromGuide
-CA,210,weekly,single,1,0,0,"EDD Method B 2027, Example A",
-CA,2400,semimonthly,married_jointly,4,2.52,0,"EDD Method B 2027, Example E",
-CA,4750,monthly,married_jointly,4,3.93,0,"EDD Method B 2027, Example F",
-MI,60000,,single,1,2290.75,0,"Michigan Treasury Withholding Tax Calculator, 2027, annual $60000, exemptions: 1",true
-MI,1000,weekly,single,2,32.53,0,"Michigan Treasury Withholding Tax Calculator, 2027, weekly $1000, exemptions: 2",true
-MI,6100,,single,1,0,0,"Michigan Treasury Withholding Tax Calculator, 2027, annual $6100, exemptions: 1",true
-MI,7100,,single,1,42.5,0,"Michigan Treasury Withholding Tax Calculator, 2027, annual $7100, exemptions: 1",true
+state,wages,frequency,status,allowances,expected,tolerance,source,notFromGuide,note
+CA,210,weekly,single,1,0,0,"EDD Method B 2027, Example A",,
+CA,2400,semimonthly,married_jointly,4,2.52,0,"EDD Method B 2027, Example E",,
+CA,4750,monthly,married_jointly,4,3.93,0,"EDD Method B 2027, Example F",,
+MI,60000,,single,1,2290.75,0,"Michigan Treasury Withholding Tax Calculator, 2027, annual $60000, exemptions: 1",true,
+MI,1000,weekly,single,2,32.53,0,"Michigan Treasury Withholding Tax Calculator, 2027, weekly $1000, exemptions: 2",true,
+MI,6100,,single,1,0,0,"Michigan Treasury Withholding Tax Calculator, 2027, annual $6100, exemptions: 1",true,
+MI,7100,,single,1,42.5,0,"Michigan Treasury Withholding Tax Calculator, 2027, annual $7100, exemptions: 1",true,
+OH,500.96,weekly,single,0,8.02,0,"Ohio Percentage Method effective August 1, 2026, Table 1 (weekly), base of the second step",,
+OH,1923.08,weekly,single,0,50.54,0,"Ohio Percentage Method effective August 1, 2026, Table 1 (weekly), base of the third step",,
+VA,63576,,single,5,2602,0.5,"Virginia 2027 withholding tables, page 2, semi-monthly example, step 2",,"Virginia rounds the annual tax to $2,602 before dividing by 24 for $108.42 per paycheck. Dividing the unrounded $2,601.745 gives $108.41. This check compares the annual amount to the whole dollar printed in step 2."
