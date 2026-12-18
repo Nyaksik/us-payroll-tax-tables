@@ -52,11 +52,64 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/27methb.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231tp.pdf",
+        "cafeteriaHsaTaxed": {
+          "sourceUrl": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231tp.pdf"
+        },
+        "sourceNote": "EDD Method B, annual tables 1 and 3–7. Table 5 has gaps between its upper bounds and the next lower bounds. Use the matching 'over' and 'of the amount over' columns: each lower bound reproduces the next accumulated tax to the cent. Married employees with fewer than two allowances use the single deduction and low income exemption. Dual income and multiple employers use the single schedule. Estimated deductions are not modelled. DE 231TP and DE 231EB keep cafeteria HSA contributions taxable.",
+        "dualIncomeColumn": "single",
+        "marriedDoubleFromAllowances": 2,
+        "annualStandardDeduction": {
+          "single": 5900,
+          "married_jointly": 11800,
+          "head_of_household": 11800
+        },
+        "creditPerAllowance": 173.8,
+        "lowIncomeExemption": {
+          "single": 19528,
+          "married_jointly": 39056,
+          "head_of_household": 39056
+        },
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 0, 0.011],
+            [11456, 126.02, 0.022],
+            [27157, 471.44, 0.044],
+            [42861, 1162.42, 0.066],
+            [59498, 2260.46, 0.088],
+            [75197, 3641.97, 0.1023],
+            [384109, 35243.67, 0.1133],
+            [460927, 43947.15, 0.1243],
+            [768213, 82142.8, 0.1353],
+            [1000000, 113503.58, 0.1463]
+          ],
+          "married_jointly": [
+            [0, 0, 0.011],
+            [22912, 252.03, 0.022],
+            [54314, 942.87, 0.044],
+            [85722, 2324.82, 0.066],
+            [118996, 4520.9, 0.088],
+            [150394, 7283.92, 0.1023],
+            [768218, 70487.32, 0.1133],
+            [921854, 87894.28, 0.1243],
+            [1000000, 97607.83, 0.1353],
+            [1536426, 170186.27, 0.1463]
+          ],
+          "head_of_household": [
+            [0, 0, 0.011],
+            [22927, 252.2, 0.022],
+            [54316, 942.76, 0.044],
+            [70018, 1633.65, 0.066],
+            [86654, 2731.63, 0.088],
+            [102356, 4113.41, 0.1023],
+            [522385, 47082.38, 0.1133],
+            [626864, 58919.85, 0.1243],
+            [1000000, 105300.65, 0.1353],
+            [1034000, 109900.85, 0.1463]
+          ]
         }
       }
     ],
@@ -266,11 +319,19 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://www.michigan.gov/taxes/business-taxes/withholding/tax-calculator",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://www.michigan.gov/taxes/-/media/Project/Websites/taxes/Forms/SUW/TY2026/446_Withholding-Guide_2026.pdf",
+        "sourceNote": "Michigan Treasury’s Withholding Tax Calculator, 2027, checked December 17, 2026. Its 2027 parameters give a 4.25% rate and a $6,100 exemption. Annual pay of $6,100 with one exemption yields zero and $7,100 yields $42.50. The 2027 forms index has no linked Guide 446 yet. The federal fringe benefit treatment follows the latest available Guide 446 (Rev. 02-26), page 2, covering 401(k) deferrals and cafeteria plans.",
+        "noteSourceUrl": "https://www.michigan.gov/taxes/questions/iit/accordion/general/what-cities-impose-an-income-tax",
+        "unmodelledLocalTax": true,
+        "note": "State tax only. Around two dozen Michigan cities levy a separate local income tax that is withheld on top of this.",
+        "exemptionPerAllowance": 6100,
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [[0, 0, 0.0425]],
+          "married_jointly": [[0, 0, 0.0425]],
+          "head_of_household": [[0, 0, 0.0425]]
         }
       }
     ],
@@ -740,13 +801,16 @@
     "PA": [
       {
         "effectiveFrom": "2027-01-01",
-        "taxType": "graduated",
-        "verified": false,
-        "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
-        }
+        "taxType": "flat",
+        "rate": 0.0307,
+        "verified": true,
+        "sourceUrl": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding",
+        "unmodelledLocalTax": true,
+        "taxableWageBase": "gross_less_section_125",
+        "baseSourceUrl": "https://www.pacodeandbulletin.gov/Display/pacode?file=/secure/pacode/data/061/chapter101/s101.6.html&d=reduce",
+        "note": "State tax only. A Pennsylvania worksite also withholds a local earned income tax, set by where the employee lives or works, and a local services tax.",
+        "sourceNote": "The Department of Revenue's Employer Withholding page confirms the flat 3.07% rate on compensation (checked December 17, 2026). The rate has no annual expiration. Under 61 Pa. Code § 101.6(k), employee retirement deferrals remain taxable. Qualifying cafeteria plan health premiums are excluded under § 101.6(c)(6), as are qualifying HSA and dependent care salary reductions under PIT-06-005 and Act 34 of 2023. Municipal earned income and local services taxes depend on residence and worksite and are outside this calculation.",
+        "noteSourceUrl": "https://dced.pa.gov/local-government/local-income-tax-information/"
       }
     ],
     "RI": [

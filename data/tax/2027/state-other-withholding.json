@@ -20,6 +20,27 @@
         ]
       }
     ],
+    "CA": [
+      {
+        "key": "ca_sdi",
+        "label": "CA SDI",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.014,
+            "base": "gross_less_section_125",
+            "verified": true,
+            "sourceUrl": "https://edd.ca.gov/en/payroll_taxes/Determine_Taxable_Wages/",
+            "baseSourceUrl": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231eb.pdf",
+            "cafeteriaHsaTaxed": {
+              "sourceUrl": "https://edd.ca.gov/siteassets/files/pdf_pub_ctr/de231eb.pdf"
+            },
+            "sourceNote": "EDD, SDI Calculations, employees A and B: 1.4% on all subject wages in 2027 with no annual wage limit. DE 231EB includes retirement deferrals and cafeteria HSA contributions, while qualifying health premiums under a cafeteria plan reduce the base. Reported tips count in full here. The monthly reporting threshold in DE 231TP is not modelled.",
+            "note": "California State Disability Insurance, which also funds Paid Family Leave. Withheld from the employee, at a rate set by law rather than by the employer."
+          }
+        ]
+      }
+    ],
     "NJ": [
       {
         "key": "nj_ui_wf_swf",
@@ -69,6 +90,24 @@
             "baseSourceUrl": "https://www.nj.gov/labor/ea/help/employer_handbook/taxes_wages.shtml",
             "sourceNote": "New Jersey Division of Employer Accounts, annual rate table for 2027, row Worker, January 1, 2027 to December 31, 2027: F.L.I 0.0024, on the 2027 Taxable Wage Base (TDI, FLI - workers only) of $177,100. Family leave insurance shares the worker ceiling with temporary disability insurance and carries a rate of its own. Read on 2026-11-18. The base follows the Employer Handbook, which counts both Section 125 cafeteria plan contributions and employee payments into deferred compensation plans as taxable remuneration. Tips are inside it too: the handbook deems payments made under an agreement allowing service charges in lieu of tips to be remuneration, and counts gratuities received from other than the employer as wages where the employee reports them to the employer in writing. The condition is not modelled: an earnings line marked as tips is charged in full.",
             "note": "New Jersey's family leave insurance is financed entirely by worker payroll deductions; employers do not contribute to the programme at all."
+          }
+        ]
+      }
+    ],
+    "PA": [
+      {
+        "key": "pa_uc",
+        "label": "PA Unemployment Compensation",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.0007,
+            "base": "gross",
+            "verified": true,
+            "sourceUrl": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/calculating-contributions--penalties-and-interest",
+            "baseSourceUrl": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/employee-withholding",
+            "sourceNote": "The Department of Labor and Industry sets the 2027 employee contribution at 0.07% of gross wages, including tips. The taxable wage limit applies only to the employer. Employee Withholding specifies rounding to the nearest cent after truncating at three decimal places.",
+            "note": "Pennsylvania's unemployment compensation contribution, withheld from gross wages with no ceiling on the wages it is charged on."
           }
         ]
       }

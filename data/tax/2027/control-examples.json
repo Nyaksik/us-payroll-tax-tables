@@ -1,0 +1,73 @@
+[
+  {
+    "state": "CA",
+    "wages": 210,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 1,
+    "expected": 0,
+    "tolerance": 0,
+    "source": "EDD Method B 2027, Example A"
+  },
+  {
+    "state": "CA",
+    "wages": 2400,
+    "frequency": "semimonthly",
+    "status": "married_jointly",
+    "allowances": 4,
+    "expected": 2.52,
+    "tolerance": 0,
+    "source": "EDD Method B 2027, Example E"
+  },
+  {
+    "state": "CA",
+    "wages": 4750,
+    "frequency": "monthly",
+    "status": "married_jointly",
+    "allowances": 4,
+    "expected": 3.93,
+    "tolerance": 0,
+    "source": "EDD Method B 2027, Example F"
+  },
+  {
+    "state": "MI",
+    "wages": 60000,
+    "status": "single",
+    "allowances": 1,
+    "expected": 2290.75,
+    "tolerance": 0,
+    "notFromGuide": true,
+    "source": "Michigan Treasury Withholding Tax Calculator, 2027, annual $60000, exemptions: 1"
+  },
+  {
+    "state": "MI",
+    "wages": 1000,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 2,
+    "expected": 32.53,
+    "tolerance": 0,
+    "notFromGuide": true,
+    "source": "Michigan Treasury Withholding Tax Calculator, 2027, weekly $1000, exemptions: 2"
+  },
+  {
+    "state": "MI",
+    "wages": 6100,
+    "status": "single",
+    "allowances": 1,
+    "expected": 0,
+    "tolerance": 0,
+    "notFromGuide": true,
+    "source": "Michigan Treasury Withholding Tax Calculator, 2027, annual $6100, exemptions: 1"
+  },
+  {
+    "state": "MI",
+    "wages": 7100,
+    "status": "single",
+    "allowances": 1,
+    "expected": 42.5,
+    "tolerance": 0,
+    "notFromGuide": true,
+    "source": "Michigan Treasury Withholding Tax Calculator, 2027, annual $7100, exemptions: 1"
+  }
+]
