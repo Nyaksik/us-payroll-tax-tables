@@ -94,6 +94,16 @@
         ]
       }
     ],
+    "NM": [
+      {
+        "key": "nm_workers_comp_fee",
+        "label": "NM Workers' Compensation Fee",
+        "unmodelled": true,
+        "notEveryPaycheck": true,
+        "note": "For each worker employed on the last working day of the quarter, a covered employer pays $2.55 and the worker pays $2.25. This quarterly fee is shown without an amount because it does not apply to every paycheck.",
+        "sourceUrl": "https://www.workerscomp.nm.gov/faqs/"
+      }
+    ],
     "PA": [
       {
         "key": "pa_uc",

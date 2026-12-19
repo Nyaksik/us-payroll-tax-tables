@@ -512,11 +512,174 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://revenue.nebraska.gov/sites/default/files/doc/business/Cir_En_2026/2027cir_en_whole.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://revenue.nebraska.gov/sites/default/files/doc/legal/regs/withhold.pdf",
+        "note": "Employers with 25+ employees withhold at least 1.5% of taxable pay unless the employee documents a lower amount. This estimate omits that minimum.",
+        "sourceNote": "Circular EN 2027, pages 9 and 12–13. Subtract the allowance for the pay period before applying the percentage table for that period. Heads of household use the single table. Each row includes its upper limit. The printed bases follow the tax accumulated at each rounded threshold, rounded to cents at each step. Pages 2 and 9 describe the special minimum and the adjustment for low withholding. The form does not collect employer headcount or documentation for a lower amount. Nebraska regulation 21-002.11 defines wages by federal income tax withholding.",
+        "periodAdjustments": {
+          "extra": {
+            "label": "Additional Nebraska withholding per paycheck",
+            "hint": "Enter the amount requested on line 2 of Nebraska Form W-4N.",
+            "sourceUrl": "https://revenue.nebraska.gov/sites/default/files/doc/tax-forms/w4n.pdf"
+          }
+        },
+        "exemptionPerAllowance": 2510,
+        "exemptionPerAllowancePerPeriod": {
+          "weekly": 48.27,
+          "biweekly": 96.54,
+          "semimonthly": 104.58,
+          "monthly": 209.17,
+          "annually": 2510
+        },
+        "bracketLowerBoundExclusive": true,
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 0, 0],
+            [3530, 0, 0.0226],
+            [6910, 76.39, 0.0322],
+            [22450, 576.78, 0.0369],
+            [32540, 949.1, 0.0381],
+            [41310, 1283.24, 0.0393],
+            [77590, 2709.04, 0.0403]
+          ],
+          "married_jointly": [
+            [0, 0, 0],
+            [8430, 0, 0.0226],
+            [13390, 112.1, 0.0322],
+            [33360, 755.13, 0.0369],
+            [51890, 1438.89, 0.0381],
+            [64370, 1914.38, 0.0393],
+            [85370, 2739.68, 0.0403]
+          ],
+          "head_of_household": [
+            [0, 0, 0],
+            [3530, 0, 0.0226],
+            [6910, 76.39, 0.0322],
+            [22450, 576.78, 0.0369],
+            [32540, 949.1, 0.0381],
+            [41310, 1283.24, 0.0393],
+            [77590, 2709.04, 0.0403]
+          ]
+        },
+        "bracketsPerPeriod": {
+          "weekly": {
+            "single": [
+              [0, 0, 0],
+              [68, 0, 0.0226],
+              [133, 1.47, 0.0322],
+              [432, 11.1, 0.0369],
+              [626, 18.26, 0.0381],
+              [794, 24.66, 0.0393],
+              [1492, 52.09, 0.0403]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [162, 0, 0.0226],
+              [258, 2.17, 0.0322],
+              [642, 14.53, 0.0369],
+              [998, 27.67, 0.0381],
+              [1238, 36.81, 0.0393],
+              [1642, 52.69, 0.0403]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [68, 0, 0.0226],
+              [133, 1.47, 0.0322],
+              [432, 11.1, 0.0369],
+              [626, 18.26, 0.0381],
+              [794, 24.66, 0.0393],
+              [1492, 52.09, 0.0403]
+            ]
+          },
+          "biweekly": {
+            "single": [
+              [0, 0, 0],
+              [136, 0, 0.0226],
+              [266, 2.94, 0.0322],
+              [863, 22.16, 0.0369],
+              [1252, 36.51, 0.0381],
+              [1589, 49.35, 0.0393],
+              [2984, 104.17, 0.0403]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [324, 0, 0.0226],
+              [515, 4.32, 0.0322],
+              [1283, 29.05, 0.0369],
+              [1996, 55.36, 0.0381],
+              [2476, 73.65, 0.0393],
+              [3283, 105.37, 0.0403]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [136, 0, 0.0226],
+              [266, 2.94, 0.0322],
+              [863, 22.16, 0.0369],
+              [1252, 36.51, 0.0381],
+              [1589, 49.35, 0.0393],
+              [2984, 104.17, 0.0403]
+            ]
+          },
+          "semimonthly": {
+            "single": [
+              [0, 0, 0],
+              [147, 0, 0.0226],
+              [288, 3.19, 0.0322],
+              [935, 24.02, 0.0369],
+              [1356, 39.55, 0.0381],
+              [1721, 53.46, 0.0393],
+              [3233, 112.88, 0.0403]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [351, 0, 0.0226],
+              [558, 4.68, 0.0322],
+              [1390, 31.47, 0.0369],
+              [2162, 59.96, 0.0381],
+              [2682, 79.77, 0.0393],
+              [3557, 114.16, 0.0403]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [147, 0, 0.0226],
+              [288, 3.19, 0.0322],
+              [935, 24.02, 0.0369],
+              [1356, 39.55, 0.0381],
+              [1721, 53.46, 0.0393],
+              [3233, 112.88, 0.0403]
+            ]
+          },
+          "monthly": {
+            "single": [
+              [0, 0, 0],
+              [294, 0, 0.0226],
+              [576, 6.37, 0.0322],
+              [1871, 48.07, 0.0369],
+              [2712, 79.1, 0.0381],
+              [3443, 106.95, 0.0393],
+              [6466, 225.75, 0.0403]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [703, 0, 0.0226],
+              [1116, 9.33, 0.0322],
+              [2780, 62.91, 0.0369],
+              [4324, 119.88, 0.0381],
+              [5364, 159.5, 0.0393],
+              [7114, 228.28, 0.0403]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [294, 0, 0.0226],
+              [576, 6.37, 0.0322],
+              [1871, 48.07, 0.0369],
+              [2712, 79.1, 0.0381],
+              [3443, 106.95, 0.0393],
+              [6466, 225.75, 0.0403]
+            ]
+          }
         }
       }
     ],
@@ -843,11 +1006,211 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://klvg4oyd4j.execute-api.us-west-2.amazonaws.com/prod/PublicFiles/34821a9573ca43e7b06dfad20f5183fd/06f9010e-3a8e-4288-81cc-27557bc21872/FYI-104.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://klvg4oyd4j.execute-api.us-west-2.amazonaws.com/prod/PublicFiles/34821a9573ca43e7b06dfad20f5183fd/06f9010e-3a8e-4288-81cc-27557bc21872/FYI-104.pdf",
+        "baseUnstatedByState": true,
+        "note": "This estimate omits exceptions for monthly withholding under $1 and nonresidents working in New Mexico for 15 or fewer days a year.",
+        "sourceNote": "FYI-104, December 2026, linked from https://www.tax.newmexico.gov/all-nm-taxes/current-historic-tax-rates-overview/withholding-tax-rates/ Pages 2–3 describe the New Mexico copy of Form W-4 and the extra amount per paycheck. Page 2 defines wages broadly without specifying the treatment of pre-tax deductions, so the calculation uses the federal wage base. Tables 1–4 and 7 on pages 6–7 and 9 include the upper limit of each row. Use the printed thresholds and bases, including $4,325 in Table 2(c) for a head of household.",
+        "periodAdjustments": {
+          "extra": {
+            "label": "Additional New Mexico withholding per paycheck",
+            "hint": "Enter the extra amount requested on the copy of Form W-4 marked “For New Mexico State Withholding Only”."
+          }
+        },
+        "bracketLowerBoundExclusive": true,
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 0, 0],
+            [8300, 0, 0.015],
+            [13800, 82.5, 0.032],
+            [20800, 306.5, 0.032],
+            [24800, 434.5, 0.043],
+            [33800, 821.5, 0.043],
+            [41800, 1165.5, 0.047],
+            [58800, 1964.5, 0.047],
+            [74800, 2716.5, 0.049],
+            [218300, 9748, 0.059]
+          ],
+          "married_jointly": [
+            [0, 0, 0],
+            [16600, 0, 0.015],
+            [24600, 120, 0.032],
+            [32600, 376, 0.032],
+            [41600, 664, 0.043],
+            [57600, 1352, 0.043],
+            [66600, 1739, 0.047],
+            [102600, 3431, 0.047],
+            [116600, 4089, 0.049],
+            [331600, 14624, 0.059]
+          ],
+          "head_of_household": [
+            [0, 0, 0],
+            [12463, 0, 0.015],
+            [20463, 120, 0.032],
+            [28463, 376, 0.032],
+            [37463, 664, 0.043],
+            [53463, 1352, 0.043],
+            [62463, 1739, 0.047],
+            [98463, 3431, 0.047],
+            [112463, 4089, 0.049],
+            [327463, 14624, 0.059]
+          ]
+        },
+        "bracketsPerPeriod": {
+          "weekly": {
+            "single": [
+              [0, 0, 0],
+              [160, 0, 0.015],
+              [265, 1.59, 0.032],
+              [400, 5.89, 0.032],
+              [477, 8.36, 0.043],
+              [650, 15.8, 0.043],
+              [804, 22.41, 0.047],
+              [1131, 37.78, 0.047],
+              [1438, 52.24, 0.049],
+              [4198, 187.46, 0.059]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [319, 0, 0.015],
+              [473, 2.31, 0.032],
+              [627, 7.23, 0.032],
+              [800, 12.77, 0.043],
+              [1108, 26, 0.043],
+              [1281, 33.44, 0.047],
+              [1973, 65.98, 0.047],
+              [2242, 78.63, 0.049],
+              [6377, 281.23, 0.059]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [240, 0, 0.015],
+              [394, 2.31, 0.032],
+              [547, 7.23, 0.032],
+              [720, 12.77, 0.043],
+              [1028, 26, 0.043],
+              [1201, 33.44, 0.047],
+              [1894, 65.98, 0.047],
+              [2163, 78.63, 0.049],
+              [6297, 281.23, 0.059]
+            ]
+          },
+          "biweekly": {
+            "single": [
+              [0, 0, 0],
+              [319, 0, 0.015],
+              [531, 3.17, 0.032],
+              [800, 11.79, 0.032],
+              [954, 16.71, 0.043],
+              [1300, 31.6, 0.043],
+              [1608, 44.83, 0.047],
+              [2262, 75.56, 0.047],
+              [2877, 104.48, 0.049],
+              [8396, 374.92, 0.059]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [638, 0, 0.015],
+              [946, 4.62, 0.032],
+              [1254, 14.46, 0.032],
+              [1600, 25.54, 0.043],
+              [2215, 52, 0.043],
+              [2562, 66.88, 0.047],
+              [3946, 131.96, 0.047],
+              [4485, 157.27, 0.049],
+              [12754, 562.46, 0.059]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [479, 0, 0.015],
+              [787, 4.62, 0.032],
+              [1095, 14.46, 0.032],
+              [1441, 25.54, 0.043],
+              [2056, 52, 0.043],
+              [2402, 66.88, 0.047],
+              [3787, 131.96, 0.047],
+              [4325, 157.27, 0.049],
+              [12595, 562.46, 0.059]
+            ]
+          },
+          "semimonthly": {
+            "single": [
+              [0, 0, 0],
+              [346, 0, 0.015],
+              [575, 3.44, 0.032],
+              [867, 12.77, 0.032],
+              [1033, 18.1, 0.043],
+              [1408, 34.23, 0.043],
+              [1742, 48.56, 0.047],
+              [2450, 81.85, 0.047],
+              [3117, 113.19, 0.049],
+              [9096, 406.17, 0.059]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [692, 0, 0.015],
+              [1025, 5, 0.032],
+              [1358, 15.67, 0.032],
+              [1733, 27.67, 0.043],
+              [2400, 56.33, 0.043],
+              [2775, 72.46, 0.047],
+              [4275, 142.96, 0.047],
+              [4858, 170.38, 0.049],
+              [13817, 609.33, 0.059]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [519, 0, 0.015],
+              [853, 5, 0.032],
+              [1186, 15.67, 0.032],
+              [1561, 27.67, 0.043],
+              [2228, 56.33, 0.043],
+              [2603, 72.46, 0.047],
+              [4103, 142.96, 0.047],
+              [4686, 170.38, 0.049],
+              [13644, 609.33, 0.059]
+            ]
+          },
+          "monthly": {
+            "single": [
+              [0, 0, 0],
+              [692, 0, 0.015],
+              [1150, 6.88, 0.032],
+              [1733, 25.54, 0.032],
+              [2067, 36.21, 0.043],
+              [2817, 68.46, 0.043],
+              [3483, 97.13, 0.047],
+              [4900, 163.71, 0.047],
+              [6233, 226.38, 0.049],
+              [18192, 812.33, 0.059]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [1383, 0, 0.015],
+              [2050, 10, 0.032],
+              [2717, 31.33, 0.032],
+              [3467, 55.33, 0.043],
+              [4800, 112.67, 0.043],
+              [5550, 144.92, 0.047],
+              [8550, 285.92, 0.047],
+              [9717, 340.75, 0.049],
+              [27633, 1218.67, 0.059]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [1039, 0, 0.015],
+              [1705, 10, 0.032],
+              [2372, 31.33, 0.032],
+              [3122, 55.33, 0.043],
+              [4455, 112.67, 0.043],
+              [5205, 144.92, 0.047],
+              [8205, 285.92, 0.047],
+              [9372, 340.75, 0.049],
+              [27289, 1218.67, 0.059]
+            ]
+          }
         }
       }
     ],

@@ -250,6 +250,47 @@
     "source": "Missouri 4282 for 2027, page 24, monthly table, midpoint of $3,000 to under $3,030, married jointly"
   },
   {
+    "state": "NE",
+    "wages": 505,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 0,
+    "expected": 13.79,
+    "tolerance": 0,
+    "source": "Nebraska Circular EN 2027, page 14, weekly single, midpoint of $500 to under $510, column 0"
+  },
+  {
+    "state": "NE",
+    "wages": 4500,
+    "frequency": "monthly",
+    "status": "married_jointly",
+    "allowances": 2,
+    "expected": 110.94,
+    "tolerance": 0,
+    "source": "Nebraska Circular EN 2027, page 29, monthly married, midpoint of $4,485 to under $4,515, column 2"
+  },
+  {
+    "state": "NM",
+    "wages": 1000,
+    "frequency": "weekly",
+    "status": "married_jointly",
+    "allowances": 0,
+    "expected": 21.37,
+    "tolerance": 0,
+    "source": "New Mexico FYI-104 (December 2026), page 3, step 4, before additional withholding"
+  },
+  {
+    "state": "NM",
+    "wages": 1000,
+    "frequency": "weekly",
+    "status": "married_jointly",
+    "allowances": 0,
+    "extraWithholding": 20,
+    "expected": 41.37,
+    "tolerance": 0,
+    "source": "New Mexico FYI-104 (December 2026), page 3, step 5, with $20 additional withholding"
+  },
+  {
     "state": "OH",
     "wages": 500.96,
     "frequency": "weekly",
