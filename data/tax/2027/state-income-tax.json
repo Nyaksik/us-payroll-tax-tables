@@ -235,11 +235,71 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://revenue.iowa.gov/media/61/download?inline=",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://www.legis.iowa.gov/docs/iac/chapter/701.307.pdf",
+        "sourceNote": "The November 2026 Iowa Withholding Formula applies to wages paid from January 1, 2027. Step 1A gives a joint filer the larger deduction when the spouse has no earned income or the answer is blank. Step 1B for a 2023 or earlier IA W-4 has only Single and Married columns and ignores the spouse's income. We use Single for a head of household on the older form. An allowance count without a dollar amount identifies the older form. Step 3B converts each allowance to $40. With neither count nor amount, we assume a current form.",
+        "deductionPerPeriod": {
+          "weekly": {
+            "single": 257.69,
+            "married_jointly": 257.69,
+            "head_of_household": 387.02,
+            "married_jointly_sole_earner": 515.38
+          },
+          "biweekly": {
+            "single": 515.38,
+            "married_jointly": 515.38,
+            "head_of_household": 774.04,
+            "married_jointly_sole_earner": 1030.77
+          },
+          "semimonthly": {
+            "single": 558.33,
+            "married_jointly": 558.33,
+            "head_of_household": 838.54,
+            "married_jointly_sole_earner": 1116.67
+          },
+          "monthly": {
+            "single": 1116.67,
+            "married_jointly": 1116.67,
+            "head_of_household": 1677.08,
+            "married_jointly_sole_earner": 2233.33
+          },
+          "annually": {
+            "single": 13400,
+            "married_jointly": 13400,
+            "head_of_household": 20125,
+            "married_jointly_sole_earner": 26800
+          }
+        },
+        "olderFormDeductionPerPeriod": {
+          "weekly": {
+            "single": 257.69,
+            "married_jointly": 515.38
+          },
+          "biweekly": {
+            "single": 515.38,
+            "married_jointly": 1030.77
+          },
+          "semimonthly": {
+            "single": 558.33,
+            "married_jointly": 1116.67
+          },
+          "monthly": {
+            "single": 1116.67,
+            "married_jointly": 2233.33
+          },
+          "annually": {
+            "single": 13400,
+            "married_jointly": 26800
+          }
+        },
+        "creditPerAllowance": 40,
+        "creditFromAllowanceAmount": true,
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [[0, 0, 0.038]],
+          "married_jointly": [[0, 0, 0.038]],
+          "head_of_household": [[0, 0, 0.038]]
         }
       }
     ],
@@ -259,12 +319,24 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://revenue.ky.gov/Forms/2027%20Withholding%20Comp%20Formula%2042A003%20TCF.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://revenue.ky.gov/Forms/Withholding%20Tax%20Instructions%20for%20Employers-%2042A003.pdf",
+        "note": "State tax only. Kentucky cities and counties charge occupational license fees on wages, withheld by the employer on top of this.",
+        "noteSourceUrl": "https://louisvilleky.gov/sites/default/files/2024-12/w-1_instructions_2025.pdf",
+        "unmodelledLocalTax": true,
+        "annualStandardDeduction": {
+          "single": 3470,
+          "married_jointly": 3470,
+          "head_of_household": 3470
+        },
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
-        }
+          "single": [[0, 0, 0.035]],
+          "married_jointly": [[0, 0, 0.035]],
+          "head_of_household": [[0, 0, 0.035]]
+        },
+        "sourceNote": "The 2027 formula (42A003 TCF, October 2026) and both worked examples use the $3,470 deduction announced on September 11 (https://revenue.ky.gov/News/Pages/Kentucky-DOR-Announces-2027-Standard-Deduction.aspx). The 2027 spreadsheet (https://revenue.ky.gov/Forms/2027%20Withholding%20Tax%20Calculator.xlsx) still subtracted $3,360 in Hidden Table!H7 on December 19, 2026. We follow the formula."
       }
     ],
     "LA": [
@@ -363,11 +435,64 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://dor.mo.gov/forms/Withholding%20Formula_2027.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://dor.mo.gov/forms/4282_2027.pdf",
+        "roundsToWholeDollar": true,
+        "note": "State tax only. Kansas City and St. Louis each charge a 1% earnings tax on top: on residents wherever they work, and on anyone for work in the city.",
+        "noteSourceUrl": [
+          "https://www.kcmo.gov/city-hall/departments/finance/earnings-tax",
+          "https://www.kcmo.gov/city-hall/departments/finance/tax-home/tax-form-descriptions",
+          "https://www.stlouis-mo.gov/government/departments/collector/earnings-tax/",
+          "https://www.stlouis-mo.gov/government/departments/collector/earnings-tax/payroll-tax-info.cfm"
+        ],
+        "unmodelledLocalTax": true,
+        "sourceNote": "The 2027 formula uses Form MO W-4 line 1 to distinguish a spouse who does not work ($33,200) from a working spouse ($16,600). A blank answer is treated as no certificate under Form 4282, page 5. The annual example on page 2 of the formula rounds the tax on each completed band to whole dollars before summing it. The bases here follow that example, including $273 at $9,744 of taxable wages.",
+        "withoutCertificate": {
+          "form": "Form MO W-4",
+          "filingStatus": "single",
+          "allowances": 0,
+          "rule": "at a single tax rate",
+          "sourceUrl": "https://dor.mo.gov/forms/4282_2027.pdf"
+        },
+        "annualStandardDeduction": {
+          "single": 16600,
+          "married_jointly": 16600,
+          "married_jointly_sole_earner": 33200,
+          "head_of_household": 24925
+        },
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 0, 0],
+            [1392, 0, 0.02],
+            [2784, 28, 0.025],
+            [4176, 63, 0.03],
+            [5568, 105, 0.035],
+            [6960, 154, 0.04],
+            [8352, 210, 0.045],
+            [9744, 273, 0.047]
+          ],
+          "married_jointly": [
+            [0, 0, 0],
+            [1392, 0, 0.02],
+            [2784, 28, 0.025],
+            [4176, 63, 0.03],
+            [5568, 105, 0.035],
+            [6960, 154, 0.04],
+            [8352, 210, 0.045],
+            [9744, 273, 0.047]
+          ],
+          "head_of_household": [
+            [0, 0, 0],
+            [1392, 0, 0.02],
+            [2784, 28, 0.025],
+            [4176, 63, 0.03],
+            [5568, 105, 0.035],
+            [6960, 154, 0.04],
+            [8352, 210, 0.045],
+            [9744, 273, 0.047]
+          ]
         }
       }
     ],
@@ -798,11 +923,131 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/publications/businesses/withholding-tables/WHTables-2027.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://oklahoma.gov/content/dam/ok/en/tax/documents/resources/rules-and-policies/agency-rules/Chapter90-2023.pdf",
+        "sourceNote": "The 2027 Packet OW-2 (Rev. 11-2026) gives an allowance per pay period on page 6 and percentage tables for each pay frequency on pages 8 and 9. Use the printed thresholds and base amounts for that period, then round the tax to a whole dollar. The annual table can give a different result near the rounding boundary. OK-W-4 offers single and married withholding, so a head of household uses the single table. Neither the form nor OW-2 specifies how to round the extra amount on line 6. We add it after rounding and keep its cents, following the order approved by the owner on 2026-11-06.",
+        "roundsToWholeDollar": true,
+        "periodAdjustments": {
+          "extra": {
+            "label": "Additional amount to be withheld each pay period",
+            "hint": "Line 6 of Form OK-W-4. Oklahoma does not specify when to add this amount. We add it after rounding the tax to a whole dollar and keep the extra cents.",
+            "sourceUrl": "https://oklahoma.gov/content/dam/ok/en/tax/documents/forms/businesses/general/OK-W-4.pdf"
+          },
+          "addedAfterRounding": {
+            "approvedByOwnerOn": "2026-11-06"
+          }
+        },
+        "exemptionPerAllowance": 1000,
+        "exemptionPerAllowancePerPeriod": {
+          "weekly": 19.23,
+          "biweekly": 38.46,
+          "semimonthly": 41.67,
+          "monthly": 83.33,
+          "annually": 1000
+        },
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 0, 0],
+            [10100, 0, 0.025],
+            [11250, 28.75, 0.035],
+            [13550, 109.25, 0.045]
+          ],
+          "married_jointly": [
+            [0, 0, 0],
+            [20200, 0, 0.025],
+            [22500, 57.5, 0.035],
+            [27100, 218.5, 0.045]
+          ],
+          "head_of_household": [
+            [0, 0, 0],
+            [10100, 0, 0.025],
+            [11250, 28.75, 0.035],
+            [13550, 109.25, 0.045]
+          ]
+        },
+        "bracketsPerPeriod": {
+          "weekly": {
+            "single": [
+              [0, 0, 0],
+              [194, 0, 0.025],
+              [216, 0.55, 0.035],
+              [261, 2.1, 0.045]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [388, 0, 0.025],
+              [433, 1.11, 0.035],
+              [521, 4.2, 0.045]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [194, 0, 0.025],
+              [216, 0.55, 0.035],
+              [261, 2.1, 0.045]
+            ]
+          },
+          "biweekly": {
+            "single": [
+              [0, 0, 0],
+              [388, 0, 0.025],
+              [433, 1.11, 0.035],
+              [521, 4.2, 0.045]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [777, 0, 0.025],
+              [865, 2.21, 0.035],
+              [1042, 8.4, 0.045]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [388, 0, 0.025],
+              [433, 1.11, 0.035],
+              [521, 4.2, 0.045]
+            ]
+          },
+          "semimonthly": {
+            "single": [
+              [0, 0, 0],
+              [421, 0, 0.025],
+              [469, 1.2, 0.035],
+              [565, 4.55, 0.045]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [842, 0, 0.025],
+              [938, 2.4, 0.035],
+              [1129, 9.1, 0.045]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [421, 0, 0.025],
+              [469, 1.2, 0.035],
+              [565, 4.55, 0.045]
+            ]
+          },
+          "monthly": {
+            "single": [
+              [0, 0, 0],
+              [842, 0, 0.025],
+              [938, 2.4, 0.035],
+              [1129, 9.1, 0.045]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [1683, 0, 0.025],
+              [1875, 4.79, 0.035],
+              [2258, 18.21, 0.045]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [842, 0, 0.025],
+              [938, 2.4, 0.035],
+              [1129, 9.1, 0.045]
+            ]
+          }
         }
       }
     ],
@@ -849,12 +1094,30 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://dor.sc.gov/sites/dor/files/forms/WH1603F_2027.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://www.scstatehouse.gov/code/t12c008",
+        "sourceNote": "WH-1603F (Rev. 10/28/26) uses the addition method on annualized wages. The withholding formula for SCIAD differs from the deduction on the income tax return (https://dor.sc.gov/news/information-about-h-4216). Section 12-8-520(D)(9) excludes payments to or from employee benefit plans that are excluded from South Carolina taxable income. Sections 12-6-560 and 12-6-50 (https://www.scstatehouse.gov/code/t12c006) preserve the federal treatment of cafeteria premiums and 401(k) deferrals.",
+        "deductionPercentOfGross": 0.1,
+        "deductionCap": 3750,
+        "deductionRequiresAllowance": true,
+        "exemptionPerAllowance": 2250,
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
-        }
+          "single": [
+            [0, 0, 0.0199],
+            [19000, 378.1, 0.0521]
+          ],
+          "married_jointly": [
+            [0, 0, 0.0199],
+            [19000, 378.1, 0.0521]
+          ],
+          "head_of_household": [
+            [0, 0, 0.0199],
+            [19000, 378.1, 0.0521]
+          ]
+        },
+        "standardDeductionName": "South Carolina Income Adjusted Deduction (SCIAD)"
       }
     ],
     "SD": [

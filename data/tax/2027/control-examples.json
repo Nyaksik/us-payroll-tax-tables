@@ -30,6 +30,132 @@
     "source": "EDD Method B 2027, Example F"
   },
   {
+    "state": "IA",
+    "wages": 2100,
+    "frequency": "biweekly",
+    "status": "single",
+    "allowances": 0,
+    "allowanceAmount": 40,
+    "expected": 58.68,
+    "tolerance": 0,
+    "source": "Iowa Withholding Formula 2027, Example 1, 2024 to 2027 IA W-4"
+  },
+  {
+    "state": "IA",
+    "wages": 2100,
+    "frequency": "biweekly",
+    "status": "married_jointly",
+    "allowances": 0,
+    "allowanceAmount": 80,
+    "expected": 37.55,
+    "tolerance": 0,
+    "source": "Iowa Withholding Formula 2027, Example 2, 2024 to 2027 IA W-4"
+  },
+  {
+    "state": "IA",
+    "wages": 2100,
+    "frequency": "biweekly",
+    "status": "head_of_household",
+    "allowances": 0,
+    "allowanceAmount": 160,
+    "expected": 44.23,
+    "tolerance": 0,
+    "source": "Iowa Withholding Formula 2027, Example 3, 2024 to 2027 IA W-4"
+  },
+  {
+    "state": "IA",
+    "wages": 5000,
+    "frequency": "monthly",
+    "status": "single",
+    "allowances": 0,
+    "allowanceAmount": 40,
+    "expected": 144.23,
+    "tolerance": 0,
+    "source": "Iowa Withholding Formula 2027, Example 4, 2024 to 2027 IA W-4"
+  },
+  {
+    "state": "IA",
+    "wages": 5000,
+    "frequency": "monthly",
+    "status": "married_jointly",
+    "allowances": 0,
+    "allowanceAmount": 80,
+    "expected": 98.47,
+    "tolerance": 0,
+    "source": "Iowa Withholding Formula 2027, Example 5, 2024 to 2027 IA W-4"
+  },
+  {
+    "state": "IA",
+    "wages": 5000,
+    "frequency": "monthly",
+    "status": "head_of_household",
+    "allowances": 0,
+    "allowanceAmount": 160,
+    "expected": 112.94,
+    "tolerance": 0,
+    "source": "Iowa Withholding Formula 2027, Example 6, 2024 to 2027 IA W-4"
+  },
+  {
+    "state": "IA",
+    "wages": 2100,
+    "frequency": "biweekly",
+    "status": "single",
+    "allowances": 1,
+    "expected": 58.68,
+    "tolerance": 0,
+    "source": "Iowa Withholding Formula 2027, Example 7, 2023 or earlier IA W-4"
+  },
+  {
+    "state": "IA",
+    "wages": 2100,
+    "frequency": "biweekly",
+    "status": "married_jointly",
+    "allowances": 2,
+    "expected": 37.55,
+    "tolerance": 0,
+    "source": "Iowa Withholding Formula 2027, Example 8, 2023 or earlier IA W-4"
+  },
+  {
+    "state": "IA",
+    "wages": 5000,
+    "frequency": "monthly",
+    "status": "single",
+    "allowances": 1,
+    "expected": 144.23,
+    "tolerance": 0,
+    "source": "Iowa Withholding Formula 2027, Example 9, 2023 or earlier IA W-4"
+  },
+  {
+    "state": "IA",
+    "wages": 5000,
+    "frequency": "monthly",
+    "status": "married_jointly",
+    "allowances": 2,
+    "expected": 98.47,
+    "tolerance": 0,
+    "source": "Iowa Withholding Formula 2027, Example 10, 2023 or earlier IA W-4"
+  },
+  {
+    "state": "KY",
+    "wages": 3270,
+    "frequency": "monthly",
+    "status": "single",
+    "allowances": 0,
+    "expected": 104.33,
+    "tolerance": 0,
+    "source": "Kentucky 42A003 (TCF) 2027, monthly example"
+  },
+  {
+    "state": "KY",
+    "wages": 1500,
+    "frequency": "biweekly",
+    "status": "single",
+    "allowances": 0,
+    "expected": 47.83,
+    "tolerance": 0,
+    "source": "Kentucky 42A003 (TCF) 2027, biweekly example"
+  },
+  {
     "state": "MI",
     "wages": 60000,
     "status": "single",
@@ -71,6 +197,59 @@
     "source": "Michigan Treasury Withholding Tax Calculator, 2027, annual $7100, exemptions: 1"
   },
   {
+    "state": "MO",
+    "wages": 35000,
+    "status": "married_jointly",
+    "allowances": 0,
+    "spouseHasEarnedIncome": true,
+    "expected": 679.83,
+    "tolerance": 0.005,
+    "note": "The example prints $406.83 for 4.7% of $8,656. The annual calculation keeps $406.832 until the pay period is known.",
+    "source": "Missouri Withholding Tax Formula 2027, page 2, annual tax with a working spouse"
+  },
+  {
+    "state": "MO",
+    "wages": 2916.67,
+    "frequency": "monthly",
+    "status": "married_jointly",
+    "allowances": 0,
+    "spouseHasEarnedIncome": true,
+    "expected": 57,
+    "tolerance": 0,
+    "source": "Missouri Withholding Tax Formula 2027, page 2, monthly withholding on $35,000 a year"
+  },
+  {
+    "state": "MO",
+    "wages": 3015,
+    "frequency": "monthly",
+    "status": "single",
+    "allowances": 0,
+    "expected": 61,
+    "tolerance": 0,
+    "source": "Missouri 4282 for 2027, page 24, monthly table, midpoint of $3,000 to under $3,030, single"
+  },
+  {
+    "state": "MO",
+    "wages": 3015,
+    "frequency": "monthly",
+    "status": "head_of_household",
+    "allowances": 0,
+    "expected": 29,
+    "tolerance": 0,
+    "source": "Missouri 4282 for 2027, page 24, monthly table, midpoint of $3,000 to under $3,030, head of household"
+  },
+  {
+    "state": "MO",
+    "wages": 3015,
+    "frequency": "monthly",
+    "status": "married_jointly",
+    "allowances": 0,
+    "spouseHasEarnedIncome": false,
+    "expected": 3,
+    "tolerance": 0,
+    "source": "Missouri 4282 for 2027, page 24, monthly table, midpoint of $3,000 to under $3,030, married jointly"
+  },
+  {
     "state": "OH",
     "wages": 500.96,
     "frequency": "weekly",
@@ -89,6 +268,35 @@
     "expected": 50.54,
     "tolerance": 0,
     "source": "Ohio Percentage Method effective August 1, 2026, Table 1 (weekly), base of the third step"
+  },
+  {
+    "state": "OK",
+    "wages": 1825,
+    "frequency": "semimonthly",
+    "status": "married_jointly",
+    "allowances": 2,
+    "expected": 37,
+    "tolerance": 0,
+    "source": "Oklahoma Packet OW-2 for 2027, page 7, sample computation rounded from $36.67"
+  },
+  {
+    "state": "SC",
+    "wages": 52000,
+    "status": "single",
+    "allowances": 3,
+    "expected": 1550.35,
+    "tolerance": 0,
+    "source": "South Carolina WH-1603F for 2027, annual tax after SCIAD and three allowances"
+  },
+  {
+    "state": "SC",
+    "wages": 1000,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 3,
+    "expected": 29.81,
+    "tolerance": 0,
+    "source": "South Carolina WH-1603F for 2027, weekly withholding in step IV"
   },
   {
     "state": "VA",
