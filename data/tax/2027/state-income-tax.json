@@ -117,11 +117,60 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://tax.colorado.gov/sites/default/files/2026-11/DR_1098_Withholding_Calculator_Nov_2026_Revision_for_2027.xlsx",
+        "sourceNote": "DR 1098 (11/17/26), pages 1-2, and the November 2026 Colorado Withholding Calculator for 2027. The spreadsheet governs where the two differ. J11 and J13 switch rows at $25,001, $100,001, $500,001, $750,001 and $1,000,001. J12 subtracts the previous row's upper limit, one dollar below the new starting amount. Printed step 2b instead subtracts column B and the printed ranges leave gaps for cents. Each stored threshold is the amount subtracted. The higher rate starts one dollar later. J18 floors the annual tax after the credit at zero. J19 divides it by the number of periods and J21 adds the extra withholding. The workbook never rounds. We round only the final amount to cents. The Department still links the January 2026 Wage Withholding Tax Guide for the wage base, including overtime.",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://tax.colorado.gov/sites/default/files/documents/Wage_Withholding_Tax_Guide_Jan_2026.pdf",
+        "note": "State tax only. Denver and a few other Colorado cities charge a flat monthly occupational privilege tax, withheld from the pay on top of this.",
+        "noteSourceUrl": "https://www.denvergov.org/files/assets/public/v/2/finance/documents/treasury/tax-guides/taxguidetopic61_occupationalprivilegetaxes.pdf",
+        "unmodelledLocalTax": true,
+        "exemptionClaimed": {
+          "label": "Form DR 0004 line 2: annual deduction allowance",
+          "name": "annual deduction allowance",
+          "form": "Form DR 0004",
+          "hint": "Enter line 2 as written, including 0. With no certificate or a blank line 2, the W-4 defaults are $5,500 for single or married filing separately, $8,500 for head of household and $11,000 for married filing jointly or a qualifying surviving spouse.",
+          "sourceUrl": "https://tax.colorado.gov/sites/default/files/2026-11/DR_1098_2027.pdf",
+          "byStatus": { "single": 5500, "married_jointly": 11000, "head_of_household": 8500 }
+        },
+        "annualTaxCredit": {
+          "label": "2027 DR 0004 line 3: annual tax credit allowance",
+          "hint": "Enter the annual credit for this job only from the 2027 form. It reduces annual tax to as little as zero before division by pay periods. Leave blank for older forms. Their line 3 goes in additional withholding.",
+          "sourceUrl": "https://tax.colorado.gov/sites/default/files/2026-11/DR0004_2027.pdf"
+        },
+        "periodAdjustments": {
+          "extra": {
+            "label": "2027 DR 0004 line 4: additional withholding per pay period",
+            "hint": "Enter the extra amount per paycheck from line 4 of the 2027 form or line 3 of a 2022–2026 form. A request made before 2022 still applies until replaced. A new W-4 without a new DR 0004 cancels previous requests.",
+            "sourceUrl": "https://tax.colorado.gov/sites/default/files/2026-11/DR_1098_2027.pdf"
+          }
+        },
+        "bracketStartsNextDollar": true,
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 0, 0.037],
+            [25000, 925, 0.042],
+            [100000, 4075, 0.044],
+            [500000, 21675, 0.074],
+            [750000, 40175, 0.079],
+            [1000000, 59925, 0.084]
+          ],
+          "married_jointly": [
+            [0, 0, 0.037],
+            [25000, 925, 0.042],
+            [100000, 4075, 0.044],
+            [500000, 21675, 0.074],
+            [750000, 40175, 0.079],
+            [1000000, 59925, 0.084]
+          ],
+          "head_of_household": [
+            [0, 0, 0.037],
+            [25000, 925, 0.042],
+            [100000, 4075, 0.044],
+            [500000, 21675, 0.074],
+            [750000, 40175, 0.079],
+            [1000000, 59925, 0.084]
+          ]
         }
       }
     ],

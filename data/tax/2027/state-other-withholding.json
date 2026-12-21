@@ -41,6 +41,25 @@
         ]
       }
     ],
+    "CO": [
+      {
+        "key": "co_famli",
+        "label": "Colorado FAMLI",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.0043,
+            "base": "gross",
+            "annualWageBase": 192300,
+            "verified": true,
+            "sourceUrl": "https://famli.colorado.gov/individuals-and-families/how-famli-works/premium-and-benefits-calculator",
+            "baseSourceUrl": "https://famli.colorado.gov/employers",
+            "sourceNote": "The FAMLI Premium and Benefits Calculator (November 25, 2026 copy) gives the 2027 employee rate directly as 0.43% of wages, half of 0.86%, up to the $192,300 Social Security wage cap. CDLE confirmed the January 1 effective date on September 30, 2026 (https://content.govdelivery.com/accounts/CODLE/bulletins/42d3518). Definition of Wages on the employers page includes tips, commissions, overtime and bonuses in gross wages. Employee pre-tax deductions do not reduce this base.",
+            "note": "Colorado's paid family and medical leave insurance. This assumes the employee pays half the premium. The employer can cover that share too."
+          }
+        ]
+      }
+    ],
     "NJ": [
       {
         "key": "nj_ui_wf_swf",
