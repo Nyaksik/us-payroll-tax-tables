@@ -587,5 +587,41 @@
     "tolerance": 0.5,
     "source": "Virginia 2027 withholding tables, page 2, semi-monthly example, step 2",
     "note": "Virginia rounds the annual tax to $2,602 before dividing by 24 for $108.42 per paycheck. Dividing the unrounded $2,601.745 gives $108.41. This check compares the annual amount to the whole dollar printed in step 2."
+  },
+  {
+    "state": "IL",
+    "wages": 399,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 2,
+    "expected": 13.99,
+    "source": "IL-700-T (R-12/26), p. 9, weekly table, wages of $398 to $400 with two Line 1 allowances",
+    "note": "Midpoints of the printed wage ranges. The form supports Line 1 only. The separate automated example in the control test also accounts for Line 2."
+  },
+  {
+    "state": "IL",
+    "wages": 351,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 4,
+    "expected": 5.86,
+    "source": "IL-700-T (R-12/26), p. 9, weekly table, wages of $350 to $352 with four Line 1 allowances"
+  },
+  {
+    "state": "NC",
+    "wages": 23400,
+    "status": "single",
+    "allowances": 2,
+    "expected": 202.84,
+    "source": "NC-30 (Web 12-26), pp. 19-20, annualised wages example: $450 weekly with two allowances"
+  },
+  {
+    "state": "NC",
+    "wages": 450,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 2,
+    "expected": 4,
+    "source": "NC-30 (Web 12-26), pp. 19-20, percentage method and annualised wages examples, the line withheld: $450 weekly with two allowances, $4.00"
   }
 ]

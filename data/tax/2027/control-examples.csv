@@ -54,3 +54,7 @@ OK,1825,semimonthly,married_jointly,2,37,0,"Oklahoma Packet OW-2 for 2027, page 
 SC,52000,,single,3,1550.35,0,"South Carolina WH-1603F for 2027, annual tax after SCIAD and three allowances",,,,,,,,
 SC,1000,weekly,single,3,29.81,0,"South Carolina WH-1603F for 2027, weekly withholding in step IV",,,,,,,,
 VA,63576,,single,5,2602,0.5,"Virginia 2027 withholding tables, page 2, semi-monthly example, step 2",,"Virginia rounds the annual tax to $2,602 before dividing by 24 for $108.42 per paycheck. Dividing the unrounded $2,601.745 gives $108.41. This check compares the annual amount to the whole dollar printed in step 2.",,,,,,
+IL,399,weekly,single,2,13.99,,"IL-700-T (R-12/26), p. 9, weekly table, wages of $398 to $400 with two Line 1 allowances",,Midpoints of the printed wage ranges. The form supports Line 1 only. The separate automated example in the control test also accounts for Line 2.,,,,,,
+IL,351,weekly,single,4,5.86,,"IL-700-T (R-12/26), p. 9, weekly table, wages of $350 to $352 with four Line 1 allowances",,,,,,,,
+NC,23400,,single,2,202.84,,"NC-30 (Web 12-26), pp. 19-20, annualised wages example: $450 weekly with two allowances",,,,,,,,
+NC,450,weekly,single,2,4,,"NC-30 (Web 12-26), pp. 19-20, percentage method and annualised wages examples, the line withheld: $450 weekly with two allowances, $4.00",,,,,,,,
