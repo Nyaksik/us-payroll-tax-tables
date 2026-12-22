@@ -186,6 +186,39 @@
     "source": "DR 1098 Withholding Calculator for 2027, $99,000 monthly in the sixth bracket"
   },
   {
+    "state": "CT",
+    "wages": 821.5,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 0,
+    "exemptionCode": "D",
+    "expected": 32.16,
+    "tolerance": 0,
+    "source": "Connecticut 2027 Withholding Tables, page 2, weekly wages over $817 to $826, code D at the midpoint"
+  },
+  {
+    "state": "CT",
+    "wages": 831,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 0,
+    "exemptionCode": "D",
+    "expected": 32.59,
+    "tolerance": 0,
+    "source": "Connecticut 2027 Withholding Tables, page 2, weekly wages over $826 to $836, code D at the midpoint"
+  },
+  {
+    "state": "CT",
+    "wages": 821.5,
+    "frequency": "weekly",
+    "status": "married_jointly",
+    "allowances": 0,
+    "exemptionCode": "C",
+    "expected": 6.12,
+    "tolerance": 0,
+    "source": "Connecticut 2027 Withholding Tables, page 2, weekly wages over $817 to $826, code C at the midpoint"
+  },
+  {
     "state": "IA",
     "wages": 2100,
     "frequency": "biweekly",
@@ -351,6 +384,56 @@
     "tolerance": 0,
     "notFromGuide": true,
     "source": "Michigan Treasury Withholding Tax Calculator, 2027, annual $7100, exemptions: 1"
+  },
+  {
+    "state": "MN",
+    "wages": 905,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 0,
+    "expected": 46,
+    "tolerance": 0.5,
+    "source": "Minnesota 2027 Withholding Tax Instructions and Tables, page 19, single, weekly wages $900 to $910, 0 allowances at the midpoint (whole dollars)"
+  },
+  {
+    "state": "MN",
+    "wages": 905,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 2,
+    "expected": 32,
+    "tolerance": 0.5,
+    "source": "Minnesota 2027 Withholding Tax Instructions and Tables, page 19, single, weekly wages $900 to $910, 2 allowances at the midpoint (whole dollars)"
+  },
+  {
+    "state": "MN",
+    "wages": 1205,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 0,
+    "expected": 66,
+    "tolerance": 0.5,
+    "source": "Minnesota 2027 Withholding Tax Instructions and Tables, page 19, single, weekly wages $1,200 to $1,210, 0 allowances at the midpoint (whole dollars)"
+  },
+  {
+    "state": "MN",
+    "wages": 1205,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 2,
+    "expected": 52,
+    "tolerance": 0.5,
+    "source": "Minnesota 2027 Withholding Tax Instructions and Tables, page 19, single, weekly wages $1,200 to $1,210, 2 allowances at the midpoint (whole dollars)"
+  },
+  {
+    "state": "MN",
+    "wages": 1205,
+    "frequency": "weekly",
+    "status": "married_jointly",
+    "allowances": 2,
+    "expected": 38,
+    "tolerance": 0.5,
+    "source": "Minnesota 2027 Withholding Tax Instructions and Tables, page 21, married, weekly wages $1,200 to $1,210, 2 allowances at the midpoint (whole dollars)"
   },
   {
     "state": "MO",

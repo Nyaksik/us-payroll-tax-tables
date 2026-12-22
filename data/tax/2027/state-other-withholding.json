@@ -60,6 +60,45 @@
         ]
       }
     ],
+    "CT": [
+      {
+        "key": "ct_paid_leave",
+        "label": "CT Paid Leave",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.005,
+            "base": "gross_less_section_125",
+            "annualWageBase": 192300,
+            "verified": true,
+            "sourceUrl": "https://www.ctpaidleave.org/how-ct-paid-leave-works/contributions",
+            "baseSourceUrl": "https://www.ctpaidleave.org/resources-and-guides/frequently-asked-questions/glossary-of-terms",
+            "sourceNote": "The CT Paid Leave Authority retained the employee rate of 0.5% for 2027. Its Contributions page gives $5 on $1,000 per week and caps subject earnings at the Social Security contribution base ($192,300 for 2027). The glossary entry for Total Wages uses the FICA base, so section 125 deductions reduce it and retirement deferrals do not. Subject Earnings refers to Conn. Gen. Stat. 31-222(b), which includes tips reported to the employer. We treat all tips entered as reported.",
+            "note": "Connecticut's paid family and medical leave contribution. Employees fund the programme in full, the employer pays no share of it, and an employee cannot opt out."
+          }
+        ]
+      }
+    ],
+    "MN": [
+      {
+        "key": "mn_paid_leave",
+        "label": "MN Paid Leave",
+        "employerElectsShare": true,
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "maxRate": 0.0044,
+            "base": "gross",
+            "annualWageBase": 192000,
+            "verified": true,
+            "sourceUrl": "https://mn.gov/deed/assets/paid-leave-taxes-employers-2027_tcm1045-775710.pdf",
+            "baseSourceUrl": "https://www.revisor.mn.gov/statutes/cite/268.035",
+            "sourceNote": "DEED, Paid Leave and taxes: What employers need to know for 2027, pages 5 and 6. The regular premium is 0.88% with at least 0.44% paid by the employer. Eligible small employers pay at least 0.22% of wages towards a 0.66% premium. Both leave at most 0.44% for the employee. Minn. Stat. 268B.14, subdivisions 1, 3, 4 and 5a, applies premiums to taxable wages and ties the cap to Social Security. Section 268B.01, subdivision 43, rounds the $192,300 Social Security base to the nearest $1,000, giving $192,000. Subdivision 47 refers to section 268.035, subdivision 29, which includes employee 401(k) and section 125 salary reductions and reported tips. We treat all tips entered as reported.",
+            "note": "The employee share of Minnesota Paid Leave cannot exceed 0.44% of wages or reduce pay below the applicable minimum wage."
+          }
+        ]
+      }
+    ],
     "NJ": [
       {
         "key": "nj_ui_wf_swf",
