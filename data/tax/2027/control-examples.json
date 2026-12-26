@@ -623,5 +623,24 @@
     "allowances": 2,
     "expected": 4,
     "source": "NC-30 (Web 12-26), pp. 19-20, percentage method and annualised wages examples, the line withheld: $450 weekly with two allowances, $4.00"
+  },
+  {
+    "state": "RI",
+    "wages": 2195,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 1,
+    "expected": 87.06,
+    "source": "2027 RI Withholding Tax Booklet, page 9, percentage method example"
+  },
+  {
+    "state": "OR",
+    "wages": 25000,
+    "status": "single",
+    "allowances": 0,
+    "federalWithholding": 1000,
+    "expected": 1780,
+    "tolerance": 0.5,
+    "source": "Oregon 150-206-436 (Rev. 12-09-26), page 5, Example 1, rounded to the nearest dollar"
   }
 ]

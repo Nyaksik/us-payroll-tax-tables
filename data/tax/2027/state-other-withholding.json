@@ -162,6 +162,41 @@
         "sourceUrl": "https://www.workerscomp.nm.gov/faqs/"
       }
     ],
+    "OR": [
+      {
+        "key": "or_paid_leave",
+        "label": "Paid Leave Oregon",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.006,
+            "base": "gross_less_section_125",
+            "annualWageBase": 192300,
+            "verified": true,
+            "sourceUrl": "https://www.oregon.gov/employ/Businesses/Pages/current-tax-rate.aspx",
+            "baseSourceUrl": "https://paidleave.oregon.gov/resources/common-questions.html",
+            "sourceNote": "The Oregon Employment Department sets the 2027 Paid Leave contribution at 1% of subject wages up to $192,300 per employee. Paid Leave Oregon's Common Questions assigns 60% of the contribution to employees, so the employee rate is 0.6%. Its Contributions Calculator gives $6 on $1,000. Subject wages include tips and retirement deferrals and exclude qualifying flexible spending and health savings account deductions.",
+            "note": "The employee's share of the Paid Leave Oregon contribution, which is 60 percent of the total. An employer may choose to pay part or all of it instead."
+          }
+        ]
+      },
+      {
+        "key": "or_transit",
+        "label": "OR Statewide Transit Tax",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.001,
+            "base": "gross_less_pre_tax",
+            "verified": true,
+            "sourceUrl": "https://www.oregon.gov/dor/programs/businesses/pages/statewide-transit-tax.aspx",
+            "baseSourceUrl": "https://www.oregonlegislature.gov/bills_laws/ors/ors316.html",
+            "sourceNote": "Oregon Department of Revenue, checked December 25, 2026. After Measure 120 failed, employers continue to withhold 0.1% of wages without a ceiling. ORS 316.162 excludes remuneration exempt from income tax. The base includes tips and excludes pre-tax retirement and cafeteria deductions. Wages below the income tax withholding threshold still incur transit tax.",
+            "note": "Oregon's statewide transit tax, which the employer withholds from the employee's wages even when the pay is below the income tax withholding threshold."
+          }
+        ]
+      }
+    ],
     "PA": [
       {
         "key": "pa_uc",
@@ -176,6 +211,25 @@
             "baseSourceUrl": "https://www.pa.gov/agencies/dli/resources/for-employers-and-educators/how-to-file/uc-tax/employee-withholding",
             "sourceNote": "The Department of Labor and Industry sets the 2027 employee contribution at 0.07% of gross wages, including tips. The taxable wage limit applies only to the employer. Employee Withholding specifies rounding to the nearest cent after truncating at three decimal places.",
             "note": "Pennsylvania's unemployment compensation contribution, withheld from gross wages with no ceiling on the wages it is charged on."
+          }
+        ]
+      }
+    ],
+    "RI": [
+      {
+        "key": "ri_tdi",
+        "label": "RI Temporary Disability Insurance",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.012,
+            "base": "gross_less_pre_tax",
+            "annualWageBase": 100000,
+            "verified": true,
+            "sourceUrl": "https://dlt.ri.gov/press-releases/2027-tax-rates-unemployment-insurance-and-temporary-disability-insurance",
+            "baseSourceUrl": "https://dlt.ri.gov/employers/employer-tax-unit/frequently-asked-employer-tax-questions",
+            "sourceNote": "Rhode Island Department of Labor and Training, December 21, 2026. The 2027 TDI employee contribution rises to 1.2% on the first $100,000, a maximum of $1,200. The department gives $8.16 a week for a full-time worker earning $17 per hour. Its employer tax FAQ excludes retirement deferrals, medical or disability insurance and Section 125 cafeteria plan contributions. The generator can only exclude insurance entered as a pre-tax deduction. Tips count as wages under RIGL 28-42-3(29) and 28-40-1(b).",
+            "note": "Rhode Island temporary disability insurance, which also funds temporary caregiver insurance. Employees pay for it in full through payroll deduction and the employer contributes nothing."
           }
         ]
       }

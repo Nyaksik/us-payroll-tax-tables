@@ -2116,11 +2116,86 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2027.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://www.oregon.gov/dor/forms/FormsPubs/withholding-tax-formulas_206-436_2027.pdf",
+        "note": "State tax only. Employers in the Portland area also withhold the Metro and Multnomah County income taxes once earnings pass their thresholds.",
+        "noteSourceUrl": "https://www.portland.gov/revenue/withholding",
+        "unmodelledLocalTax": true,
+        "sourceNote": "Oregon Withholding Tax Formulas 150-206-436 (Rev. 12-09-26), pages 5–8. FAQs 5 and 6 include tips and exclude pre-tax retirement and cafeteria deductions. The tables and FAQ 11 give a $9,000 federal subtraction cap, consistent with the $5,400 in Example 3. FAQ 3 still says $8,500 and page 5 mislabels the year. At exactly $50,000 of wages the headings overlap. Page 7 starts its phase-out schedules at that amount, so the upper formulas apply there and their constants drop by $272. For single employees with three or more allowances the married deduction and schedule apply but the single phase-out still applies (FAQs 2 and 7). Enter married employees requesting the higher single rate as single for both the federal subtraction and allowance limit (FAQ 4 and Example 4). The optional 8% rate without a withholding certificate is outside this calculation.",
+        "deductsFederalWithholding": true,
+        "federalWithholdingCap": {
+          "single": [
+            { "fromWages": 0, "amount": 9000 },
+            { "fromWages": 125000, "amount": 7200 },
+            { "fromWages": 130000, "amount": 5400 },
+            { "fromWages": 135000, "amount": 3600 },
+            { "fromWages": 140000, "amount": 1800 },
+            { "fromWages": 145000, "amount": 0 }
+          ],
+          "married_jointly": [
+            { "fromWages": 0, "amount": 9000 },
+            { "fromWages": 250000, "amount": 7200 },
+            { "fromWages": 260000, "amount": 5400 },
+            { "fromWages": 270000, "amount": 3600 },
+            { "fromWages": 280000, "amount": 1800 },
+            { "fromWages": 290000, "amount": 0 }
+          ],
+          "head_of_household": [
+            { "fromWages": 0, "amount": 9000 },
+            { "fromWages": 125000, "amount": 7200 },
+            { "fromWages": 130000, "amount": 5400 },
+            { "fromWages": 135000, "amount": 3600 },
+            { "fromWages": 140000, "amount": 1800 },
+            { "fromWages": 145000, "amount": 0 }
+          ]
+        },
+        "annualStandardDeduction": {
+          "single": 3000,
+          "married_jointly": 6000,
+          "head_of_household": 3000
+        },
+        "allowanceColumn": { "atLeast": 3, "column": "married_jointly" },
+        "allowanceCliff": {
+          "single": 100000,
+          "married_jointly": 200000,
+          "head_of_household": 100000
+        },
+        "creditPerAllowance": 272,
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 272, 0.0475],
+            [4700, 495, 0.0675],
+            [11750, 971, 0.0875]
+          ],
+          "married_jointly": [
+            [0, 272, 0.0475],
+            [9400, 719, 0.0675],
+            [23500, 1671, 0.0875]
+          ],
+          "head_of_household": [
+            [0, 272, 0.0475],
+            [4700, 495, 0.0675],
+            [11750, 971, 0.0875]
+          ]
+        },
+        "bracketsAboveWages": {
+          "fromWages": 50000,
+          "brackets": {
+            "single": [
+              [11750, 699, 0.0875],
+              [125000, 10608, 0.099]
+            ],
+            "married_jointly": [
+              [23500, 1399, 0.0875],
+              [250000, 21218, 0.099]
+            ],
+            "head_of_household": [
+              [11750, 699, 0.0875],
+              [125000, 10608, 0.099]
+            ]
+          }
         }
       }
     ],
@@ -2143,12 +2218,123 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-12/2027%20Withholding%20Tax%20Booklet.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://tax.ri.gov/sites/g/files/xkgbur541/files/2026-12/2027%20Withholding%20Tax%20Booklet.pdf",
+        "exemptionPerAllowance": 1000,
+        "allowanceCliff": 300350,
+        "bracketLowerBoundExclusive": true,
+        "exemptionPerAllowancePerPeriod": {
+          "weekly": 19.23,
+          "biweekly": 38.46,
+          "semimonthly": 41.67,
+          "monthly": 83.33,
+          "annually": 1000
+        },
+        "bracketsPerPeriod": {
+          "weekly": {
+            "single": [
+              [0, 0, 0.0375],
+              [1629, 61.09, 0.0475],
+              [3703, 159.61, 0.0599],
+              [19231, 1089.74, 0.0699]
+            ],
+            "married_jointly": [
+              [0, 0, 0.0375],
+              [1629, 61.09, 0.0475],
+              [3703, 159.61, 0.0599],
+              [19231, 1089.74, 0.0699]
+            ],
+            "head_of_household": [
+              [0, 0, 0.0375],
+              [1629, 61.09, 0.0475],
+              [3703, 159.61, 0.0599],
+              [19231, 1089.74, 0.0699]
+            ]
+          },
+          "biweekly": {
+            "single": [
+              [0, 0, 0.0375],
+              [3258, 122.18, 0.0475],
+              [7406, 319.21, 0.0599],
+              [38462, 2179.46, 0.0699]
+            ],
+            "married_jointly": [
+              [0, 0, 0.0375],
+              [3258, 122.18, 0.0475],
+              [7406, 319.21, 0.0599],
+              [38462, 2179.46, 0.0699]
+            ],
+            "head_of_household": [
+              [0, 0, 0.0375],
+              [3258, 122.18, 0.0475],
+              [7406, 319.21, 0.0599],
+              [38462, 2179.46, 0.0699]
+            ]
+          },
+          "semimonthly": {
+            "single": [
+              [0, 0, 0.0375],
+              [3529, 132.34, 0.0475],
+              [8023, 345.81, 0.0599],
+              [41667, 2361.09, 0.0699]
+            ],
+            "married_jointly": [
+              [0, 0, 0.0375],
+              [3529, 132.34, 0.0475],
+              [8023, 345.81, 0.0599],
+              [41667, 2361.09, 0.0699]
+            ],
+            "head_of_household": [
+              [0, 0, 0.0375],
+              [3529, 132.34, 0.0475],
+              [8023, 345.81, 0.0599],
+              [41667, 2361.09, 0.0699]
+            ]
+          },
+          "monthly": {
+            "single": [
+              [0, 0, 0.0375],
+              [7058, 264.68, 0.0475],
+              [16046, 691.61, 0.0599],
+              [83333, 4722.1, 0.0699]
+            ],
+            "married_jointly": [
+              [0, 0, 0.0375],
+              [7058, 264.68, 0.0475],
+              [16046, 691.61, 0.0599],
+              [83333, 4722.1, 0.0699]
+            ],
+            "head_of_household": [
+              [0, 0, 0.0375],
+              [7058, 264.68, 0.0475],
+              [16046, 691.61, 0.0599],
+              [83333, 4722.1, 0.0699]
+            ]
+          }
+        },
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
-        }
+          "single": [
+            [0, 0, 0.0375],
+            [84700, 3176.25, 0.0475],
+            [192550, 8299.13, 0.0599],
+            [1000000, 56665.39, 0.0699]
+          ],
+          "married_jointly": [
+            [0, 0, 0.0375],
+            [84700, 3176.25, 0.0475],
+            [192550, 8299.13, 0.0599],
+            [1000000, 56665.39, 0.0699]
+          ],
+          "head_of_household": [
+            [0, 0, 0.0375],
+            [84700, 3176.25, 0.0475],
+            [192550, 8299.13, 0.0599],
+            [1000000, 56665.39, 0.0699]
+          ]
+        },
+        "sourceNote": "Rhode Island 2027 Withholding Tax Booklet, pages 8–11. Tables 1–4 use the printed period exemptions and brackets. The exemption applies through $300,350 divided by the number of periods and rounded to cents (page 9). Each table already includes the one percentage point high-income surtax on taxable income over $1 million for 2027 only (section 12)."
       }
     ],
     "SC": [
