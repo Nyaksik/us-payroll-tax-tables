@@ -1018,11 +1018,51 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://www1.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/27_wh_tab_instr.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://legislature.maine.gov/statutes/36/title36sec5250.html",
+        "roundsToWholeDollar": true,
+        "periodAdjustments": {
+          "extra": {
+            "label": "Additional amount you want withheld from your paycheck",
+            "hint": "Enter only the additional amount requested on Form W-4ME. It is added after rounding the tax to the nearest dollar and keeps its cents.",
+            "sourceUrl": "https://www1.maine.gov/revenue/sites/maine.gov.revenue/files/inline-files/27_wh_tab_instr.pdf"
+          },
+          "addedAfterRounding": { "approvedByOwnerOn": "2026-11-06" }
+        },
+        "sourceNote": "Maine Revenue Services, 2027 withholding tables, revised October 2026, pp. 6-7. Step 3 uses the withholding deductions, which differ from those on the cover. Step 3 rounds the phased deduction to four decimal places. Example 3 displays $25,665.9833 as $25,666. Rounding the fraction before multiplication would give $25,667. The guide gives two schedules, so head of household uses single. The fourth row adds the 2% surcharge in Note (1) to the top rate. Its base is the third row's tax at the surcharge threshold, applied to income after allowances and the deduction. Section 5(c) on p. 5 allows an additional amount on Form W-4ME. Maine does not specify the rounding order. The extra is added after rounding, an order approved by the owner on 2026-11-06. A flat replacement amount is outside this calculation.",
+        "annualStandardDeduction": {
+          "single": 13750,
+          "married_jointly": 30350,
+          "head_of_household": 13750
+        },
+        "deductionPhaseOut": {
+          "single": { "start": 105400, "end": 180400 },
+          "married_jointly": { "start": 210850, "end": 360850 },
+          "head_of_household": { "start": 105400, "end": 180400 }
+        },
+        "deductionPhaseOutDecimals": 4,
+        "exemptionPerAllowance": 5450,
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 0, 0.058],
+            [28250, 1639, 0.0675],
+            [66850, 4245, 0.0715],
+            [1030400, 73138.825, 0.0915]
+          ],
+          "married_jointly": [
+            [0, 0, 0.058],
+            [56500, 3277, 0.0675],
+            [133750, 8491, 0.0715],
+            [1545600, 109438.275, 0.0915]
+          ],
+          "head_of_household": [
+            [0, 0, 0.058],
+            [28250, 1639, 0.0675],
+            [66850, 4245, 0.0715],
+            [1030400, 73138.825, 0.0915]
+          ]
         }
       }
     ],

@@ -345,6 +345,36 @@
     "source": "Kentucky 42A003 (TCF) 2027, biweekly example"
   },
   {
+    "state": "ME",
+    "wages": 300,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 2,
+    "expected": 0,
+    "tolerance": 0,
+    "source": "Maine Revenue Services, 2027 withholding tables, revised October 2026, page 7, Example 1"
+  },
+  {
+    "state": "ME",
+    "wages": 1200,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 2,
+    "expected": 44,
+    "tolerance": 0,
+    "source": "Maine Revenue Services, 2027 withholding tables, revised October 2026, page 7, Example 2"
+  },
+  {
+    "state": "ME",
+    "wages": 4500,
+    "frequency": "weekly",
+    "status": "married_jointly",
+    "allowances": 2,
+    "expected": 251,
+    "tolerance": 0,
+    "source": "Maine Revenue Services, 2027 withholding tables, revised October 2026, page 7, Example 3"
+  },
+  {
     "state": "MI",
     "wages": 60000,
     "status": "single",

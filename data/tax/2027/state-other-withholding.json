@@ -79,6 +79,26 @@
         ]
       }
     ],
+    "ME": [
+      {
+        "key": "me_pfml",
+        "label": "ME Paid Family and Medical Leave",
+        "employerElectsShare": true,
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "maxRate": 0.005,
+            "base": "gross",
+            "annualWageBase": 192300,
+            "verified": true,
+            "sourceUrl": "https://www1.maine.gov/paidleave/docs/2026/employers/faq/employerFAQenglish.pdf",
+            "baseSourceUrl": "https://www1.maine.gov/paidleave/docs/2026/employers/faq/employerFAQenglish.pdf",
+            "sourceNote": "Maine Department of Labor, PFML Employer FAQ, July 2026, pp. 2-3, questions 4-5 and 8-9. For 2025 through 2027, employers with at least 15 employees remit 1% and may deduct up to half. Smaller employers remit 0.5% and may deduct all of it. Both cap the employee at 0.5% of subject wages up to the annual Social Security base in fica.json. The gross base represents covered compensation including tips before taxes. Maine excludes payments exempt under unemployment rules, which the calculator does not identify separately.",
+            "note": "Maine paid family and medical leave. The employer chooses how much of the premium to pass on, up to half of one per cent of wages, and may pay all of it instead."
+          }
+        ]
+      }
+    ],
     "MN": [
       {
         "key": "mn_paid_leave",
