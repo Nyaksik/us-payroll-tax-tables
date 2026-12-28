@@ -1226,11 +1226,114 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://revenuefiles.mt.gov/files/Forms/Montana_Employer_and_Information_Agent_Guide_2027.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://mca.legmt.gov/bills/mca/title_0150/chapter_0300/part_0250/section_0010/0150-0300-0250-0010.html",
+        "roundsToWholeDollar": true,
+        "periodAdjustments": {
+          "extra": {
+            "label": "Extra withholding each pay period",
+            "hint": "Line 3 of Form MW-4: any additional tax per pay period, together with the result of the Multiple Jobs Worksheet (its line 4) on the form for the highest paying job. Montana does not say whether this amount goes in before or after the rounding to the whole dollar; it is added after, and its cents are kept.",
+            "sourceUrl": "https://revenuefiles.mt.gov/files/Forms/Montana_Employee_Withholding_Allowance_and_Exemption_Certificate_Form_MW-4.pdf"
+          },
+          "addedAfterRounding": {
+            "approvedByOwnerOn": "2026-11-06"
+          }
+        },
+        "sourceNote": "Montana Employer and Information Agent Guide 2027, pp. 17-19. Use the printed thresholds and whole-dollar bases for the payroll period. Page 17 Example 1 prints $33, but its own calculation gives 0.047 times ($1,375 minus $692), or $32.101, which rounds to $32. The table governs here. Line 3 of Form MW-4 takes any extra tax per pay period, and the Multiple Jobs Worksheet on the same form sends its result there for the highest paying job. The guide rounds what its formula gives to the dollar and does not say whether the line 3 amount is rounded with it. It goes on after the rounding, an order approved by the owner on 2026-11-06 because the document does not set it.",
+        "bothSpousesWorking": {
+          "label": "Marked line 2 on Form MW-4: married filing jointly, both spouses working",
+          "hint": "Montana withholds by its single tables when line 2 is marked, for a couple who both work and earn similar amounts. Its instructions (page 3) say not to mark it \"if you or your spouse have multiple jobs, or if one spouse earns significantly more than the other\": mark box 1b instead, and enter the result of the Multiple Jobs Worksheet as extra withholding (line 3).",
+          "sourceUrl": "https://revenuefiles.mt.gov/files/Forms/Montana_Employee_Withholding_Allowance_and_Exemption_Certificate_Form_MW-4.pdf",
+          "column": "single"
+        },
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 0, 0],
+            [16600, 0, 0.047],
+            [81600, 3055, 0.054]
+          ],
+          "married_jointly": [
+            [0, 0, 0],
+            [33200, 0, 0.047],
+            [163200, 6110, 0.054]
+          ],
+          "head_of_household": [
+            [0, 0, 0],
+            [24925, 0, 0.047],
+            [122425, 4583, 0.054]
+          ]
+        },
+        "bracketsPerPeriod": {
+          "weekly": {
+            "single": [
+              [0, 0, 0],
+              [319, 0, 0.047],
+              [1569, 59, 0.054]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [638, 0, 0.047],
+              [3138, 118, 0.054]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [479, 0, 0.047],
+              [2354, 89, 0.054]
+            ]
+          },
+          "biweekly": {
+            "single": [
+              [0, 0, 0],
+              [638, 0, 0.047],
+              [3138, 118, 0.054]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [1277, 0, 0.047],
+              [6277, 235, 0.054]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [959, 0, 0.047],
+              [4709, 177, 0.054]
+            ]
+          },
+          "semimonthly": {
+            "single": [
+              [0, 0, 0],
+              [692, 0, 0.047],
+              [3400, 128, 0.054]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [1383, 0, 0.047],
+              [6800, 255, 0.054]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [1039, 0, 0.047],
+              [5101, 191, 0.054]
+            ]
+          },
+          "monthly": {
+            "single": [
+              [0, 0, 0],
+              [1383, 0, 0.047],
+              [6800, 255, 0.054]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [2767, 0, 0.047],
+              [13600, 509, 0.054]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [2077, 0, 0.047],
+              [10202, 382, 0.054]
+            ]
+          }
         }
       }
     ],

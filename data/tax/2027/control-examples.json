@@ -638,6 +638,67 @@
     "source": "IL-700-T (R-12/26), p. 9, weekly table, wages of $350 to $352 with four Line 1 allowances"
   },
   {
+    "state": "MT",
+    "wages": 475,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 0,
+    "expected": 7,
+    "tolerance": 0,
+    "source": "Montana Employer and Information Agent Guide 2027, page 17, Example 3"
+  },
+  {
+    "state": "MT",
+    "wages": 3642,
+    "frequency": "biweekly",
+    "status": "married_jointly",
+    "allowances": 0,
+    "expected": 145,
+    "tolerance": 0,
+    "source": "Montana Employer and Information Agent Guide 2027, page 17, Example 2",
+    "bothSpousesWorking": true
+  },
+  {
+    "state": "MT",
+    "wages": 1416,
+    "frequency": "semimonthly",
+    "status": "married_jointly",
+    "allowances": 0,
+    "expected": 2,
+    "tolerance": 0,
+    "source": "Montana Employer and Information Agent Guide 2027, page 18, Example 1"
+  },
+  {
+    "state": "MT",
+    "wages": 7335,
+    "frequency": "biweekly",
+    "status": "married_jointly",
+    "allowances": 0,
+    "expected": 292,
+    "tolerance": 0,
+    "source": "Montana Employer and Information Agent Guide 2027, page 18, Example 2"
+  },
+  {
+    "state": "MT",
+    "wages": 4950,
+    "frequency": "biweekly",
+    "status": "head_of_household",
+    "allowances": 0,
+    "expected": 190,
+    "tolerance": 0,
+    "source": "Montana Employer and Information Agent Guide 2027, page 19, Example 2"
+  },
+  {
+    "state": "MT",
+    "wages": 575,
+    "frequency": "weekly",
+    "status": "head_of_household",
+    "allowances": 0,
+    "expected": 5,
+    "tolerance": 0,
+    "source": "Montana Employer and Information Agent Guide 2027, page 19, Example 3"
+  },
+  {
     "state": "NC",
     "wages": 23400,
     "status": "single",
