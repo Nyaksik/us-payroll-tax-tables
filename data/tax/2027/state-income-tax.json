@@ -27,12 +27,20 @@
     "AZ": [
       {
         "effectiveFrom": "2027-01-01",
-        "taxType": "graduated",
-        "verified": false,
-        "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+        "taxType": "elected_rate",
+        "verified": true,
+        "sourceUrl": "https://azdor.gov/sites/default/files/document/FORMS_WITHHOLDING_2027_A-4_f.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://azdor.gov/sites/default/files/document/FORMS_WITHHOLDING_2027_A-4_i.pdf",
+        "sourceNote": "Arizona Form A-4 (2027), ADOR 10121 (26). Box 1 applies the elected percentage to wages after pretax deductions and allows a flat extra amount per paycheck. Box 2 elects zero for employees expecting no Arizona tax liability. New employees who file no form default to 2%.",
+        "rates": [0.005, 0.01, 0.015, 0.02, 0.025, 0.03, 0.035],
+        "defaultRate": 0.02,
+        "allowsZeroElection": true,
+        "periodAdjustments": {
+          "extra": {
+            "label": "Extra state withholding",
+            "hint": "Flat amount the same state form asks for on top, per pay period."
+          }
         }
       }
     ],
