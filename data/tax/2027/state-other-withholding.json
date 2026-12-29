@@ -182,6 +182,43 @@
         "sourceUrl": "https://www.workerscomp.nm.gov/faqs/"
       }
     ],
+    "NY": [
+      {
+        "key": "ny_pfl",
+        "label": "NY Paid Family Leave",
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "rate": 0.00452,
+            "base": "gross",
+            "annualWageBase": 99957,
+            "verified": true,
+            "sourceUrl": "https://paidfamilyleave.ny.gov/2027",
+            "baseSourceUrl": "https://paidfamilyleave.ny.gov/cost",
+            "sourceNote": "New York Paid Family Leave, 2027 payroll contributions, examples 1-3 and the FAQ on the maximum per covered employer. The state average weekly wage of $1,922.25 over 52 weeks gives $99,957. At 0.452% of gross wages this gives the published annual maximum of $451.81. Apply the remaining dollar limit after rounding each check. Example 1 gives $2.35 on $519, consistent with the rate. The FAQ still gives the 2026 figure of $2.24. Gross wages include commissions and bonuses. As in 2026, tips are included under 12 NYCRR 357.1(c) assuming customary tipping.",
+            "note": "New York paid family leave, funded by employee payroll deductions. An employer may choose to pay it on the employee's behalf, and an employee who has signed a waiver for short-term or part-time work contributes nothing."
+          }
+        ]
+      },
+      {
+        "key": "ny_dbl",
+        "label": "NY Disability Benefits",
+        "employerElectsShare": true,
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "maxRate": 0.005,
+            "base": "gross",
+            "weeklyCap": 0.6,
+            "verified": true,
+            "sourceUrl": "https://www.wcb.ny.gov/content/main/DisabilityBenefits/employer-disability-benefits.jsp",
+            "baseSourceUrl": "https://www.nysenate.gov/legislation/laws/WKC/209",
+            "sourceNote": "Workers' Compensation Law section 209(3)(a) and (5) and the Workers' Compensation Board employer guide, checked December 28, 2026. The optional statutory contribution is at most 0.5% of wages and $0.60 per week. The annual rate determination applies to family leave. As in 2026, include customary tips and apply the weekly limit only to whole weeks.",
+            "note": "New York lets an employer collect part of the cost of statutory disability coverage from the employee, up to sixty cents a week set in law, but does not require it. The ceiling is shared: an employee with two jobs may ask both employers to split it, and no single stub can see the other. An approved plan with better than statutory benefits may by agreement charge more."
+          }
+        ]
+      }
+    ],
     "OR": [
       {
         "key": "or_paid_leave",

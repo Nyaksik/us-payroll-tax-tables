@@ -560,6 +560,66 @@
     "source": "New Mexico FYI-104 (December 2026), page 3, step 5, with $20 additional withholding"
   },
   {
+    "state": "NY",
+    "wages": 400,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 3,
+    "expected": 7.8,
+    "tolerance": 0,
+    "source": "NYS-50-T-NYS (1/27), Method 2, single, Example 1"
+  },
+  {
+    "state": "NY",
+    "wages": 5000,
+    "frequency": "semimonthly",
+    "status": "single",
+    "allowances": 1,
+    "expected": 253.91,
+    "tolerance": 0,
+    "source": "NYS-50-T-NYS (1/27), Method 2, single, Example 2"
+  },
+  {
+    "state": "NY",
+    "wages": 50000,
+    "frequency": "monthly",
+    "status": "single",
+    "allowances": 3,
+    "expected": 3576.63,
+    "tolerance": 0,
+    "source": "NYS-50-T-NYS (1/27), Method 2, single, Example 3"
+  },
+  {
+    "state": "NY",
+    "wages": 400,
+    "frequency": "weekly",
+    "status": "married_jointly",
+    "allowances": 4,
+    "expected": 6.52,
+    "tolerance": 0,
+    "source": "NYS-50-T-NYS (1/27), Method 2, married, Example 1"
+  },
+  {
+    "state": "NY",
+    "wages": 5000,
+    "frequency": "semimonthly",
+    "status": "married_jointly",
+    "allowances": 3,
+    "expected": 243.6,
+    "tolerance": 0,
+    "source": "NYS-50-T-NYS (1/27), Method 2, married, Example 2"
+  },
+  {
+    "state": "NY",
+    "wages": 50000,
+    "frequency": "monthly",
+    "status": "married_jointly",
+    "allowances": 3,
+    "expected": 3622.01,
+    "tolerance": 0,
+    "source": "NYS-50-T-NYS (1/27), Method 2, married, Example 3"
+  },
+  {
     "state": "OH",
     "wages": 500.96,
     "frequency": "weekly",
