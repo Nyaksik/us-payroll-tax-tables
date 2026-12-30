@@ -812,5 +812,36 @@
     "expected": 1780,
     "tolerance": 0.5,
     "source": "Oregon 150-206-436 (Rev. 12-09-26), page 5, Example 1, rounded to the nearest dollar"
+  },
+  {
+    "state": "WI",
+    "wages": 1005,
+    "frequency": "biweekly",
+    "status": "single",
+    "allowances": 0,
+    "expected": 31.1,
+    "tolerance": 0.05,
+    "note": "The printed table uses dimes. The alternate method retains cents.",
+    "source": "Wisconsin W-166 (1/26), p. 41, single biweekly, midpoint of [$1,000, $1,010), column 0"
+  },
+  {
+    "state": "WI",
+    "wages": 1505,
+    "frequency": "biweekly",
+    "status": "married_jointly",
+    "allowances": 3,
+    "expected": 51.7,
+    "tolerance": 0.05,
+    "note": "The printed table uses dimes. The alternate method retains cents.",
+    "source": "Wisconsin W-166 (1/26), p. 46, married biweekly, midpoint of [$1,500, $1,510), column 3"
+  },
+  {
+    "state": "WI",
+    "wages": 1000,
+    "frequency": "biweekly",
+    "status": "married_jointly",
+    "allowances": 3,
+    "expected": 22.08,
+    "source": "Wisconsin W-166 (1/26), p. 27, alternate method, Example 3"
   }
 ]

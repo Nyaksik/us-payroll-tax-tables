@@ -76,3 +76,6 @@ NC,23400,,single,2,,,,202.84,,"NC-30 (Web 12-26), pp. 19-20, annualised wages ex
 NC,450,weekly,single,2,,,,4,,"NC-30 (Web 12-26), pp. 19-20, percentage method and annualised wages examples, the line withheld: $450 weekly with two allowances, $4.00",,,,,,,,,,,
 RI,2195,weekly,single,1,,,,87.06,,"2027 RI Withholding Tax Booklet, page 9, percentage method example",,,,,,,,,,,
 OR,25000,,single,0,,,,1780,,"Oregon 150-206-436 (Rev. 12-09-26), page 5, Example 1, rounded to the nearest dollar",,0.5,,,,,,,,,1000
+WI,1005,biweekly,single,0,,,,31.1,,"Wisconsin W-166 (1/26), p. 41, single biweekly, midpoint of [$1,000, $1,010), column 0",The printed table uses dimes. The alternate method retains cents.,0.05,,,,,,,,,
+WI,1505,biweekly,married_jointly,3,,,,51.7,,"Wisconsin W-166 (1/26), p. 46, married biweekly, midpoint of [$1,500, $1,510), column 3",The printed table uses dimes. The alternate method retains cents.,0.05,,,,,,,,,
+WI,1000,biweekly,married_jointly,3,,,,22.08,,"Wisconsin W-166 (1/26), p. 27, alternate method, Example 3",,,,,,,,,,,
