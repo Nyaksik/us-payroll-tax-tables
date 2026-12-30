@@ -1,5 +1,24 @@
 [
   {
+    "state": "IN",
+    "wages": 800,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 0,
+    "exemptionCounts": {
+      "personal": 5,
+      "dependent": 3,
+      "firstTimeDependent": 1,
+      "adoptedChild": 2
+    },
+    "county": "31",
+    "payDate": "2027-01-08",
+    "expected": 13.72,
+    "expectedCounty": 4.73,
+    "source": "Indiana Departmental Notice #1 R48 / 01-27, page 3, weekly example",
+    "note": "Subtract $96.15, $86.54, $28.85 and $115.38 separately to reach $473.08. The example uses an unnamed 1% county. Harrison (31) has this rate on page 5."
+  },
+  {
     "state": "CA",
     "wages": 210,
     "frequency": "weekly",
