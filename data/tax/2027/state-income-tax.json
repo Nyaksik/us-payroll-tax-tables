@@ -864,11 +864,32 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://tax.idaho.gov/wp-content/uploads/pubs/EPB00744/EPB00744_07-23-2026.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://adminrules.idaho.gov/rules/current/35/350101.pdf",
+        "sourceNote": "EPB00744 (07-23-2026), p. 1, remains current for January 2027. The Commission applies revisions prospectively and sets the child tax credit allowance to zero (https://tax.idaho.gov/taxes/income-tax/withholding/computing/). The annual table puts heads of household on the single schedule. Form ID W-4 box C also uses that schedule for joint filers with a working spouse or multiple jobs. Idaho Code 63-3035(a) and IDAPA 35.01.01 Rule 871.02.g exclude wages exempt from federal withholding.",
+        "annualStandardDeduction": {
+          "single": 16100,
+          "married_jointly": 32200,
+          "head_of_household": 16100
+        },
+        "workingSpouseStatus": "single",
+        "multipleJobsMovesStatus": true,
+        "roundsToWholeDollar": true,
+        "roundsToWholeDollarSourceUrl": "https://tax.idaho.gov/taxes/income-tax/withholding/computing/",
+        "withoutCertificate": {
+          "form": "Form ID W-4",
+          "filingStatus": "single",
+          "allowances": 0,
+          "rule": "at the single rate, box C of the form",
+          "choice": "This calculator assumes the single rate when the spouse question is unanswered. Idaho does not specify a filing status for that missing answer.",
+          "sourceUrl": "https://tax.idaho.gov/wp-content/uploads/forms/EFO00307/EFO00307_04-28-2025.pdf"
+        },
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [[0, 0, 0.053]],
+          "married_jointly": [[0, 0, 0.053]],
+          "head_of_household": [[0, 0, 0.053]]
         }
       }
     ],
@@ -1473,11 +1494,42 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://www.ksrevenue.gov/pdf/kw100.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://www.ksrevenue.gov/pdf/kw100.pdf",
+        "sourceNote": "KW-100 Rev. 10-24, pp. 6 and 20, Table 7, applies to wages paid from July 1, 2024. Notice 26-11, p. 2 (https://www.ksrevenue.gov/taxnotices/notice26-11.pdf), confirms no rate reduction for 2027. K-4 block A on p. 17 puts a joint filer whose spouse has income on the single schedule with just one allowance at $9,160. Joint gets two at that amount. Each further allowance is $2,320. With no K-4, use single with zero allowances (p. 5).",
+        "workingSpouseStatus": "single",
+        "withoutCertificate": {
+          "form": "Form K-4",
+          "filingStatus": "single",
+          "allowances": 0,
+          "rule": "at the single rate with no allowances",
+          "sourceUrl": "https://www.ksrevenue.gov/pdf/kw100.pdf"
+        },
+        "exemptionPerAllowance": 2320,
+        "firstAllowanceAmount": 9160,
+        "firstAllowanceCount": {
+          "single": 1,
+          "married_jointly": 2,
+          "head_of_household": 1
+        },
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 0, 0.0],
+            [3605, 0, 0.052],
+            [26605, 1196.0, 0.0558]
+          ],
+          "married_jointly": [
+            [0, 0, 0.0],
+            [8240, 0, 0.052],
+            [54240, 2392.0, 0.0558]
+          ],
+          "head_of_household": [
+            [0, 0, 0.0],
+            [3605, 0, 0.052],
+            [26605, 1196.0, 0.0558]
+          ]
         }
       }
     ],

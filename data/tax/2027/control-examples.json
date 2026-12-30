@@ -843,5 +843,62 @@
     "allowances": 3,
     "expected": 22.08,
     "source": "Wisconsin W-166 (1/26), p. 27, alternate method, Example 3"
+  },
+  {
+    "state": "KS",
+    "wages": 1995,
+    "frequency": "semimonthly",
+    "status": "married_jointly",
+    "allowances": 3,
+    "expected": 99,
+    "tolerance": 0.5,
+    "source": "KW-100 Rev. 10-24, p. 30, single semimonthly, midpoint of $1,985 to $2,005, column 0",
+    "note": "Without a K-4, p. 5 requires single with zero allowances regardless of the count supplied."
+  },
+  {
+    "state": "KS",
+    "wages": 1995,
+    "frequency": "semimonthly",
+    "status": "married_jointly",
+    "spouseHasEarnedIncome": true,
+    "allowances": 1,
+    "expected": 78,
+    "tolerance": 0.5,
+    "source": "KW-100 Rev. 10-24, p. 30, single semimonthly, midpoint of $1,985 to $2,005, column 1",
+    "note": "K-4 block A selects single when the spouse has income."
+  },
+  {
+    "state": "KS",
+    "wages": 1995,
+    "frequency": "semimonthly",
+    "status": "married_jointly",
+    "spouseHasEarnedIncome": true,
+    "allowances": 2,
+    "expected": 73,
+    "tolerance": 0.5,
+    "source": "KW-100 Rev. 10-24, p. 30, single semimonthly, midpoint of $1,985 to $2,005, column 2",
+    "note": "K-4 block A selects single when the spouse has income."
+  },
+  {
+    "state": "KS",
+    "wages": 2000,
+    "frequency": "semimonthly",
+    "status": "married_jointly",
+    "spouseHasEarnedIncome": false,
+    "allowances": 3,
+    "expected": 41.44,
+    "tolerance": 0.011,
+    "source": "KW-100 Rev. 10-24, p. 6, Esmeralda Espinoza",
+    "note": "The printed semimonthly threshold is $343. Using the annual $8,240 threshold before dividing by 24 gives $41.43, one cent less."
+  },
+  {
+    "state": "ID",
+    "wages": 1212,
+    "frequency": "biweekly",
+    "status": "single",
+    "allowances": 4,
+    "expected": 31,
+    "source": "Idaho State Tax Commission, Computing Withholding, percentage example at https://tax.idaho.gov/taxes/income-tax/withholding/computing/",
+    "note": "The Commission rounds to whole dollars. All four child tax credit allowances have zero value."
   }
 ]
