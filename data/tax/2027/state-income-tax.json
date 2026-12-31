@@ -840,11 +840,86 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://dor.georgia.gov/document/document/2027-employers-tax-guide/download",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://dor.georgia.gov/document/document/2027-employers-tax-guide/download",
+        "baseUnstatedByState": true,
+        "sourceNote": "Georgia 2027 Employer's Tax Guide, revised December 2026, pp. 3 and 51-52. Tables E and F print the deduction and each dependent allowance in cents for the payroll period. Column (3) applies when both spouses earn income. Page 15 gives the fallback when the federal election lacks enough information. Page 27 excludes qualified retirement contributions. Cafeteria premiums follow the federal default.",
+        "withoutCertificate": {
+          "form": "Form G-4",
+          "filingStatus": "single",
+          "allowances": 0,
+          "rule": "as single with zero allowances",
+          "choice": "That is Georgia's rule wherever the federal W-4 does not say enough: its Step 2, Multiple Jobs or Spouse Works, does not tell a working spouse from a second job, and its Step 3 claims credits in dollars rather than the dependents Georgia counts.",
+          "sourceUrl": "https://dor.georgia.gov/document/document/2027-employers-tax-guide/download"
+        },
+        "deductionPerPeriod": {
+          "weekly": {
+            "single": 288.46,
+            "married_jointly": 288.46,
+            "married_jointly_sole_earner": 576.92,
+            "head_of_household": 288.46
+          },
+          "biweekly": {
+            "single": 576.92,
+            "married_jointly": 576.92,
+            "married_jointly_sole_earner": 1153.85,
+            "head_of_household": 576.92
+          },
+          "semimonthly": {
+            "single": 625,
+            "married_jointly": 625,
+            "married_jointly_sole_earner": 1250,
+            "head_of_household": 625
+          },
+          "monthly": {
+            "single": 1250,
+            "married_jointly": 1250,
+            "married_jointly_sole_earner": 2500,
+            "head_of_household": 1250
+          },
+          "annually": {
+            "single": 15000,
+            "married_jointly": 15000,
+            "married_jointly_sole_earner": 30000,
+            "head_of_household": 15000
+          }
+        },
+        "exemptionPerAllowance": 5000,
+        "exemptionPerAllowancePerPeriod": {
+          "weekly": 96.15,
+          "biweekly": 192.31,
+          "semimonthly": 208.33,
+          "monthly": 416.67,
+          "annually": 5000
+        },
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [[0, 0, 0.0499]],
+          "married_jointly": [[0, 0, 0.0499]],
+          "head_of_household": [[0, 0, 0.0499]]
+        },
+        "bracketsPerPeriod": {
+          "weekly": {
+            "single": [[0, 0, 0.0499]],
+            "married_jointly": [[0, 0, 0.0499]],
+            "head_of_household": [[0, 0, 0.0499]]
+          },
+          "biweekly": {
+            "single": [[0, 0, 0.0499]],
+            "married_jointly": [[0, 0, 0.0499]],
+            "head_of_household": [[0, 0, 0.0499]]
+          },
+          "semimonthly": {
+            "single": [[0, 0, 0.0499]],
+            "married_jointly": [[0, 0, 0.0499]],
+            "head_of_household": [[0, 0, 0.0499]]
+          },
+          "monthly": {
+            "single": [[0, 0, 0.0499]],
+            "married_jointly": [[0, 0, 0.0499]],
+            "head_of_household": [[0, 0, 0.0499]]
+          }
         }
       }
     ],

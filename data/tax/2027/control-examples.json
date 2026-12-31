@@ -929,5 +929,24 @@
     "expected": 27,
     "tolerance": 0.5,
     "source": "GB-1210 (2027), p. 11, Married Weekly, midpoint of $1,360 to under $1,375, column 3. The chart rounds to whole dollars."
+  },
+  {
+    "state": "GA",
+    "wages": 2000,
+    "frequency": "semimonthly",
+    "status": "married_jointly",
+    "spouseHasEarnedIncome": false,
+    "allowances": 1,
+    "expected": 27.03,
+    "source": "Georgia 2027 Employer's Tax Guide, p. 51, Table E example 1, married with one child and one income"
+  },
+  {
+    "state": "GA",
+    "wages": 935,
+    "frequency": "biweekly",
+    "status": "head_of_household",
+    "allowances": 2,
+    "expected": 0,
+    "source": "Georgia 2027 Employer's Tax Guide, p. 52, Table F example 2, head of household with two children"
   }
 ]

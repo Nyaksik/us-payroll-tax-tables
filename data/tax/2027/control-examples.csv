@@ -87,3 +87,5 @@ ID,1212,biweekly,single,4,,,,31,,"Idaho State Tax Commission, Computing Withhold
 VT,1800,weekly,married_jointly,2,,,,45.25,,"GB-1210 (2027), p. 9, worked example using Weekly Married on p. 8. Two $107.69 allowances leave $1,584.62, taxed at 3.35% above $234.",,,,,,,,,,,
 VT,1207.5,weekly,single,0,,,,42,,"GB-1210 (2027), p. 11, Single Weekly, midpoint of $1,200 to under $1,215, column 0. The chart rounds to whole dollars.",,0.5,,,,,,,,,
 VT,1367.5,weekly,married_jointly,3,,,,27,,"GB-1210 (2027), p. 11, Married Weekly, midpoint of $1,360 to under $1,375, column 3. The chart rounds to whole dollars.",,0.5,,,,,,,,,
+GA,2000,semimonthly,married_jointly,1,,,,27.03,,"Georgia 2027 Employer's Tax Guide, p. 51, Table E example 1, married with one child and one income",,,,,,,,,false,,
+GA,935,biweekly,head_of_household,2,,,,0,,"Georgia 2027 Employer's Tax Guide, p. 52, Table F example 2, head of household with two children",,,,,,,,,,,
