@@ -1,5 +1,21 @@
 [
   {
+    "state": "DE",
+    "wages": 25000,
+    "status": "single",
+    "allowances": 1,
+    "expected": 722,
+    "source": "Delaware Employer's Guide, section 17, Exact Computation, single taxpayer"
+  },
+  {
+    "state": "DE",
+    "wages": 25000,
+    "status": "married_jointly",
+    "allowances": 3,
+    "expected": 339,
+    "source": "Delaware Employer's Guide, section 17, Exact Computation, joint return"
+  },
+  {
     "state": "IN",
     "wages": 800,
     "frequency": "weekly",

@@ -79,6 +79,35 @@
         ]
       }
     ],
+    "DE": [
+      {
+        "key": "de_paid_leave",
+        "label": "Delaware Paid Leave",
+        "employerElectsShare": true,
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "employerSizeTiers": [
+              {
+                "minEmployees": 10,
+                "maxRate": 0.0016
+              },
+              {
+                "minEmployees": 25,
+                "maxRate": 0.004
+              }
+            ],
+            "base": "gross_less_section_125",
+            "annualWageBase": 192300,
+            "verified": true,
+            "sourceUrl": "https://regulations.delaware.gov/api/AdminCode/title19/1401/b74cbe9f-04ec-4148-a954-b6907a8ba00a#page=12",
+            "baseSourceUrl": "https://delcode.delaware.gov/title19/c037/index.html",
+            "sourceNote": "19 DE Admin. Code 1401 sections 6.5 and 6.6 renew rates automatically unless amended with at least 90 days' notice. No change for January 2027 found on December 31, 2026. Under 19 Del. C. sections 3701 and 3705, medical leave is 0.40%, family caregiving 0.08% and parental leave 0.32%. The employer can pass on up to half of each contribution. We exclude voluntary enrollment under section 3717. With 10 to 24 eligible Delaware employees only parental leave is required (maximum 0.16%), from 25 all three apply (maximum 0.40%). Section 3701(24) uses OASDI wages, including reported tips and 401(k) deferrals but excluding qualifying section 125 reductions. The DOL Employer and TPA guide, pp. 35-37, ties the annual limit to the Social Security wage base ($192,300 for 2027, https://www.ssa.gov/oact/cola/cbb.html).",
+            "note": "Delaware Paid Leave. The employer may deduct up to half the contribution. We count eligible Delaware employees and model mandatory coverage only. Fewer than 10 requires no coverage, 10 to 24 requires parental leave, and 25 or more requires parental, family caregiving and medical leave. Voluntary coverage is excluded."
+          }
+        ]
+      }
+    ],
     "ME": [
       {
         "key": "me_pfml",
