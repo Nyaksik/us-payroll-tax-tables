@@ -3369,11 +3369,136 @@
       {
         "effectiveFrom": "2027-01-01",
         "taxType": "graduated",
-        "verified": false,
+        "verified": true,
+        "sourceUrl": "https://tax.vermont.gov/sites/tax/files/documents/GB-1210-2027.pdf",
+        "taxableWageBase": "gross_less_pre_tax",
+        "baseSourceUrl": "https://legislature.vermont.gov/statutes/section/32/151/05841",
+        "sourceNote": "GB-1210 (December 2026), pp. 3-4 and 8-9. Under 32 V.S.A. § 5841(a), Vermont withholding generally follows federal withholding, excluding Section 125 premiums and qualified retirement deferrals. The guide gives Single and Married schedules only. Head of household uses Single. Each payroll frequency has its own rounded thresholds, tax amounts and allowance. Dividing the annual tax by 52 would give $45.23 in the weekly example on p. 9, where the department prints $45.25.",
+        "exemptionPerAllowance": 5600,
+        "bracketLowerBoundExclusive": true,
+        "exemptionPerAllowancePerPeriod": {
+          "weekly": 107.69,
+          "biweekly": 215.38,
+          "semimonthly": 233.33,
+          "monthly": 466.67,
+          "annually": 5600
+        },
+        "bracketsPerPeriod": {
+          "weekly": {
+            "single": [
+              [0, 0, 0],
+              [78, 0, 0.0335],
+              [1086, 33.77, 0.066],
+              [2518, 128.28, 0.076],
+              [5168, 329.68, 0.0875]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [234, 0, 0.0335],
+              [1916, 56.35, 0.066],
+              [4301, 213.76, 0.076],
+              [6431, 375.64, 0.0875]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [78, 0, 0.0335],
+              [1086, 33.77, 0.066],
+              [2518, 128.28, 0.076],
+              [5168, 329.68, 0.0875]
+            ]
+          },
+          "biweekly": {
+            "single": [
+              [0, 0, 0],
+              [156, 0, 0.0335],
+              [2171, 67.5, 0.066],
+              [5037, 256.66, 0.076],
+              [10337, 659.46, 0.0875]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [469, 0, 0.0335],
+              [3832, 112.66, 0.066],
+              [8601, 427.41, 0.076],
+              [12863, 751.33, 0.0875]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [156, 0, 0.0335],
+              [2171, 67.5, 0.066],
+              [5037, 256.66, 0.076],
+              [10337, 659.46, 0.0875]
+            ]
+          },
+          "semimonthly": {
+            "single": [
+              [0, 0, 0],
+              [169, 0, 0.0335],
+              [2352, 73.13, 0.066],
+              [5456, 277.99, 0.076],
+              [11198, 714.39, 0.0875]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [508, 0, 0.0335],
+              [4152, 122.07, 0.066],
+              [9318, 463.03, 0.076],
+              [13935, 813.92, 0.0875]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [169, 0, 0.0335],
+              [2352, 73.13, 0.066],
+              [5456, 277.99, 0.076],
+              [11198, 714.39, 0.0875]
+            ]
+          },
+          "monthly": {
+            "single": [
+              [0, 0, 0],
+              [338, 0, 0.0335],
+              [4704, 146.26, 0.066],
+              [10913, 556.06, 0.076],
+              [22396, 1428.76, 0.0875]
+            ],
+            "married_jointly": [
+              [0, 0, 0],
+              [1016, 0, 0.0335],
+              [8303, 244.11, 0.066],
+              [18636, 926.09, 0.076],
+              [27870, 1627.88, 0.0875]
+            ],
+            "head_of_household": [
+              [0, 0, 0],
+              [338, 0, 0.0335],
+              [4704, 146.26, 0.066],
+              [10913, 556.06, 0.076],
+              [22396, 1428.76, 0.0875]
+            ]
+          }
+        },
         "brackets": {
-          "single": [],
-          "married_jointly": [],
-          "head_of_household": []
+          "single": [
+            [0, 0, 0],
+            [4050, 0, 0.0335],
+            [56450, 1755.4, 0.066],
+            [130950, 6672.4, 0.076],
+            [268750, 17145.2, 0.0875]
+          ],
+          "married_jointly": [
+            [0, 0, 0],
+            [12188, 0, 0.0335],
+            [99638, 2929.58, 0.066],
+            [223638, 11113.58, 0.076],
+            [334438, 19534.38, 0.0875]
+          ],
+          "head_of_household": [
+            [0, 0, 0],
+            [4050, 0, 0.0335],
+            [56450, 1755.4, 0.066],
+            [130950, 6672.4, 0.076],
+            [268750, 17145.2, 0.0875]
+          ]
         }
       }
     ],

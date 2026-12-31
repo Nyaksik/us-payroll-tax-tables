@@ -291,6 +291,25 @@
         ]
       }
     ],
+    "VT": [
+      {
+        "key": "vt_ccc",
+        "label": "VT Child Care Contribution",
+        "employerElectsShare": true,
+        "periods": [
+          {
+            "effectiveFrom": "2027-01-01",
+            "maxRate": 0.0011,
+            "base": "gross_less_pre_tax",
+            "verified": true,
+            "sourceUrl": "https://legislature.vermont.gov/statutes/section/32/246/10553",
+            "baseSourceUrl": "https://tax.vermont.gov/sites/tax/files/documents/GB-1210-2027.pdf",
+            "sourceNote": "32 V.S.A. § 10553(a)-(b) sets the contribution at 0.44% and allows the employer to withhold up to one quarter from an employee, or 0.11% of covered wages. GB-1210 (2027), pp. 4-5, applies the contribution to IRC § 3401 wages subject to Vermont withholding. This includes taxable tips and excludes Section 125 premiums and qualified retirement deferrals. The Department of Taxes confirms the maximum and the option to pay the whole contribution at https://tax.vermont.gov/business/child-care-contribution.",
+            "note": "Vermont's child care contribution is a payroll tax on the employer, which may pass up to a quarter of it on to the employee, and need not do so equally."
+          }
+        ]
+      }
+    ],
     "WA": [
       {
         "key": "wa_pfml",

@@ -900,5 +900,34 @@
     "expected": 31,
     "source": "Idaho State Tax Commission, Computing Withholding, percentage example at https://tax.idaho.gov/taxes/income-tax/withholding/computing/",
     "note": "The Commission rounds to whole dollars. All four child tax credit allowances have zero value."
+  },
+  {
+    "state": "VT",
+    "wages": 1800,
+    "frequency": "weekly",
+    "status": "married_jointly",
+    "allowances": 2,
+    "expected": 45.25,
+    "source": "GB-1210 (2027), p. 9, worked example using Weekly Married on p. 8. Two $107.69 allowances leave $1,584.62, taxed at 3.35% above $234."
+  },
+  {
+    "state": "VT",
+    "wages": 1207.5,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 0,
+    "expected": 42,
+    "tolerance": 0.5,
+    "source": "GB-1210 (2027), p. 11, Single Weekly, midpoint of $1,200 to under $1,215, column 0. The chart rounds to whole dollars."
+  },
+  {
+    "state": "VT",
+    "wages": 1367.5,
+    "frequency": "weekly",
+    "status": "married_jointly",
+    "allowances": 3,
+    "expected": 27,
+    "tolerance": 0.5,
+    "source": "GB-1210 (2027), p. 11, Married Weekly, midpoint of $1,360 to under $1,375, column 3. The chart rounds to whole dollars."
   }
 ]

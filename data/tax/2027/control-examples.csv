@@ -84,3 +84,6 @@ KS,1995,semimonthly,married_jointly,1,,,,78,,"KW-100 Rev. 10-24, p. 30, single s
 KS,1995,semimonthly,married_jointly,2,,,,73,,"KW-100 Rev. 10-24, p. 30, single semimonthly, midpoint of $1,985 to $2,005, column 2",K-4 block A selects single when the spouse has income.,0.5,,,,,,,true,,
 KS,2000,semimonthly,married_jointly,3,,,,41.44,,"KW-100 Rev. 10-24, p. 6, Esmeralda Espinoza","The printed semimonthly threshold is $343. Using the annual $8,240 threshold before dividing by 24 gives $41.43, one cent less.",0.011,,,,,,,false,,
 ID,1212,biweekly,single,4,,,,31,,"Idaho State Tax Commission, Computing Withholding, percentage example at https://tax.idaho.gov/taxes/income-tax/withholding/computing/",The Commission rounds to whole dollars. All four child tax credit allowances have zero value.,,,,,,,,,,
+VT,1800,weekly,married_jointly,2,,,,45.25,,"GB-1210 (2027), p. 9, worked example using Weekly Married on p. 8. Two $107.69 allowances leave $1,584.62, taxed at 3.35% above $234.",,,,,,,,,,,
+VT,1207.5,weekly,single,0,,,,42,,"GB-1210 (2027), p. 11, Single Weekly, midpoint of $1,200 to under $1,215, column 0. The chart rounds to whole dollars.",,0.5,,,,,,,,,
+VT,1367.5,weekly,married_jointly,3,,,,27,,"GB-1210 (2027), p. 11, Married Weekly, midpoint of $1,360 to under $1,375, column 3. The chart rounds to whole dollars.",,0.5,,,,,,,,,
