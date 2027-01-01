@@ -1,5 +1,54 @@
 [
   {
+    "state": "AR",
+    "wages": 2127,
+    "frequency": "monthly",
+    "status": "single",
+    "allowances": 2,
+    "expected": 35.42,
+    "source": "DFA 2027 Formula Method, PDF p. 4, Gary"
+  },
+  {
+    "state": "WV",
+    "wages": 605,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 1,
+    "oneIncomeElected": true,
+    "expected": 15,
+    "source": "IT-100.2B (March 2026), PDF p. 16, weekly one earner, midpoint of 600 to 610, column 1"
+  },
+  {
+    "state": "WV",
+    "wages": 1050,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 2,
+    "oneIncomeElected": true,
+    "expected": 30,
+    "source": "IT-100.2B (March 2026), PDF p. 16, weekly one earner, midpoint of 1000 to 1100, column 2"
+  },
+  {
+    "state": "WV",
+    "wages": 605,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 1,
+    "oneIncomeElected": false,
+    "expected": 16,
+    "source": "IT-100.2B (March 2026), PDF p. 4, weekly two earner, midpoint of 600 to 610, column 1"
+  },
+  {
+    "state": "WV",
+    "wages": 1050,
+    "frequency": "weekly",
+    "status": "single",
+    "allowances": 2,
+    "oneIncomeElected": false,
+    "expected": 33,
+    "source": "IT-100.2B (March 2026), PDF p. 4, weekly two earner, midpoint of 1000 to 1100, column 2"
+  },
+  {
     "state": "DE",
     "wages": 25000,
     "status": "single",
